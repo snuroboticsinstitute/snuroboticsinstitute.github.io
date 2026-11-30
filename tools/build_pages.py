@@ -149,7 +149,7 @@ def achievements_html(data, lang, cfg):
         thumb = i.get('image') or (video and f'https://i.ytimg.com/vi/{youtube_id(video["url"])}/hqdefault.jpg')
         title = pick(i.get('title'), lang)
         if thumb:
-            img = f'<img src="{attr(thumb)}" alt="" loading="lazy" decoding="async">'
+            img = f'<img src="{attr(thumb)}" alt="{attr(title)}" loading="lazy" decoding="async">'
             if video:
                 media = ext_link(video['url'], img, f' class="media play" aria-label="{attr(cfg["watch"] + title)}"')
             else:
@@ -256,7 +256,11 @@ def build(dist):
                 block = sections[r]
                 tag = SECTION.match(block).group(0)
                 new_tag = re.sub(r'\s+hidden(?=>)', '', tag) if r in shown else (tag if tag.endswith(' hidden>') else tag[:-1] + ' hidden>')
-                body += new_tag + block[len(tag):]
+                rest = block[len(tag):]
+                if route == '/nrl/' and r != '/nrl/':
+                    # several screens on one page: only the first keeps the page's main heading (same look, see AS_H1)
+                    rest = re.sub(r'(<header class="pg-head">.*?)<h1>(.*?)</h1>', r'\1<h2 class="as-h1">\2</h2>', rest, count=1, flags=re.S)
+                body += new_tag + rest
 
             tag = SECTION.match(main).group(0)
             site = re.search(r'data-site="([^"]*)"', tag).group(1)
@@ -292,7 +296,25 @@ def build(dist):
                 crumbs = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                     {'@type': 'ListItem', 'position': n + 1, 'name': label, 'item': link} for n, (label, link) in enumerate(trail)]},
                     ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-                head = set_head(head, r'<script type="application/ld\+json">.*?</script>\n?', f'<script type="application/ld+json">{crumbs}</script>\n')
+                extra = ''
+                day = re.search(r'<p class="crumb">[^<]*?(\d{4})\.(\d{1,2})\.(\d{1,2})', main)
+                if re.fullmatch(r'/updates/[^/]+/', route) and day:
+                    # the institute's own articles: tell search engines this is a dated article, not a menu page
+                    art = {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': name[:110],
+                           'datePublished': '%04d-%02d-%02dT09:00:00+09:00' % tuple(int(x) for x in day.groups()),
+                           'inLanguage': lang, 'mainEntityOfPage': HOST + cfg['base'] + route,
+                           'author': {'@type': 'Organization', 'name': cfg['site'], 'url': HOST + cfg['base'] + '/'},
+                           'publisher': {'@type': 'Organization', 'name': cfg['site'], 'url': HOST + cfg['base'] + '/'}}
+                    body_html = re.search(r'<article\b[^>]*>(.*?)</article>', main, flags=re.S)
+                    pics = re.findall(r'<img\b[^>]*\bsrc="(/?(?:\.\./)?assets/[^"]+)"', body_html.group(1)) if body_html else []
+                    if pics:
+                        art['image'] = [HOST + '/assets/' + x.split('assets/', 1)[1] for x in pics[:3]]
+                    extra = '<script type="application/ld+json">' + json.dumps(art, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>\n'
+                head = set_head(head, r'<script type="application/ld\+json">.*?</script>\n?', f'<script type="application/ld+json">{crumbs}</script>\n{extra}')
+            else:
+                website = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': cfg['site'], 'url': HOST + cfg['base'] + '/', 'inLanguage': lang,
+                        'alternateName': ['SNU Robotics Institute', '서울대 로보틱스연구소'] if lang == 'ko' else ['Seoul National University Robotics Institute', 'SNU Robotics']}
+                head = head.replace('</head>', '<script type="application/ld+json">' + json.dumps(website, ensure_ascii=False, separators=(',', ':')) + '</script>\n</head>', 1)
             head = set_head(head, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">')
             head = set_head(head, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
             head = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?', '', head)
@@ -305,6 +327,11 @@ def build(dist):
             robots = '<meta name="robots" content="noindex">\n' if route in NOINDEX else ''
             state = json.dumps({'route': route, 'base': cfg['base'], 'routes': routes}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
             head = head.replace('</head>', alts + robots + SHIM % state + '</head>', 1)
+            if route == '/nrl/':
+                # every style written for the page heading also applies to the headings that follow it on this page
+                css_end = head.rindex('</style>')
+                css = re.sub(r'([^{},]*\.pg-head h1[^{},]*)(?=[,{])', lambda m: m.group(1) + ',' + m.group(1).replace('.pg-head h1', '.pg-head h2.as-h1'), head[:css_end])
+                head = css + head[css_end:]
             head = head.replace('<body>', f'<body data-site="{site}">', 1)
             # the language button goes to the same screen in the other language
             page = links(head + body + after)

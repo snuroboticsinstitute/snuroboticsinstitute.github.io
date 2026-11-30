@@ -1509,7 +1509,7 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
       const thumb = i.image || (video && `https://i.ytimg.com/vi/${yt(video.url)}/hqdefault.jpg`);
       if (thumb) {
         const m = ext(el('a', 'media'), video ? video.url : (i.image_url || links[0]?.url || '#'));
-        const img = el('img'); img.src = thumb; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; m.append(img);
+        const img = el('img'); img.src = thumb; img.alt = pick(i.title); img.loading = 'lazy'; img.decoding = 'async'; m.append(img);
         if (video) { m.classList.add('play'); m.setAttribute('aria-label', `영상 보기: ${pick(i.title)}`); } else { m.setAttribute('aria-hidden', 'true'); m.tabIndex = -1; }
         art.append(m);
       } else { const t = el('div', 'media tile'); t.setAttribute('aria-hidden', 'true'); t.append(el('span', '', i.venue || '')); art.append(t); }
