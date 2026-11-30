@@ -27,7 +27,7 @@
   The research reel loops fixed to the window behind the whole page under a white veil:
   one even veil, no fades, so all type is white. The menu bar is the same glass as the cards; the footer sits on dark glass.
   Title row: the Seoul National University logo flush left, the institute line flush right.
-  Under it an LED board: a grid of white points at 15%. On arrival it spells "Welcome to / SNU ROBOTICS"
+  Under it an LED board: a grid of white points at 15%. On arrival it spells "Dream to Reality"
   (0.5s in, 1.5s held, 0.5s out), then two brighter capsules open from shut as a robot's eyes; now and then they smile
   that turn toward the cursor once a second (cubic-bezier .22,1,.36,1) and blink now and then.
   Hovering a research-group card fades the eyes out and sweeps in that group's picture, right-aligned and seen only
@@ -201,7 +201,6 @@ a.u:hover,a:hover .u{text-decoration-color:var(--accent);color:var(--accent)}
 .foot .logo img{width:220px}
 @font-face{font-family:"Slogan Light";src:url(../assets/slogan-light-300.woff2) format("woff2");font-weight:300;font-display:swap}
 .foot-slogan{margin:12px 0 0;font-size:20px;font-weight:300;font-family:"Slogan Light",var(--sans);line-height:1.1;letter-spacing:-.01em;color:var(--accent)}
-main:has(> section.home:not([hidden])) ~ .foot .foot-slogan{display:none}
 .foot address{margin-top:20px;font-style:normal;font-size:15px;line-height:1.8;color:var(--ink-2)}
 .foot address a{text-decoration:none}
 .foot address a:hover{color:var(--accent);text-decoration:underline}
@@ -811,8 +810,7 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
   <section class="hero" aria-labelledby="statement">
     <div class="wrap">
       <div class="hero-text">
-        <div class="lead"><h1 class="title" id="statement"><img src="../assets/b7b54dbedd.png" alt="Seoul National University" width="248" height="56"><span class="visually-hidden"> Robotics Institute</span></h1>
-          <p class="slogan" lang="en">Dream to Reality</p></div>
+        <div class="lead"><h1 class="title" id="statement"><img src="../assets/b7b54dbedd.png" alt="Seoul National University" width="248" height="56"><span class="visually-hidden"> Robotics Institute</span></h1></div>
         <div class="side">
           <p><span class="ln"><strong>SNU Robotics Institute</strong> builds an ecosystem in which</span> <span class="ln">learning grows into research,</span> <span class="ln">research grows into technology and new ventures,</span> <span class="ln">and that experience flows back into education and research.</span></p>
           <nav class="links" aria-label="About the Institute">
@@ -1108,7 +1106,7 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
     };
     // ---- research-group pictures on the board ----
     const smooth = bez(.4, 0, .2, 1), EYE = 450, IN = 800, OUT = 800, SOFT = .32;
-    const groups = [...document.querySelectorAll('.groups a[data-led]')].map(a => { const im = new Image(); im.decoding = 'async'; im.src = a.dataset.led; return { a, code: a.dataset.code, im, cache: null }; });
+    const groups = [];   // research-group pictures on hover were removed (2026-11-30)
     let cg = null, inT0 = 0, outT0 = -1, layoutId = 0;
     const eyeT = { from: 0, to: 0, t0: 0 };            // the eyes wait for the welcome to finish
     // welcome: 0.5s in, 1.5s held, 0.5s out, centred, then the eyes open
@@ -1117,9 +1115,9 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
     const introCov = () => {
       if (introCache && introCache.id === layoutId) return introCache;
       const S4 = 4, tc = document.createElement('canvas'); tc.width = cols * S4; tc.height = rows * S4;
-      const INTRO = cols < 64 ? ['Welcome to', 'SNU', 'ROBOTICS'] : ['Welcome to', 'SNU ROBOTICS'];   // three lines on a narrow board
+      const INTRO = cols < 64 ? ['Dream to', 'Reality'] : ['Dream to Reality'];   // the official slogan; two lines on a narrow board
       const t = tc.getContext('2d'), font = f => `700 ${f}px "Pretendard SNU","Pretendard",system-ui,sans-serif`;
-      let fs = rows * (INTRO.length > 2 ? .27 : .36) * S4; t.font = font(fs);
+      let fs = rows * (INTRO.length > 2 ? .27 : INTRO.length > 1 ? .36 : .5) * S4; t.font = font(fs);
       const wMax = Math.max(...INTRO.map(l => t.measureText(l).width)); if (wMax > tc.width * .86) { fs *= tc.width * .86 / wMax; t.font = font(fs); }
       t.fillStyle = '#fff'; t.textAlign = 'center'; t.textBaseline = 'middle';
       const lh = fs * 1.18; INTRO.forEach((l, n) => t.fillText(l, tc.width / 2, tc.height / 2 + (n - (INTRO.length - 1) / 2) * lh));
@@ -1197,10 +1195,6 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
       }
       ctx.restore();
     };
-    groups.forEach(g => {
-      g.a.addEventListener('pointerenter', () => show(g)); g.a.addEventListener('pointerleave', () => hide(g));
-      g.a.addEventListener('focus', () => show(g)); g.a.addEventListener('blur', () => hide(g));
-    });
 
     const draw = now => {
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); ctx.drawImage(base, 0, 0);
