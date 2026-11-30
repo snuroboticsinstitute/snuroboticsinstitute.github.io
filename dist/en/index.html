@@ -688,6 +688,14 @@ section[data-route="/ced/"] .pg-head{margin-bottom:28px}
 @media (max-width:1370px){.top .wrap{gap:14px}.top .logo:not(.sublogo) img{width:220px}.nav a{padding:0 7px;font-size:15px}.tools{gap:6px}.site-pill{padding:0 11px;font-size:13px}.search-toggle span{display:none}}
 @media (max-width:1120px){.top .logo:not(.sublogo) img{width:170px}.nav a{padding:0 5px;font-size:14px}}
 .m-lang{display:none}
+
+/* 창공 화면: 왼쪽 위에 연구소 로고를 함께 보여 줌(2026-11-30) */
+body[data-site="ced"] .top .logo:not(.sublogo){display:flex;align-items:center;align-self:stretch;padding-right:20px;margin-right:-12px;border-right:1px solid var(--edge-hi)}
+body[data-site="ced"] .top .logo:not(.sublogo) img{width:150px}
+@media (max-width:1240px){body[data-site="ced"] .tools .site-pill.back{display:none}}
+@media (max-width:1700px){body[data-site="ced"] .sublogo span{display:none}}
+body[data-site="ced"] .nav a{white-space:nowrap}
+@media (max-width:640px){body[data-site="ced"] .top .logo:not(.sublogo){padding-right:12px;margin-right:-4px}body[data-site="ced"] .top .logo:not(.sublogo) img{width:112px}}
 @media (max-width:640px){.tools .lang{display:none}.m-lang{display:block}}
 /* hero sentence breaks only between clauses on wide screens */
 @media (min-width:961px){.hero .side .ln{display:block;white-space:nowrap}}
@@ -747,7 +755,7 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" data-for="ri" href="#/" aria-label="SNU Robotics Institute home"><img src="../assets/e5b92e2e18.png" alt="SNU ROBOTICS" width="300" height="20"></a>
+    <a class="logo" data-for="ri ced" href="#/" aria-label="SNU Robotics Institute home"><img src="../assets/e5b92e2e18.png" alt="SNU ROBOTICS" width="300" height="20"></a>
     <a class="logo sublogo" data-for="nrl" href="#/nrl/" aria-label="National Research Lab home"><img src="../assets/nrl-en.png" alt="National Research Lab, NRL 2.0" width="68" height="36"><span><b>Human-Centered Physical AI Robotics Institute</b><small>SNU Robotics Institute · NRL 2.0</small></span></a>
     <a class="logo sublogo" data-for="ced" href="#/ced/" aria-label="Creative Engineering Design home"><span class="ced-mark">CED</span><span><b>Creative Engineering Design</b></span></a>
     <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
