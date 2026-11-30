@@ -278,11 +278,21 @@ def build(dist):
                 text = ' '.join(x for x in paras if len(x) > 25)
                 if len(text) > 150:
                     text = text[:150].rsplit(' ', 1)[0] + '…'
-                desc = f'{name} | {text}' if len(text) > 40 else f'{name} | {cfg["site"]}'
+                desc = text if len(text) > 40 else f'{name} | {cfg["site"]}'
                 head = set_head(head, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{attr(desc)}">')
                 head = set_head(head, r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{attr(desc)}">')
                 head = set_head(head, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{attr(title)}">')
-                head = set_head(head, r'<script type="application/ld\+json">.*?</script>\n?', '')
+                # where the page sits in the site (home > 소식 > article), so search engines can tell menu pages from articles
+                trail = [(cfg['site'], HOST + cfg['base'] + '/')]
+                parent = '/updates/' if re.fullmatch(r'/updates/[^/]+/', route) else '/nrl/' if route.startswith('/nrl/') and route != '/nrl/' else None
+                if parent and parent in sections:
+                    ptag = SECTION.match(sections[parent]).group(0)
+                    trail.append((html.unescape(re.search(r'data-title="([^"]*)"', ptag).group(1)), HOST + cfg['base'] + parent))
+                trail.append((name, HOST + cfg['base'] + route))
+                crumbs = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+                    {'@type': 'ListItem', 'position': n + 1, 'name': label, 'item': link} for n, (label, link) in enumerate(trail)]},
+                    ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+                head = set_head(head, r'<script type="application/ld\+json">.*?</script>\n?', f'<script type="application/ld+json">{crumbs}</script>\n')
             head = set_head(head, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">')
             head = set_head(head, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
             head = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?', '', head)
