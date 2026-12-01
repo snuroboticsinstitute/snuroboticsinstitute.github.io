@@ -1649,7 +1649,7 @@ f.append(nav,el('p','rs-asof',last?T.asof.replace('%s',pick(last.label)):T.none)
 (d.categories||[]).forEach(function(c){var s=el('section','rs-cat');s.id='rs-'+c.id;s.append(el('h2','h-md',pick(c.name)));var ul=el('ul','rs-grid');
 (c.items||[]).forEach(function(it){var li=el('li','panel'),v=tot[it.id]||0,n=last?+((last.values||{})[it.id])||0:0,st=el('strong','',v?fmt(v):'—');
 if(v&&pick(it.unit))st.append(el('em','',pick(it.unit)));li.append(st);if(v&&n>0)li.append(el('span','rs-d',T.d.replace('%s',fmt(n))));
-li.append(el('b','',pick(it.name)),el('small','',pick(it.desc)));ul.append(li);});s.append(ul);f.append(s);});
+li.append(el('b','',pick(it.name)));ul.append(li);});s.append(ul);f.append(s);});
 host.replaceChildren(f);}).catch(function(){});})();
 </script>
 </body>
