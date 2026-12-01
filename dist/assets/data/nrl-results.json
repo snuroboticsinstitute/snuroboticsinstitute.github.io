@@ -1,0 +1,426 @@
+{
+  "_comment": "국가연구소 성과(/nrl/results/). quarters에 분기마다 그 분기에 새로 생긴 실적(증가분)을 넣으면 화면이 누적값과 이번 분기 증가분을 계산해 보여 줍니다. quarters가 비어 있으면 \"준비 중\"이 보입니다. 값이 없거나 0인 항목은 —로 보입니다.",
+  "categories": [
+    {
+      "id": "academic",
+      "name": {
+        "ko": "연구·학술",
+        "en": "Research & Scholarship"
+      },
+      "items": [
+        {
+          "id": "papers",
+          "name": {
+            "ko": "논문",
+            "en": "Papers"
+          },
+          "desc": {
+            "ko": "게재·게재확정·투고 중 논문 (사사 없는 관련 논문 포함)",
+            "en": "Published, accepted and submitted papers, including related papers without NRL acknowledgment"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "conferences",
+          "name": {
+            "ko": "학술대회",
+            "en": "Conferences"
+          },
+          "desc": {
+            "ko": "국내외 학술발표 및 학회 참가",
+            "en": "Presentations and participation at conferences in Korea and abroad"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "degrees",
+          "name": {
+            "ko": "학위취득·인력양성",
+            "en": "Degrees & Researchers Trained"
+          },
+          "desc": {
+            "ko": "학위 취득, 연구인력 배출",
+            "en": "Degrees awarded and researchers trained"
+          },
+          "unit": {
+            "ko": "명",
+            "en": "people"
+          }
+        },
+        {
+          "id": "training",
+          "name": {
+            "ko": "교육·연수·교류",
+            "en": "Education & Exchange"
+          },
+          "desc": {
+            "ko": "교육·연수·워크숍·연구교류",
+            "en": "Courses, training, workshops and research exchanges"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "assets",
+      "name": {
+        "ko": "연구자산·지식재산",
+        "en": "Research Assets & IP"
+      },
+      "items": [
+        {
+          "id": "patents",
+          "name": {
+            "ko": "특허",
+            "en": "Patents"
+          },
+          "desc": {
+            "ko": "출원 및 등록 특허",
+            "en": "Patents filed and granted"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "software",
+          "name": {
+            "ko": "기타 지식재산권·SW",
+            "en": "Software & Other IP"
+          },
+          "desc": {
+            "ko": "소프트웨어, 저작권, 기타 지식재산",
+            "en": "Software, copyrights and other intellectual property"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "equipment",
+          "name": {
+            "ko": "연구시설·장비",
+            "en": "Facilities & Equipment"
+          },
+          "desc": {
+            "ko": "장비 도입·등록, 장비 관리실적",
+            "en": "Equipment acquired, registered and managed"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "data",
+          "name": {
+            "ko": "연구자료·성과물",
+            "en": "Datasets & Research Outputs"
+          },
+          "desc": {
+            "ko": "데이터셋, 연구자료 공개 및 구축",
+            "en": "Datasets and research materials built and released"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "name": {
+        "ko": "산학·사업화",
+        "en": "Industry & Commercialization"
+      },
+      "items": [
+        {
+          "id": "transfer",
+          "name": {
+            "ko": "기술이전·실시",
+            "en": "Technology Transfer & Licensing"
+          },
+          "desc": {
+            "ko": "기술이전 계약, 실시계약",
+            "en": "Technology transfer and licensing agreements"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "investment",
+          "name": {
+            "ko": "투자유치",
+            "en": "Investment Raised"
+          },
+          "desc": {
+            "ko": "투자 확약, 실제 투자 유치",
+            "en": "Committed and closed investment"
+          },
+          "unit": {
+            "ko": "억원",
+            "en": "KRW 100M"
+          }
+        },
+        {
+          "id": "prototypes",
+          "name": {
+            "ko": "사업화·시제품",
+            "en": "Prototypes & Commercialization"
+          },
+          "desc": {
+            "ko": "시제품, 사업화 추진",
+            "en": "Prototypes built and commercialization efforts"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "consulting",
+          "name": {
+            "ko": "산업지원·기술지도",
+            "en": "Industry Support & Consulting"
+          },
+          "desc": {
+            "ko": "기업 기술지도, 자문",
+            "en": "Technical guidance and advice for companies"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "revenue",
+          "name": {
+            "ko": "매출",
+            "en": "Revenue"
+          },
+          "desc": {
+            "ko": "사업화 관련 매출",
+            "en": "Revenue from commercialization"
+          },
+          "unit": {
+            "ko": "억원",
+            "en": "KRW 100M"
+          }
+        },
+        {
+          "id": "jobs",
+          "name": {
+            "ko": "고용",
+            "en": "Jobs Created"
+          },
+          "desc": {
+            "ko": "사업화 관련 고용",
+            "en": "Jobs created through commercialization"
+          },
+          "unit": {
+            "ko": "명",
+            "en": "people"
+          }
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": {
+        "ko": "국제협력",
+        "en": "International Collaboration"
+      },
+      "items": [
+        {
+          "id": "joint",
+          "name": {
+            "ko": "국제공동연구",
+            "en": "International Joint Research"
+          },
+          "desc": {
+            "ko": "해외 기관과의 공동연구 수행",
+            "en": "Joint research with institutions abroad"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "mou",
+          "name": {
+            "ko": "국제협력·MOU",
+            "en": "Partnerships & MOUs"
+          },
+          "desc": {
+            "ko": "국제협력 활동, MOU 체결·협의",
+            "en": "International partnerships and MOUs signed or under discussion"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "exchange",
+          "name": {
+            "ko": "국제기술교류",
+            "en": "International Exchange"
+          },
+          "desc": {
+            "ko": "해외 연구자 교류 및 기술교류",
+            "en": "Researcher and technology exchanges with partners abroad"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "validation",
+      "name": {
+        "ko": "검증·성과",
+        "en": "Validation & Recognition"
+      },
+      "items": [
+        {
+          "id": "clinical",
+          "name": {
+            "ko": "임상시험",
+            "en": "Clinical Trials"
+          },
+          "desc": {
+            "ko": "임상시험 계획 및 승인",
+            "en": "Clinical trial plans and approvals"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "preclinical",
+          "name": {
+            "ko": "비임상시험",
+            "en": "Preclinical Studies"
+          },
+          "desc": {
+            "ko": "비임상 평가·시험",
+            "en": "Preclinical evaluations and tests"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "certification",
+          "name": {
+            "ko": "인증·인허가",
+            "en": "Certifications & Approvals"
+          },
+          "desc": {
+            "ko": "인증, 인허가 취득·신청",
+            "en": "Certifications and regulatory approvals obtained or filed"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "standards",
+          "name": {
+            "ko": "표준화",
+            "en": "Standardization"
+          },
+          "desc": {
+            "ko": "표준화 회의·제정·제안",
+            "en": "Standards meetings, proposals and adoptions"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "awards",
+          "name": {
+            "ko": "수상·포상",
+            "en": "Awards"
+          },
+          "desc": {
+            "ko": "학술상, 기술상 등 포상",
+            "en": "Academic, technology and other awards"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "other",
+          "name": {
+            "ko": "기타 연구성과",
+            "en": "Other Outcomes"
+          },
+          "desc": {
+            "ko": "기타 NRL 연계 연구실적",
+            "en": "Other research outcomes linked to the NRL"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        },
+        {
+          "id": "workforce",
+          "name": {
+            "ko": "산업기술인력양성",
+            "en": "Industry Workforce Training"
+          },
+          "desc": {
+            "ko": "산업체 대상 인력양성",
+            "en": "Training programs for industry professionals"
+          },
+          "unit": {
+            "ko": "명",
+            "en": "people"
+          }
+        },
+        {
+          "id": "reuse",
+          "name": {
+            "ko": "타 R&D 활용",
+            "en": "Use in Other R&D"
+          },
+          "desc": {
+            "ko": "관련 기술·성과의 다른 R&D 활용",
+            "en": "Technologies and results reused in other R&D programs"
+          },
+          "unit": {
+            "ko": "건",
+            "en": ""
+          }
+        }
+      ]
+    }
+  ],
+  "quarters": []
+}
