@@ -1,5 +1,5 @@
 {
-  "_comment": "국가연구소 성과(/nrl/results/). quarters에 분기마다 그 분기에 새로 생긴 실적(증가분)을 넣으면 화면이 누적값과 이번 분기 증가분을 계산해 보여 줍니다. quarters가 비어 있으면 \"준비 중\"이 보입니다. 값이 없거나 0인 항목은 —로 보입니다.",
+  "_comment": "국가연구소 성과(/nrl/results/). quarters에 분기마다 그 분기에 새로 생긴 실적(증가분)을 넣으면 화면이 누적값과 이번 분기 증가분을 계산해 보여 줍니다. quarters가 비어 있으면 \"준비 중\"이 보입니다. 값이 없거나 0인 항목은 —로 보입니다. lists.<항목 id>에는 건별 목록을 넣습니다(public이 true인 것만 화면에 보이고, 나머지는 건수만 \"게재 후 공개\"로 안내).",
   "categories": [
     {
       "id": "academic",
@@ -322,5 +322,603 @@
       ]
     }
   ],
-  "quarters": []
+  "quarters": [
+    {
+      "label": {
+        "ko": "1차년도(2026)",
+        "en": "Year 1 (2026)"
+      },
+      "source": "NRL2.0_1차년도_성과집계(제출통계).xlsx · iris 등록된 성과 시트",
+      "values": {
+        "papers": 36,
+        "conferences": 61,
+        "degrees": 7,
+        "data": 2,
+        "exchange": 1,
+        "clinical": 2,
+        "awards": 1,
+        "workforce": 1
+      }
+    }
+  ],
+  "lists": {
+    "papers": [
+      {
+        "title": "Completion Aware Guidance for World Action Models",
+        "venue": "NeurIPS 2026 WS - Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+        "date": "2026-12",
+        "doi": "",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC2",
+        "prof": {
+          "ko": "곽노준",
+          "en": "Kwak, Nojun"
+        }
+      },
+      {
+        "title": "3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability",
+        "venue": "The 1st Workshop on Physical World AI: Geometry, Characteristics, and Multimodal Sensing (NeurIPS 2026)",
+        "date": "2026-12",
+        "doi": "",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC2",
+        "prof": {
+          "ko": "곽노준",
+          "en": "Kwak, Nojun"
+        }
+      },
+      {
+        "title": "Fractional Power-of-Two Quantization for Efficient and Effective Multiplier-Free LLM Inference",
+        "venue": "NeurIPS 2026",
+        "date": "2026-12",
+        "doi": "",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC2",
+        "prof": {
+          "ko": "곽노준",
+          "en": "Kwak, Nojun"
+        }
+      },
+      {
+        "title": "Advancing Entropy-Level Credit Assignment in RLVR via Proximal Entropy Policy Optimization",
+        "venue": "NeurIPS 2026",
+        "date": "2026-12",
+        "doi": "",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC2",
+        "prof": {
+          "ko": "곽노준",
+          "en": "Kwak, Nojun"
+        }
+      },
+      {
+        "title": "Thermal-regulating smart windows for a sustainable future",
+        "venue": "communications materials",
+        "date": "2026-11",
+        "doi": "10.1038/s43246-026-01431-3",
+        "status": {
+          "ko": "게재",
+          "en": "Published"
+        },
+        "public": true,
+        "group": "TC1",
+        "prof": {
+          "ko": "고승환",
+          "en": "Ko, Seung Hwan"
+        }
+      },
+      {
+        "title": "Radiative cooling: transparency across the spectrum",
+        "venue": "Materials Today",
+        "date": "2026-11",
+        "doi": "10.1016/j.mattod.2026.103516",
+        "status": {
+          "ko": "게재",
+          "en": "Published"
+        },
+        "public": true,
+        "group": "TC1",
+        "prof": {
+          "ko": "고승환",
+          "en": "Ko, Seung Hwan"
+        }
+      },
+      {
+        "title": "Tailoring low-frequency complete flexural bandgap with rotation-stiffening meta-plate",
+        "venue": "International Journal of Mechanical Sciences",
+        "date": "2026-11",
+        "doi": "",
+        "status": {
+          "ko": "게재",
+          "en": "Published"
+        },
+        "public": true,
+        "group": "TC3",
+        "prof": {
+          "ko": "오주환",
+          "en": "Oh, Joo Hwan"
+        }
+      },
+      {
+        "title": "An Active Elastic Metasurface for Simultaneous and Independent Tailoring of Different Wave Modes",
+        "venue": "Advanced Functional Materials",
+        "date": "2026-11",
+        "doi": "",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC3",
+        "prof": {
+          "ko": "오주환",
+          "en": "Oh, Joo Hwan"
+        }
+      },
+      {
+        "title": "휴머노이드 로봇의 신체 움직임을 위한 온톨로지 개발",
+        "venue": "",
+        "date": "2026-11",
+        "doi": "",
+        "status": {
+          "ko": "연구 진행 중",
+          "en": "In progress"
+        },
+        "public": false,
+        "group": "TC4",
+        "prof": {
+          "ko": "김현의",
+          "en": "Kim, Hyeoneui"
+        }
+      },
+      {
+        "title": "PoLAR: Factorizing Extent and Mode in Latent Actions for Robot Policy Learning",
+        "venue": "Proceedings of the Conference on Robot Learning (CoRL 2026)",
+        "date": "2026-11",
+        "doi": "10.48550/arXiv.2606.21139",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC2",
+        "prof": {
+          "ko": "김태섭",
+          "en": "Kim, Taesup"
+        }
+      },
+      {
+        "title": "What Makes Video World Model Latents Action-Relevant: Prediction over Reconstruction",
+        "venue": "Proceedings of the Conference on Robot Learning (CoRL 2026)",
+        "date": "2026-11",
+        "doi": "10.48550/arXiv.2606.07687",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC2",
+        "prof": {
+          "ko": "김태섭",
+          "en": "Kim, Taesup"
+        }
+      },
+      {
+        "title": "Sequential Development of Task Representation from Hippocampus to Prefrontal Cortex Supports Goal-Directed Spatial Navigation",
+        "venue": "Nature Communications",
+        "date": "2026-11",
+        "doi": "10.1101/2025.10.05.680599",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC2",
+        "prof": {
+          "ko": "이인아",
+          "en": "Lee, Inah"
+        }
+      },
+      {
+        "title": "Coexisting but dissociable place and spatial view codes in the primate hippocampus",
+        "venue": "Nature Communications",
+        "date": "2026-11",
+        "doi": "10.64898/2026.07.20.739519",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC2",
+        "prof": {
+          "ko": "이인아",
+          "en": "Lee, Inah"
+        }
+      },
+      {
+        "title": "How visual scenes recruit spatial maps: threshold-gated activation in CA3 versus continuous integration in CA1",
+        "venue": "PLOS Biology",
+        "date": "2026-11",
+        "doi": "10.64898/2026.07.22.740220",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC2",
+        "prof": {
+          "ko": "이인아",
+          "en": "Lee, Inah"
+        }
+      },
+      {
+        "title": "Gait analysis of a Korean population-based cohort",
+        "venue": "Scientific Report",
+        "date": "2026-11",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC3",
+        "prof": {
+          "ko": "박문석",
+          "en": "Park, Moon Seok"
+        }
+      },
+      {
+        "title": "EmoMap: A framework for mapping emotional transitions of Colour-Material-Finish (CMF) interactions in sustainable fashion",
+        "venue": "The Design Journal",
+        "date": "2026-10",
+        "doi": "10.1080/14606925.2026.2747808",
+        "status": {
+          "ko": "게재",
+          "en": "Published"
+        },
+        "public": true,
+        "group": "TC4",
+        "prof": {
+          "ko": "박주연",
+          "en": "Park, Juyeon"
+        }
+      },
+      {
+        "title": "How Representational Priors Shape Generalization in World Action Models",
+        "venue": "arXiv preprint",
+        "date": "2026-10",
+        "doi": "10.48550/arXiv.2610.29168",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC2",
+        "prof": {
+          "ko": "김태섭",
+          "en": "Kim, Taesup"
+        }
+      },
+      {
+        "title": "Epigenetics in cancer: from mechanisms to precision medicine",
+        "venue": "Molecular Oncology",
+        "date": "2026-10",
+        "doi": "10.1002/1878-0261.70340",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC4",
+        "prof": {
+          "ko": "백성희",
+          "en": "Baek, Sung Hee"
+        }
+      },
+      {
+        "title": "Kirigami meta-sheet for enhanced impact absorption",
+        "venue": "",
+        "date": "2026-09",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC3",
+        "prof": {
+          "ko": "김도년",
+          "en": "Kim, Do-Nyun"
+        }
+      },
+      {
+        "title": "Temperature-constrained topology optimization design of geometrically nonlinear self-weight structures",
+        "venue": "",
+        "date": "2026-09",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC3",
+        "prof": {
+          "ko": "김도년",
+          "en": "Kim, Do-Nyun"
+        }
+      },
+      {
+        "title": "An adaptive concurrent design optimization method under thermal-mechanical buckling constraints",
+        "venue": "",
+        "date": "2026-09",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC3",
+        "prof": {
+          "ko": "김도년",
+          "en": "Kim, Do-Nyun"
+        }
+      },
+      {
+        "title": "The adaptive role of the knee joint in maintaining the orbital stability during slope walking",
+        "venue": "Royal Society Open Science",
+        "date": "2026-09",
+        "doi": "10.1098/rsos.252138",
+        "status": {
+          "ko": "게재",
+          "en": "Published"
+        },
+        "public": true,
+        "group": "TC3",
+        "prof": {
+          "ko": "안주은",
+          "en": "Ahn, Jooeun"
+        }
+      },
+      {
+        "title": "자율 로봇 및 휴머노이드 로봇 온톨로지 비교",
+        "venue": "",
+        "date": "2026-09",
+        "doi": "",
+        "status": {
+          "ko": "연구 진행 중",
+          "en": "In progress"
+        },
+        "public": false,
+        "group": "TC4",
+        "prof": {
+          "ko": "김현의",
+          "en": "Kim, Hyeoneui"
+        }
+      },
+      {
+        "title": "The Low-Rank Structure of VLA Reinforcement Learning",
+        "venue": "",
+        "date": "2026-09",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC4",
+        "prof": {
+          "ko": "조요한",
+          "en": "Jo, Yohan"
+        }
+      },
+      {
+        "title": "Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults",
+        "venue": "",
+        "date": "2026-09",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC4",
+        "prof": {
+          "ko": "조요한",
+          "en": "Jo, Yohan"
+        }
+      },
+      {
+        "title": "Where Predictive Supervision Goes Shapes What VLA Policies Learn",
+        "venue": "arXiv preprint",
+        "date": "2026-09",
+        "doi": "10.48550/arXiv.2609.36645",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC2",
+        "prof": {
+          "ko": "김태섭",
+          "en": "Kim, Taesup"
+        }
+      },
+      {
+        "title": "Explainable quantum neural networks for multi-material topology optimization",
+        "venue": "",
+        "date": "2026-07",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC3",
+        "prof": {
+          "ko": "김도년",
+          "en": "Kim, Do-Nyun"
+        }
+      },
+      {
+        "title": "Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large Language Models",
+        "venue": "Proceedings of the 43rd International Conference on Machine Learning",
+        "date": "2026-07",
+        "doi": "",
+        "status": {
+          "ko": "게재",
+          "en": "Published"
+        },
+        "public": true,
+        "group": "TC4",
+        "prof": {
+          "ko": "조요한",
+          "en": "Jo, Yohan"
+        }
+      },
+      {
+        "title": "RobotValues: Evaluating Household Robots When Human Values Conflict",
+        "venue": "",
+        "date": "2026-06",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC4",
+        "prof": {
+          "ko": "조요한",
+          "en": "Jo, Yohan"
+        }
+      },
+      {
+        "title": "Uncovering Vulnerability of Vision-Language-Action Models under Joint-Level Physical Faults",
+        "venue": "arXiv preprint",
+        "date": "2026-06",
+        "doi": "10.48550/arXiv.2606.10501",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC2",
+        "prof": {
+          "ko": "김태섭",
+          "en": "Kim, Taesup"
+        }
+      },
+      {
+        "title": "Learning to Act Robustly with View-Invariant Latent Actions",
+        "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)",
+        "date": "2026-06",
+        "doi": "10.48550/arXiv.2601.02994",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC2",
+        "prof": {
+          "ko": "김태섭",
+          "en": "Kim, Taesup"
+        }
+      },
+      {
+        "title": "SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents",
+        "venue": "The Fourteenth International Conference on Learning Representations",
+        "date": "2026-04",
+        "doi": "",
+        "status": {
+          "ko": "게재",
+          "en": "Published"
+        },
+        "public": true,
+        "group": "TC4",
+        "prof": {
+          "ko": "조요한",
+          "en": "Jo, Yohan"
+        }
+      },
+      {
+        "title": "Sparse Imagination for Efficient Visual World Model Planning",
+        "venue": "International Conference on Learning Representations (ICLR 2026)",
+        "date": "2026-04",
+        "doi": "10.48550/arXiv.2506.01392",
+        "status": {
+          "ko": "게재확정",
+          "en": "Accepted"
+        },
+        "public": true,
+        "group": "TC2",
+        "prof": {
+          "ko": "김태섭",
+          "en": "Kim, Taesup"
+        }
+      },
+      {
+        "title": "Effects of external hand force modeling on validity of inverse analysis of lifting",
+        "venue": "iScience",
+        "date": "2026-01",
+        "doi": "10.1016/j.isci.2025.114146",
+        "status": {
+          "ko": "게재",
+          "en": "Published"
+        },
+        "public": true,
+        "group": "TC3",
+        "prof": {
+          "ko": "안주은",
+          "en": "Ahn, Jooeun"
+        }
+      },
+      {
+        "title": "Reducing Personalization Time in Human-in-the-Loop Optimization of Exoskeleton Assistance under Noisy Measurements",
+        "venue": "IEEE Robotics and Automation Letters",
+        "date": "",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC2",
+        "prof": {
+          "ko": "김진수",
+          "en": "Kim, Jinsoo"
+        }
+      },
+      {
+        "title": "Personalized Hip Assistance to Improve Gait Performance in Individuals with Parkinson’s Disease",
+        "venue": "Journal of NeuroEngineering and Rehabilitation",
+        "date": "",
+        "doi": "",
+        "status": {
+          "ko": "투고 중",
+          "en": "Under review"
+        },
+        "public": false,
+        "group": "TC2",
+        "prof": {
+          "ko": "김진수",
+          "en": "Kim, Jinsoo"
+        }
+      }
+    ]
+  }
 }
