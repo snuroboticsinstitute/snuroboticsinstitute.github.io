@@ -715,6 +715,17 @@ body[data-site="ced"] .nav a{white-space:nowrap}
 .rs-grid strong em{font-style:normal;font-size:15px;font-weight:600;margin-left:4px}
 .rs-grid .rs-d{display:block;margin-top:6px;font-size:13px;color:var(--accent);opacity:.8}
 .rs-grid b{display:block;margin-top:14px;font-size:16px}
+.rs-grid li.rs-btn{cursor:pointer;transition:border-color .2s}
+.rs-grid li.rs-btn:hover,.rs-grid li.rs-btn:focus-visible,.rs-grid li.rs-btn[aria-expanded="true"]{border-color:var(--accent)}
+.rs-grid .rs-more{display:block;margin-top:8px;font-size:13px;color:var(--accent)}
+.rs-list{margin:8px 0 0;padding:24px 28px}
+.rs-list h3{margin:0 0 12px;font-size:17px}
+.rs-list ol{margin:0;padding:0 0 0 1.4em}
+.rs-list li{margin:0 0 12px;line-height:1.5}
+.rs-list li a{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--edge-hi)}
+.rs-list li a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.rs-list li small{display:block;margin-top:2px;font-size:13px;color:var(--ink-2)}
+.rs-list .rs-note{margin:8px 0 0;font-size:13px;color:var(--ink-2)}
 .rs-grid small{display:block;margin-top:4px;font-size:13px;line-height:1.5;color:var(--ink-2)}
 @media (max-width:960px){.rs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:420px){.rs-grid li{padding:16px}.rs-grid small{display:none}}
@@ -1592,7 +1603,7 @@ addEventListener('hashchange',fromHash);fromHash();})();
 <script>
 /* NRL outcomes: /assets/data/nrl-results.json -> cumulative totals and this quarter's increase. Empty quarters = "coming soon" stays. */
 (function(){var host=document.querySelector('[data-rs]');if(!host)return;var en=document.documentElement.lang==='en';
-var T=en?{jump:'Outcome areas',asof:'As of %s · cumulative since 2026',d:'+%s this quarter',none:'Quarterly figures are being compiled.'}:{jump:'성과 분야',asof:'%s 기준 · 2026년 사업 시작부터 누적',d:'이번 분기 +%s',none:'분기별 실적을 집계하고 있습니다.'};
+var T=en?{jump:'Outcome areas',asof:'As of %s · cumulative since 2026',d:'+%s this quarter',none:'Quarterly figures are being compiled.',more:'View list',list:'%s list',shown:'%s listed',hide:'%s more (under review or in progress) will be listed once published.'}:{jump:'성과 분야',asof:'%s 기준 · 2026년 사업 시작부터 누적',d:'이번 분기 +%s',none:'분기별 실적을 집계하고 있습니다.',more:'목록 보기',list:'%s 목록',shown:'%s건 공개',hide:'투고 중이거나 진행 중인 %s건은 게재된 뒤 공개합니다.'};
 var pick=function(v){return v&&typeof v==='object'?(v[en?'en':'ko']||v.ko||''):(v||'');};
 var el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
 var fmt=function(n){return (Math.round(n*10)/10).toLocaleString(en?'en-US':'ko-KR');};
@@ -1604,8 +1615,8 @@ var f=document.createDocumentFragment(),nav=el('nav','rs-jump');nav.setAttribute
 f.append(nav,el('p','rs-asof',last?T.asof.replace('%s',pick(last.label)):T.none));
 (d.categories||[]).forEach(function(c){var s=el('section','rs-cat');s.id='rs-'+c.id;s.append(el('h2','h-md',pick(c.name)));var ul=el('ul','rs-grid');
 (c.items||[]).forEach(function(it){var li=el('li','panel'),v=tot[it.id]||0,n=last?+((last.values||{})[it.id])||0:0,st=el('strong','',v?fmt(v):'—');
-if(v&&pick(it.unit))st.append(el('em','',pick(it.unit)));li.append(st);if(v&&n>0)li.append(el('span','rs-d',T.d.replace('%s',fmt(n))));
-li.append(el('b','',pick(it.name)));ul.append(li);});s.append(ul);f.append(s);});
+if(v&&pick(it.unit))st.append(el('em','',pick(it.unit)));li.append(st);if(v&&n>0&&qs.length>1)li.append(el('span','rs-d',T.d.replace('%s',fmt(n))));
+li.append(el('b','',pick(it.name)));var L=(d.lists||{})[it.id];if(L&&L.length){li.className='panel rs-btn';li.tabIndex=0;li.setAttribute('role','button');li.setAttribute('aria-expanded','false');li.append(el('span','rs-more',T.more+' ▾'));var go=function(){var open=li.getAttribute('aria-expanded')==='true',old=s.querySelector('.rs-list');if(old)old.remove();s.querySelectorAll('.rs-btn').forEach(function(b){b.setAttribute('aria-expanded','false');});if(open)return;li.setAttribute('aria-expanded','true');var box=el('div','panel rs-list'),pub=L.filter(function(x){return x.public;});box.append(el('h3','',T.list.replace('%s',pick(it.name))+' · '+T.shown.replace('%s',pub.length)));var ol=el('ol');pub.forEach(function(x){var r=el('li'),t=x.doi?el('a','',x.title):el('span','',x.title);if(x.doi){t.href='https://doi.org/'+x.doi;t.target='_blank';t.rel='noopener noreferrer';}r.append(t,el('small','',[x.venue,(x.date||'').replace('-','.'),pick(x.status),x.group+' · '+pick(x.prof)].filter(Boolean).join(' · ')));ol.append(r);});box.append(ol);var h=L.length-pub.length;if(h)box.append(el('p','rs-note',T.hide.replace('%s',h)));ul.after(box);};li.addEventListener('click',go);li.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});}ul.append(li);});s.append(ul);f.append(s);});
 host.replaceChildren(f);}).catch(function(){});})();
 </script>
 </body>
