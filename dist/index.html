@@ -168,8 +168,8 @@ a.u:hover,a:hover .u{text-decoration-color:var(--accent);color:var(--accent)}
 .eco{margin-top:96px;border-top:1px solid var(--line)}
 .eco-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .eco-col{padding:28px 28px 30px}   /* glass panels, like the cards */
-.eco-col h3{font-size:44px;line-height:1.1;letter-spacing:-.035em;color:var(--ink)}
-.eco-col .line{margin:10px 0 0;font-size:15px;color:var(--accent)}
+.eco-col h3{font-size:44px;line-height:1.1;letter-spacing:-.035em;color:var(--accent)}
+.eco-col .line{margin:10px 0 0;font-size:15px;color:var(--ink-2)}
 .eco-col h4{margin:28px 0 8px;font-size:19px;line-height:1.45;font-weight:700}
 .eco-col p{margin:0 0 16px;font-size:16px;color:var(--ink-2)}
 .eco-col a{font-weight:600}
@@ -180,19 +180,21 @@ a.u:hover,a:hover .u{text-decoration-color:var(--accent);color:var(--accent)}
 .loop p b{color:var(--ink)}
 
 /* engage: the one band in the point colour, with type and rules in the footer's dark grey */
-.engage{margin-top:96px;background:var(--accent);color:var(--band-ink);--band-ink:#25282E;--band-ink-2:rgba(37,40,46,.74)}
+.engage{margin-top:96px;background:var(--glass);border-top:1px solid var(--edge);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);color:var(--band-ink);--band-ink:var(--ink);--band-ink-2:var(--ink-2)}
 .engage .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;padding-top:48px;padding-bottom:56px}
 .engage h2{font-size:clamp(30px,3.2vw,44px);line-height:1.2;letter-spacing:-.03em}
 .engage .lede{margin:16px 0 0;color:var(--band-ink-2);font-size:16px}
-.engage .lede a{color:var(--band-ink);font-weight:600;text-decoration-color:rgba(37,40,46,.5)}
+.engage .lede a{color:var(--band-ink);font-weight:600;text-decoration-color:var(--edge-hi)}
 .engage .lede a:hover{color:var(--band-ink);text-decoration-color:var(--band-ink)}
 .engage ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--band-ink)}
-.engage li{border-bottom:1px solid rgba(37,40,46,.28)}
+.engage li{border-bottom:1px solid var(--edge)}
 .engage .row{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:68px;padding:12px 0;font-size:20px;font-weight:600;text-decoration:none;color:var(--band-ink)}
 .engage a.row:hover{text-decoration:underline;text-underline-offset:.25em}
 .engage a.row:active{color:var(--band-ink-2)}
 .engage .row.off{color:var(--band-ink-2)}
 .engage .row small{font-size:14px;font-weight:400;color:var(--band-ink-2);white-space:nowrap}
+.engage .row small[aria-hidden="true"]{font-size:18px;color:var(--accent)}
+.engage a.row:hover{color:var(--accent)}
 .engage :focus-visible{outline-color:var(--band-ink)}
 
 /* footer */
