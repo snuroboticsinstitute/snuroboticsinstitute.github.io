@@ -309,6 +309,9 @@ def build(dist):
                     pics = re.findall(r'<img\b[^>]*\bsrc="(/?(?:\.\./)?assets/[^"]+)"', body_html.group(1)) if body_html else []
                     if pics:
                         art['image'] = [HOST + '/assets/' + x.split('assets/', 1)[1] for x in pics[:3]]
+                        # sharing an article shows its own first picture instead of the site's logo card
+                        head = re.sub(r'<meta property="og:image" content="[^"]*">\n<meta property="og:image:width" content="\d+">\n<meta property="og:image:height" content="\d+">',
+                                      f'<meta property="og:image" content="{art["image"][0]}">', head, count=1)
                     extra = '<script type="application/ld+json">' + json.dumps(art, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>\n'
                 head = set_head(head, r'<script type="application/ld\+json">.*?</script>\n?', f'<script type="application/ld+json">{crumbs}</script>\n{extra}')
             else:
