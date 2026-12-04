@@ -686,37 +686,37 @@
     ],
     "conferences": [
       {
-        "title": "Neurips 2026 WS - Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+        "title": "Completion Aware Guidance for World Action Models",
         "sub": {
-          "ko": "포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
-          "en": "Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
+          "ko": "NeurIPS 2026 Workshop on Robot Learning with World Models · 포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
+          "en": "NeurIPS 2026 Workshop on Robot Learning with World Models · Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
         },
         "date": "2026.12",
         "public": true
       },
       {
-        "title": "The 1st Workshop on Physical World AI: Geometry, Characteristics, and Multimodal Sensing (NeurIPS 2026)",
+        "title": "3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability",
         "sub": {
-          "ko": "포스터발표 · 2026.12 · 미국 · TC2 · 곽노준",
-          "en": "Poster · 2026.12 · USA · TC2 · Kwak, Nojun"
+          "ko": "NeurIPS 2026 Workshop on Physical World AI · 포스터발표 · 2026.12 · 미국 · TC2 · 곽노준",
+          "en": "NeurIPS 2026 Workshop on Physical World AI · Poster · 2026.12 · USA · TC2 · Kwak, Nojun"
         },
         "date": "2026.12",
         "public": true
       },
       {
-        "title": "NeurIPS 2026",
+        "title": "Fractional Power-of-Two Quantization for Efficient and Effective Multiplier-Free LLM Inference",
         "sub": {
-          "ko": "포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
-          "en": "Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
+          "ko": "NeurIPS 2026 · 포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
+          "en": "NeurIPS 2026 · Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
         },
         "date": "2026.12",
         "public": true
       },
       {
-        "title": "NeurIPS 2026",
+        "title": "Advancing Entropy-Level Credit Assignment in RLVR via Proximal Entropy Policy Optimization",
         "sub": {
-          "ko": "포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
-          "en": "Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
+          "ko": "NeurIPS 2026 · 포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
+          "en": "NeurIPS 2026 · Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
         },
         "date": "2026.12",
         "public": true
@@ -767,19 +767,19 @@
         "public": true
       },
       {
-        "title": "2026 대한의료정보학회 추계학술대회",
+        "title": "AI는 관계를 대체하는가, 매개하는가: 개념분석을 중심으로",
         "sub": {
-          "ko": "구두발표 · 2026.11 · 대한민국 · TC4 · 김현의",
-          "en": "Oral · 2026.11 · Korea · TC4 · Kim, Hyeoneui"
+          "ko": "2026 대한의료정보학회 추계학술대회 · 구두발표 · 2026.11 · 대한민국 · TC4 · 김현의",
+          "en": "2026 KOSMI Fall Conference · Oral · 2026.11 · Korea · TC4 · Kim, Hyeoneui"
         },
         "date": "2026.11",
         "public": true
       },
       {
-        "title": "2026 대한의료정보학회 추계학술대회",
+        "title": "수용을 넘어 적합성으로: 재가노인 로봇에 대한 주제범위고찰",
         "sub": {
-          "ko": "구두발표 · 2026.11 · 대한민국 · TC4 · 김현의",
-          "en": "Oral · 2026.11 · Korea · TC4 · Kim, Hyeoneui"
+          "ko": "2026 대한의료정보학회 추계학술대회 · 구두발표 · 2026.11 · 대한민국 · TC4 · 김현의",
+          "en": "2026 KOSMI Fall Conference · Oral · 2026.11 · Korea · TC4 · Kim, Hyeoneui"
         },
         "date": "2026.11",
         "public": true
@@ -947,37 +947,37 @@
         "public": true
       },
       {
-        "title": "7th International Conference on NeuroRehabilitation (ICNR 2026)",
+        "title": "Effects of Unilateral Hip Assistance and Resistance on Gait Adaptation",
         "sub": {
-          "ko": "포스터발표 · 2026.10 · 대한민국 · TC3 · 안주은",
-          "en": "Poster · 2026.10 · Korea · TC3 · Ahn, Jooeun"
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 포스터발표 · 2026.10 · 대한민국 · TC3 · 안주은",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Poster · 2026.10 · Korea · TC3 · Ahn, Jooeun"
         },
         "date": "2026.10",
         "public": true
       },
       {
-        "title": "7th International Conference on NeuroRehabilitation (ICNR2026)",
+        "title": "Short-term Transfer of Propulsion-Targeted Treadmill Training to Overground Gait Symmetry and Weaker-Limb Ankle Joint Entropy in Older Adults",
         "sub": {
-          "ko": "구두발표 · 2026.10 · 대한민국 · TC3 · 안주은",
-          "en": "Oral · 2026.10 · Korea · TC3 · Ahn, Jooeun"
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 구두발표 · 2026.10 · 대한민국 · TC3 · 안주은",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Oral · 2026.10 · Korea · TC3 · Ahn, Jooeun"
         },
         "date": "2026.10",
         "public": false
       },
       {
-        "title": "7th International Conference on NeuroRehabilitation (ICNR 2026)",
+        "title": "After-effects of Step Length Asymmetry Induced by a Commercial Hip Exoskeleton",
         "sub": {
-          "ko": "구두발표 · 2026.10 · 대한민국 · TC3 · 안주은",
-          "en": "Oral · 2026.10 · Korea · TC3 · Ahn, Jooeun"
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 구두발표 · 2026.10 · 대한민국 · TC3 · 안주은",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Oral · 2026.10 · Korea · TC3 · Ahn, Jooeun"
         },
         "date": "2026.10",
         "public": true
       },
       {
-        "title": "7th International Conference on NeuroRehabilitation (ICNR2026)",
+        "title": "RiCTO: Residual-informed Contact Transition Optimization for Improved Spinal Joint Load Estimation in Lifting Simulations",
         "sub": {
-          "ko": "포스터발표 · 2026.10 · 대한민국 · TC3 · 안주은",
-          "en": "Poster · 2026.10 · Korea · TC3 · Ahn, Jooeun"
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 포스터발표 · 2026.10 · 대한민국 · TC3 · 안주은",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Poster · 2026.10 · Korea · TC3 · Ahn, Jooeun"
         },
         "date": "2026.10",
         "public": true
@@ -1073,100 +1073,100 @@
         "public": true
       },
       {
-        "title": "AEpiA 2026 Conference, Decoding Epigenetics: Mechanisms, Models, Medicines",
+        "title": "Epigenetic code in health and disease",
         "sub": {
-          "ko": "초청강연 · 2026.09 · Australia · TC4 · 백성희",
-          "en": "Invited talk · 2026.09 · Australia · TC4 · Baek, Sung Hee"
+          "ko": "AEpiA 2026 Conference · 초청강연 · 2026.09 · Australia · TC4 · 백성희",
+          "en": "AEpiA 2026 Conference · Invited talk · 2026.09 · Australia · TC4 · Baek, Sung Hee"
         },
         "date": "2026.09",
         "public": true
       },
       {
-        "title": "제 12회 한국멀티스케일역학회 심포지엄(Korea Multi-scale Mechanics (KMSM2026) Symposium)",
+        "title": "Transferable multi-material topology prediction with mechanics-interpretable quantum observables",
         "sub": {
-          "ko": "포스터발표 · 2026.08 · 대한민국 · TC3 · 김도년",
-          "en": "Poster · 2026.08 · Korea · TC3 · Kim, Do-Nyun"
+          "ko": "제12회 한국멀티스케일역학회 심포지엄 (KMSM 2026) · 포스터발표 · 2026.08 · 대한민국 · TC3 · 김도년",
+          "en": "12th Korea Multi-scale Mechanics Symposium (KMSM 2026) · Poster · 2026.08 · Korea · TC3 · Kim, Do-Nyun"
         },
         "date": "2026.08",
         "public": true
       },
       {
-        "title": "제 12회 한국멀티스케일역학회 심포지엄(Korea Multi-scale Mechanics (KMSM2026) Symposium)",
+        "title": "Temperature-based optimization under compliance constraints",
         "sub": {
-          "ko": "포스터발표 · 2026.08 · 대한민국 · TC3 · 김도년",
-          "en": "Poster · 2026.08 · Korea · TC3 · Kim, Do-Nyun"
+          "ko": "제12회 한국멀티스케일역학회 심포지엄 (KMSM 2026) · 포스터발표 · 2026.08 · 대한민국 · TC3 · 김도년",
+          "en": "12th Korea Multi-scale Mechanics Symposium (KMSM 2026) · Poster · 2026.08 · Korea · TC3 · Kim, Do-Nyun"
         },
         "date": "2026.08",
         "public": true
       },
       {
-        "title": "제 12회 한국멀티스케일역학회 심포지엄(Korea Multi-scale Mechanics (KMSM2026) Symposium)",
+        "title": "Local–Global Effects of Contact Penalty Stiffness on the Explicit Snap-Through Response of a Snap-Fit Joint",
         "sub": {
-          "ko": "포스터발표 · 2026.08 · 대한민국 · TC3 · 김도년",
-          "en": "Poster · 2026.08 · Korea · TC3 · Kim, Do-Nyun"
+          "ko": "제12회 한국멀티스케일역학회 심포지엄 (KMSM 2026) · 포스터발표 · 2026.08 · 대한민국 · TC3 · 김도년",
+          "en": "12th Korea Multi-scale Mechanics Symposium (KMSM 2026) · Poster · 2026.08 · Korea · TC3 · Kim, Do-Nyun"
         },
         "date": "2026.08",
         "public": true
       },
       {
-        "title": "10th World Congress of Biomechanics (WCB 2026)",
+        "title": "RPE-based Identification of Fatigue-related Changes in Running Spatiotemporal Variability",
         "sub": {
-          "ko": "포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
-          "en": "Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
+          "ko": "10th World Congress of Biomechanics (WCB 2026) · 포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
+          "en": "10th World Congress of Biomechanics (WCB 2026) · Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
         },
         "date": "2026.07",
         "public": true
       },
       {
-        "title": "10th World Congress of Biomechanics (WCB 2026)",
+        "title": "Transfer Effects of Adaptive Propulsion Enhancement eXperience (APEX) Training on Gait Symmetry and Weak-Leg Joint Entropy During Overground Walking in Older Adults",
         "sub": {
-          "ko": "포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
-          "en": "Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
+          "ko": "10th World Congress of Biomechanics (WCB 2026) · 포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
+          "en": "10th World Congress of Biomechanics (WCB 2026) · Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
         },
         "date": "2026.07",
         "public": false
       },
       {
-        "title": "10th World Congress of Biomechanics (WCB 2026)",
+        "title": "Promoting Efficient Exploration in Predictive Musculoskeletal Simulation by Adopting a Stretch Reflex System",
         "sub": {
-          "ko": "포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
-          "en": "Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
+          "ko": "10th World Congress of Biomechanics (WCB 2026) · 포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
+          "en": "10th World Congress of Biomechanics (WCB 2026) · Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
         },
         "date": "2026.07",
         "public": true
       },
       {
-        "title": "10th World Congress of Biomechanics (WCB 2026)",
+        "title": "Compensatory Ankle Dorsiflexor Activation with a Unilateral Passive Knee Exoskeleton During Downhill Walking",
         "sub": {
-          "ko": "포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
-          "en": "Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
+          "ko": "10th World Congress of Biomechanics (WCB 2026) · 포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
+          "en": "10th World Congress of Biomechanics (WCB 2026) · Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
         },
         "date": "2026.07",
         "public": true
       },
       {
-        "title": "10th World Congress of Biomechanics (WCB 2026)",
+        "title": "Effects of Pool Depth on Swimming Performance: Application to the 200-m Freestyle",
         "sub": {
-          "ko": "구두발표 · 2026.07 · 캐나다 · TC3 · 안주은",
-          "en": "Oral · 2026.07 · Canada · TC3 · Ahn, Jooeun"
+          "ko": "10th World Congress of Biomechanics (WCB 2026) · 구두발표 · 2026.07 · 캐나다 · TC3 · 안주은",
+          "en": "10th World Congress of Biomechanics (WCB 2026) · Oral · 2026.07 · Canada · TC3 · Ahn, Jooeun"
         },
         "date": "2026.07",
         "public": true
       },
       {
-        "title": "10th World Congress of Biomechanics (WCB 2026)",
+        "title": "Referent-Configuration Imitation Learning (RCIL) for Predictive Musculoskeletal Simulation",
         "sub": {
-          "ko": "포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
-          "en": "Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
+          "ko": "10th World Congress of Biomechanics (WCB 2026) · 포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
+          "en": "10th World Congress of Biomechanics (WCB 2026) · Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
         },
         "date": "2026.07",
         "public": true
       },
       {
-        "title": "10th World Congress of Biomechanics (WCB 2026)",
+        "title": "Physiological vs. Perceptual Exercise Intensity Targeting in Spinal Cord Injury Users: A Pilot Comparison Study",
         "sub": {
-          "ko": "포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
-          "en": "Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
+          "ko": "10th World Congress of Biomechanics (WCB 2026) · 포스터발표 · 2026.07 · 캐나다 · TC3 · 안주은",
+          "en": "10th World Congress of Biomechanics (WCB 2026) · Poster · 2026.07 · Canada · TC3 · Ahn, Jooeun"
         },
         "date": "2026.07",
         "public": true
@@ -1217,19 +1217,19 @@
         "public": true
       },
       {
-        "title": "2026 ICNR",
+        "title": "Reducing Personalization Time for Exoskeleton Assistance Under Low Signal-to-Noise Ratio Conditions",
         "sub": {
-          "ko": "포스터발표 · TC2 · 김진수",
-          "en": "Poster · TC2 · Kim, Jinsoo"
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 포스터발표 · TC2 · 김진수",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Poster · TC2 · Kim, Jinsoo"
         },
         "date": "",
         "public": true
       },
       {
-        "title": "2026 ICNR",
+        "title": "Evaluation of Personalized Hip Assistance for Gait Improvement in Individuals with Parkinson’s Disease",
         "sub": {
-          "ko": "포스터발표 · TC2 · 김진수",
-          "en": "Poster · TC2 · Kim, Jinsoo"
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 포스터발표 · TC2 · 김진수",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Poster · TC2 · Kim, Jinsoo"
         },
         "date": "",
         "public": true
