@@ -1238,84 +1238,84 @@
     "degrees": [
       {
         "title": {
-          "ko": "이민재 · 박사 배출 · 기계공학부",
-          "en": "Ph.D. awarded · Mechanical Engineering"
+          "ko": "이민재 기계공학부 박사",
+          "en": "Ph.D., Mechanical Engineering"
         },
         "sub": {
-          "ko": "2026.08 · TC1 · 고승환",
-          "en": "2026.08 · TC1 · Ko, Seung Hwan"
+          "ko": "2026.08. 지도교수 TC1 고승환",
+          "en": "2026.08 · Advisor: Ko, Seung Hwan (TC1)"
         },
         "date": "2026.08",
         "public": true
       },
       {
         "title": {
-          "ko": "박정재 · 박사 배출 · 기계공학부",
-          "en": "Ph.D. awarded · Mechanical Engineering"
+          "ko": "박정재 기계공학부 박사",
+          "en": "Ph.D., Mechanical Engineering"
         },
         "sub": {
-          "ko": "2026.08 · TC1 · 고승환",
-          "en": "2026.08 · TC1 · Ko, Seung Hwan"
+          "ko": "2026.08. 지도교수 TC1 고승환",
+          "en": "2026.08 · Advisor: Ko, Seung Hwan (TC1)"
         },
         "date": "2026.08",
         "public": true
       },
       {
         "title": {
-          "ko": "김태겸 · 박사 배출 · 기계공학부",
-          "en": "Ph.D. awarded · Mechanical Engineering"
+          "ko": "김태겸 기계공학부 박사",
+          "en": "Ph.D., Mechanical Engineering"
         },
         "sub": {
-          "ko": "2026.08 · TC1 · 고승환",
-          "en": "2026.08 · TC1 · Ko, Seung Hwan"
+          "ko": "2026.08. 지도교수 TC1 고승환",
+          "en": "2026.08 · Advisor: Ko, Seung Hwan (TC1)"
         },
         "date": "2026.08",
         "public": true
       },
       {
         "title": {
-          "ko": "최현웅 · 박사 배출 · 기계공학부",
-          "en": "Ph.D. awarded · Mechanical Engineering"
+          "ko": "최현웅 기계공학부 박사",
+          "en": "Ph.D., Mechanical Engineering"
         },
         "sub": {
-          "ko": "논문 「스마트 의류 제조를 위한 원단 핸들링 및 봉제 통합 로봇 시스템」 · 2026.08 · TC1 · 박용래",
-          "en": "Thesis: “Integrated Robotic Systems for Fabric Handling and Sewing in Smart Garment Manufacturing” · 2026.08 · TC1 · Park, Yong-lae"
+          "ko": "2026.08. 지도교수 TC1 박용래 · 논문 「스마트 의류 제조를 위한 원단 핸들링 및 봉제 통합 로봇 시스템」",
+          "en": "2026.08 · Advisor: Park, Yong-lae (TC1) · Thesis: “Integrated Robotic Systems for Fabric Handling and Sewing in Smart Garment Manufacturing”"
         },
         "date": "2026.08",
         "public": true
       },
       {
         "title": {
-          "ko": "안인성 · 석사 배출 · 기계공학부",
-          "en": "M.S. awarded · Mechanical Engineering"
+          "ko": "안인성 기계공학부 석사",
+          "en": "M.S., Mechanical Engineering"
         },
         "sub": {
-          "ko": "2026.08 · TC1 · 박용래",
-          "en": "2026.08 · TC1 · Park, Yong-lae"
+          "ko": "2026.08. 지도교수 TC1 박용래",
+          "en": "2026.08 · Advisor: Park, Yong-lae (TC1)"
         },
         "date": "2026.08",
         "public": true
       },
       {
         "title": {
-          "ko": "이태호 · 석사 배출 · 기계공학부",
-          "en": "M.S. awarded · Mechanical Engineering"
+          "ko": "이태호 기계공학부 석사",
+          "en": "M.S., Mechanical Engineering"
         },
         "sub": {
-          "ko": "2026.08 · TC1 · 박용래",
-          "en": "2026.08 · TC1 · Park, Yong-lae"
+          "ko": "2026.08. 지도교수 TC1 박용래",
+          "en": "2026.08 · Advisor: Park, Yong-lae (TC1)"
         },
         "date": "2026.08",
         "public": true
       },
       {
         "title": {
-          "ko": "박사 배출 · 생명과학",
-          "en": "Ph.D. awarded · Biological Sciences"
+          "ko": "생명과학 박사",
+          "en": "Ph.D., Biological Sciences"
         },
         "sub": {
-          "ko": "2026.08 · TC4 · 백성희",
-          "en": "2026.08 · TC4 · Baek, Sung Hee"
+          "ko": "2026.08. 지도교수 TC4 백성희",
+          "en": "2026.08 · Advisor: Baek, Sung Hee (TC4)"
         },
         "date": "2026.08",
         "public": false
