@@ -1238,7 +1238,7 @@
     "degrees": [
       {
         "title": {
-          "ko": "박사학위 취득 · 기계공학부",
+          "ko": "이민재 · 박사 배출 · 기계공학부",
           "en": "Ph.D. awarded · Mechanical Engineering"
         },
         "sub": {
@@ -1250,7 +1250,7 @@
       },
       {
         "title": {
-          "ko": "박사학위 취득 · 기계공학부",
+          "ko": "박정재 · 박사 배출 · 기계공학부",
           "en": "Ph.D. awarded · Mechanical Engineering"
         },
         "sub": {
@@ -1262,7 +1262,7 @@
       },
       {
         "title": {
-          "ko": "박사학위 취득 · 기계공학부",
+          "ko": "김태겸 · 박사 배출 · 기계공학부",
           "en": "Ph.D. awarded · Mechanical Engineering"
         },
         "sub": {
@@ -1274,19 +1274,19 @@
       },
       {
         "title": {
-          "ko": "박사학위 취득 · 기계공학부",
+          "ko": "최현웅 · 박사 배출 · 기계공학부",
           "en": "Ph.D. awarded · Mechanical Engineering"
         },
         "sub": {
-          "ko": "2026.08 · TC1 · 박용래",
-          "en": "2026.08 · TC1 · Park, Yong-lae"
+          "ko": "논문 「스마트 의류 제조를 위한 원단 핸들링 및 봉제 통합 로봇 시스템」 · 2026.08 · TC1 · 박용래",
+          "en": "Thesis: “Integrated Robotic Systems for Fabric Handling and Sewing in Smart Garment Manufacturing” · 2026.08 · TC1 · Park, Yong-lae"
         },
         "date": "2026.08",
         "public": true
       },
       {
         "title": {
-          "ko": "석사학위 취득 · 기계공학부",
+          "ko": "안인성 · 석사 배출 · 기계공학부",
           "en": "M.S. awarded · Mechanical Engineering"
         },
         "sub": {
@@ -1298,7 +1298,7 @@
       },
       {
         "title": {
-          "ko": "석사학위 취득 · 기계공학부",
+          "ko": "이태호 · 석사 배출 · 기계공학부",
           "en": "M.S. awarded · Mechanical Engineering"
         },
         "sub": {
@@ -1310,7 +1310,7 @@
       },
       {
         "title": {
-          "ko": "박사학위 취득 · 생명과학",
+          "ko": "박사 배출 · 생명과학",
           "en": "Ph.D. awarded · Biological Sciences"
         },
         "sub": {
