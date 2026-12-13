@@ -41,10 +41,10 @@ NRL_STACK = ['/nrl/', '/nrl/tc-pg/', '/nrl/faculty/']
 NOINDEX = {'/search/', '/engage/', '/engage/membership/', '/engage/giving/'}
 # descriptions for screens whose own first paragraph is too short to describe them
 DESCRIPTIONS = {
-    'ko': {'/research/': '서울대학교 로보틱스연구소 연구진이 수행하고 있는 연구과제 목록입니다. 사업명, 지원 기관, 기간, 연구책임자를 볼 수 있습니다.',
+    'ko': {'/research/': '서울대학교 로보틱스연구소 연구진이 수행하고 있는 피지컬 AI·로보틱스 연구과제 목록입니다. 사업명, 지원 기관, 기간, 연구책임자를 볼 수 있습니다.',
            '/updates/': '서울대학교 로보틱스연구소의 소식, 언론보도, 행사와 영상, 뉴스레터를 모았습니다.',
            '/updates/newsletter-01/': '서울대학교 로보틱스연구소 뉴스레터 1호입니다.'},
-    'en': {'/research/': 'Ongoing research projects led by faculty of SNU Robotics Institute, with program, funding agency, period and principal investigator.',
+    'en': {'/research/': 'Ongoing physical AI and robotics research projects led by faculty of SNU Robotics Institute, with program, funding agency, period and principal investigator.',
            '/updates/': 'News, press coverage, events, videos and newsletters from SNU Robotics Institute.',
            '/updates/newsletter-01/': 'The first newsletter of SNU Robotics Institute (in Korean).'},
 }
