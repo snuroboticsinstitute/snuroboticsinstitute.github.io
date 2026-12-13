@@ -1341,7 +1341,7 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
       current = key;
       document.body.dataset.site = page.dataset.site;
       const site = page.dataset.site;
-      document.title = page.dataset.route === '/' ? 'SNU Robotics Institute | Seoul National University' : ['/nrl/', '/ced/'].includes(page.dataset.route) ? (site === 'nrl' ? 'National Research Lab (NRL 2.0) | SNU Robotics Institute' : 'Creative Engineering Design | SNU') :
+      document.title = page.dataset.route === '/' ? 'SNU Robotics Institute | Seoul National University' : ['/nrl/', '/ced/'].includes(page.dataset.route) ? (site === 'nrl' ? 'Human-Centered Physical AI Robotics | SNU National Research Lab (NRL 2.0)' : 'Creative Engineering Design | SNU') :
         page.dataset.title + ' | ' + (site === 'nrl' ? 'NRL 2.0' : site === 'ced' ? 'Creative Engineering Design' : 'SNU Robotics Institute');
       const route = solo ? '/nrl/about/' : stack ? '/nrl/#all' : page.dataset.route;
       nav.querySelectorAll('a[data-sec]').forEach(a => {
