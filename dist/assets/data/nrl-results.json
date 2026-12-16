@@ -322,8 +322,543 @@
       ]
     }
   ],
-  "quarters": [],
-  "lists": {},
+  "quarters": [
+    {
+      "label": {
+        "ko": "1차년도(2026)",
+        "en": "Year 1 (2026)"
+      },
+      "source": "NRL2.0_1차년도_성과집계(제출통계).xlsx · iris 등록된 성과 시트(2026-12-16 수정본, 합계 49건)",
+      "values": {
+        "papers": 3,
+        "conferences": 25,
+        "degrees": 7,
+        "patents": 1,
+        "joint": 2,
+        "exchange": 1,
+        "clinical": 2,
+        "awards": 2,
+        "other": 5,
+        "workforce": 1
+      }
+    }
+  ],
+  "lists": {
+    "papers": [
+      {
+        "title": "Thermal-regulating smart windows for a sustainable future",
+        "sub": {
+          "ko": "communications materials · 2026.11 · 게재 · TC1 · 고승환",
+          "en": "communications materials · 2026.11 · Published · TC1 · Ko, Seung Hwan"
+        },
+        "date": "2026.11",
+        "public": true,
+        "doi": "10.1038/s43246-026-01431-3"
+      },
+      {
+        "title": "Radiative cooling: transparency across the spectrum",
+        "sub": {
+          "ko": "Materials Today · 2026.11 · 게재 · TC1 · 고승환",
+          "en": "Materials Today · 2026.11 · Published · TC1 · Ko, Seung Hwan"
+        },
+        "date": "2026.11",
+        "public": true,
+        "doi": "10.1016/j.mattod.2026.103516"
+      },
+      {
+        "title": "Tailoring low-frequency complete flexural bandgap with rotation-stiffening meta-plate",
+        "sub": {
+          "ko": "International Journal of Mechanical Sciences · 2026.11 · 게재 · TC3 · 오주환",
+          "en": "International Journal of Mechanical Sciences · 2026.11 · Published · TC3 · Oh, Joo Hwan"
+        },
+        "date": "2026.11",
+        "public": true
+      }
+    ],
+    "conferences": [
+      {
+        "title": "Completion Aware Guidance for World Action Models",
+        "sub": {
+          "ko": "NeurIPS 2026 Workshop on Robot Learning with World Models · 포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
+          "en": "NeurIPS 2026 Workshop on Robot Learning with World Models · Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
+        },
+        "date": "2026.12",
+        "public": true
+      },
+      {
+        "title": "3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability",
+        "sub": {
+          "ko": "NeurIPS 2026 Workshop on Physical World AI · 포스터발표 · 2026.12 · 미국 · TC2 · 곽노준",
+          "en": "NeurIPS 2026 Workshop on Physical World AI · Poster · 2026.12 · USA · TC2 · Kwak, Nojun"
+        },
+        "date": "2026.12",
+        "public": true
+      },
+      {
+        "title": "Advancing Entropy-Level Credit Assignment in RLVR via Proximal Entropy Policy Optimization",
+        "sub": {
+          "ko": "NeurIPS 2026 · 포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
+          "en": "NeurIPS 2026 · Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
+        },
+        "date": "2026.12",
+        "public": true
+      },
+      {
+        "title": "Fractional Power-of-Two Quantization for Efficient and Effective Multiplier-Free LLM Inference",
+        "sub": {
+          "ko": "NeurIPS 2026 · 포스터발표 · 2026.12 · 호주 · TC2 · 곽노준",
+          "en": "NeurIPS 2026 · Poster · 2026.12 · Australia · TC2 · Kwak, Nojun"
+        },
+        "date": "2026.12",
+        "public": true
+      },
+      {
+        "title": "쌍안정성 기반 자가 잠금 전개형 모듈",
+        "sub": {
+          "ko": "대한기계학회 2026년 학술대회 · 포스터발표 · 2026.11 · 대한민국 · TC1 · 조규진",
+          "en": "KSME 2026 Annual Conference · Poster · 2026.11 · Korea · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "Design and Preliminary Evaluation of an RCJ-Based Actuator",
+        "sub": {
+          "ko": "대한기계학회 2026년 학술대회 · 포스터발표 · 2026.11 · 대한민국 · TC1 · 조규진",
+          "en": "KSME 2026 Annual Conference · Poster · 2026.11 · Korea · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "특화 이동 성능을 보존하는 이종 로봇의 케이블 매개 물리 협업",
+        "sub": {
+          "ko": "대한기계학회 2026년 학술대회 · 구두발표 · 2026.11 · 대한민국 · TC1 · 조규진",
+          "en": "KSME 2026 Annual Conference · Oral · 2026.11 · Korea · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "강화학습을 활용한 로봇손의 큐브 회전 조작",
+        "sub": {
+          "ko": "제17차 대한의료로봇학회 학술대회 · 포스터발표 · 2026.11 · 대한민국 · TC1 · 조규진",
+          "en": "17th KSMR Conference · Poster · 2026.11 · Korea · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "자폐증 환자의 머리보호를 위한 요시무라 오리가미 패턴 기반 접이식 헬멧 설계",
+        "sub": {
+          "ko": "제17차 대한의료로봇학회 학술대회 · 포스터발표 · 2026.11 · 대한민국 · TC1 · 조규진",
+          "en": "17th KSMR Conference · Poster · 2026.11 · Korea · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "상·하지 협응 유도를 위한 견갑대 기반 웨어러블 메커니즘",
+        "sub": {
+          "ko": "제17차 대한의료로봇학회 학술대회 · 구두발표 · 2026.11 · 대한민국 · TC1 · 조규진",
+          "en": "17th KSMR Conference · Oral · 2026.11 · Korea · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "AI는 관계를 대체하는가, 매개하는가: 개념분석을 중심으로",
+        "sub": {
+          "ko": "2026 대한의료정보학회 추계학술대회 · 구두발표 · 2026.11 · 대한민국 · TC4 · 김현의",
+          "en": "2026 KOSMI Fall Conference · Oral · 2026.11 · Korea · TC4 · Kim, Hyeoneui"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "수용을 넘어 적합성으로: 재가노인 로봇에 대한 주제범위고찰",
+        "sub": {
+          "ko": "2026 대한의료정보학회 추계학술대회 · 구두발표 · 2026.11 · 대한민국 · TC4 · 김현의",
+          "en": "2026 KOSMI Fall Conference · Oral · 2026.11 · Korea · TC4 · Kim, Hyeoneui"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "Beyond Usability: What Emotional Care AI Leaves with Older Adults",
+        "sub": {
+          "ko": "International Symposium on CareRobot Usability · 구두발표 · 2026.11 · 대한민국 · TC4 · 김홍수",
+          "en": "International Symposium on CareRobot Usability · Oral · 2026.11 · Korea · TC4 · Kim, Hongsoo"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "Variable-Impedance Finger with Tendon Coupling and Elastic Belts for Object Translation",
+        "sub": {
+          "ko": "IROS 2026 Mechanically Intelligent Soft Robotics Workshop · 포스터발표 · 2026.10 · 미국 · TC1 · 조규진",
+          "en": "IROS 2026 Workshop on Mechanically Intelligent Soft Robotics · Poster · 2026.10 · USA · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.10",
+        "public": true
+      },
+      {
+        "title": "Bidirectional Soft Actuation via Electroosmotic Pumping",
+        "sub": {
+          "ko": "IROS 2026 Mechanically Intelligent Soft Robotics Workshop · 포스터발표 · 2026.10 · 미국 · TC1 · 조규진",
+          "en": "IROS 2026 Workshop on Mechanically Intelligent Soft Robotics · Poster · 2026.10 · USA · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.10",
+        "public": true
+      },
+      {
+        "title": "Effects of Unilateral Hip Assistance and Resistance on Gait Adaptation",
+        "sub": {
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 포스터발표 · 2026.10 · 대한민국 · TC3 · 안주은",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Poster · 2026.10 · Korea · TC3 · Ahn, Jooeun"
+        },
+        "date": "2026.10",
+        "public": true
+      },
+      {
+        "title": "After-effects of Step Length Asymmetry Induced by a Commercial Hip Exoskeleton",
+        "sub": {
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 구두발표 · 2026.10 · 대한민국 · TC3 · 안주은",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Oral · 2026.10 · Korea · TC3 · Ahn, Jooeun"
+        },
+        "date": "2026.10",
+        "public": true
+      },
+      {
+        "title": "RiCTO: Residual-informed Contact Transition Optimization for Improved Spinal Joint Load Estimation in Lifting Simulations",
+        "sub": {
+          "ko": "7th International Conference on NeuroRehabilitation (ICNR 2026) · 포스터발표 · 2026.10 · 대한민국 · TC3 · 안주은",
+          "en": "7th International Conference on NeuroRehabilitation (ICNR 2026) · Poster · 2026.10 · Korea · TC3 · Ahn, Jooeun"
+        },
+        "date": "2026.10",
+        "public": true
+      },
+      {
+        "title": "IROS 2026 포스터 발표",
+        "sub": {
+          "ko": "IEEE/RSJ IROS 2026 · 포스터발표 · 2026.09 · 미국 · TC1 · 박용래",
+          "en": "IEEE/RSJ IROS 2026 · Poster · 2026.09 · USA · TC1 · Park, Yong-lae"
+        },
+        "date": "2026.09",
+        "public": false
+      },
+      {
+        "title": "IROS 2026 포스터 발표",
+        "sub": {
+          "ko": "IEEE/RSJ IROS 2026 · 포스터발표 · 2026.09 · 미국 · TC1 · 박용래",
+          "en": "IEEE/RSJ IROS 2026 · Poster · 2026.09 · USA · TC1 · Park, Yong-lae"
+        },
+        "date": "2026.09",
+        "public": false
+      },
+      {
+        "title": "IROS 2026 포스터 발표",
+        "sub": {
+          "ko": "IEEE/RSJ IROS 2026 · 포스터발표 · 2026.09 · 미국 · TC1 · 박용래",
+          "en": "IEEE/RSJ IROS 2026 · Poster · 2026.09 · USA · TC1 · Park, Yong-lae"
+        },
+        "date": "2026.09",
+        "public": false
+      },
+      {
+        "title": "IROS 2026 포스터 발표",
+        "sub": {
+          "ko": "IEEE/RSJ IROS 2026 · 포스터발표 · 2026.09 · 미국 · TC1 · 박용래",
+          "en": "IEEE/RSJ IROS 2026 · Poster · 2026.09 · USA · TC1 · Park, Yong-lae"
+        },
+        "date": "2026.09",
+        "public": false
+      },
+      {
+        "title": "Local–Global Effects of Contact Penalty Stiffness on the Explicit Snap-Through Response of a Snap-Fit Joint",
+        "sub": {
+          "ko": "제12회 한국멀티스케일역학회 심포지엄 (KMSM 2026) · 포스터발표 · 2026.08 · 대한민국 · TC3 · 김도년",
+          "en": "12th Korea Multi-scale Mechanics Symposium (KMSM 2026) · Poster · 2026.08 · Korea · TC3 · Kim, Do-Nyun"
+        },
+        "date": "2026.08",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "포스터 발표",
+          "en": "Poster presentation"
+        },
+        "sub": {
+          "ko": "13th International Conference on Computational Fluid Dynamics · 2026.07 · 이탈리아 · TC3 · 박형민",
+          "en": "13th International Conference on Computational Fluid Dynamics · 2026.07 · Italy · TC3 · Park, Hyungmin"
+        },
+        "date": "2026.07",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "포스터 발표",
+          "en": "Poster presentation"
+        },
+        "sub": {
+          "ko": "13th International Conference on Computational Fluid Dynamics · 2026.07 · 이탈리아 · TC3 · 박형민",
+          "en": "13th International Conference on Computational Fluid Dynamics · 2026.07 · Italy · TC3 · Park, Hyungmin"
+        },
+        "date": "2026.07",
+        "public": true
+      }
+    ],
+    "degrees": [
+      {
+        "title": {
+          "ko": "이민재 기계공학부 박사",
+          "en": "Ph.D., Mechanical Engineering"
+        },
+        "sub": {
+          "ko": "2026.08. 지도교수 TC1 고승환",
+          "en": "2026.08 · Advisor: Ko, Seung Hwan (TC1)"
+        },
+        "date": "2026.08",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "박정재 기계공학부 박사",
+          "en": "Ph.D., Mechanical Engineering"
+        },
+        "sub": {
+          "ko": "2026.08. 지도교수 TC1 고승환",
+          "en": "2026.08 · Advisor: Ko, Seung Hwan (TC1)"
+        },
+        "date": "2026.08",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "김태겸 기계공학부 박사",
+          "en": "Ph.D., Mechanical Engineering"
+        },
+        "sub": {
+          "ko": "2026.08. 지도교수 TC1 고승환",
+          "en": "2026.08 · Advisor: Ko, Seung Hwan (TC1)"
+        },
+        "date": "2026.08",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "최현웅 기계공학부 박사",
+          "en": "Ph.D., Mechanical Engineering"
+        },
+        "sub": {
+          "ko": "2026.08. 지도교수 TC1 박용래 · 논문 「스마트 의류 제조를 위한 원단 핸들링 및 봉제 통합 로봇 시스템」",
+          "en": "2026.08 · Advisor: Park, Yong-lae (TC1) · Thesis: “Integrated Robotic Systems for Fabric Handling and Sewing in Smart Garment Manufacturing”"
+        },
+        "date": "2026.08",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "안인성 기계공학부 석사",
+          "en": "M.S., Mechanical Engineering"
+        },
+        "sub": {
+          "ko": "2026.08. 지도교수 TC1 박용래",
+          "en": "2026.08 · Advisor: Park, Yong-lae (TC1)"
+        },
+        "date": "2026.08",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "이태호 기계공학부 석사",
+          "en": "M.S., Mechanical Engineering"
+        },
+        "sub": {
+          "ko": "2026.08. 지도교수 TC1 박용래",
+          "en": "2026.08 · Advisor: Park, Yong-lae (TC1)"
+        },
+        "date": "2026.08",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "생명과학 박사",
+          "en": "Ph.D., Biological Sciences"
+        },
+        "sub": {
+          "ko": "2026.08. 지도교수 TC4 백성희",
+          "en": "2026.08 · Advisor: Baek, Sung Hee (TC4)"
+        },
+        "date": "2026.08",
+        "public": false
+      }
+    ],
+    "patents": [
+      {
+        "title": "특허 가출원",
+        "sub": {
+          "ko": "2026.12 · TC1 · 박용래",
+          "en": "2026.12 · TC1 · Park, Yong-lae"
+        },
+        "date": "2026.12",
+        "public": false
+      }
+    ],
+    "joint": [
+      {
+        "title": {
+          "ko": "MIT 방문연구",
+          "en": "Visiting research at MIT"
+        },
+        "sub": {
+          "ko": "미국 · 연구자 해외 파견(3개월 이상) · 3명 · 2026.09 · TC1 · 고승환",
+          "en": "USA · Researchers placed abroad (3+ months) · 3 researchers · 2026.09 · TC1 · Ko, Seung Hwan"
+        },
+        "date": "2026.09",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "Caltech 방문연구",
+          "en": "Visiting research at Caltech"
+        },
+        "sub": {
+          "ko": "미국 · 연구자 해외 파견(3개월 이상) · 1명 · 2026.09 · TC1 · 고승환",
+          "en": "USA · Researcher placed abroad (3+ months) · 1 researcher · 2026.09 · TC1 · Ko, Seung Hwan"
+        },
+        "date": "2026.09",
+        "public": true
+      }
+    ],
+    "exchange": [
+      {
+        "title": "The 4th InterAcademy Symposium “CANCER, MEDICINAL CHEMISTRY, AND EPIGENETICS”",
+        "sub": {
+          "ko": "국제회의 개최 · 2026.08 · TC4 · 백성희",
+          "en": "International meeting hosted · 2026.08 · TC4 · Baek, Sung Hee"
+        },
+        "date": "2026.08",
+        "public": true
+      }
+    ],
+    "clinical": [
+      {
+        "title": "마스크형 웨어러블 기기를 활용한 인공지능 디지털 바이오마커 추적 기술 기초연구",
+        "sub": {
+          "ko": "IRB 승인 · 서울대학교의과대학/서울대학교병원 · 2026.10 · TC1 · 고승환",
+          "en": "IRB approved · Seoul National University Hospital · 2026.10 · TC1 · Ko, Seung Hwan"
+        },
+        "date": "2026.10",
+        "public": true
+      },
+      {
+        "title": "디지털 패터닝 기반 개인 맞춤형 통기성 소프트 수면 모니터링 플랫폼의 검증을 위한 탐 색적 연구",
+        "sub": {
+          "ko": "IRB 승인 · 서울특별시보라매병원 · 2026.10 · TC1 · 고승환",
+          "en": "IRB approved · SMG-SNU Boramae Medical Center · 2026.10 · TC1 · Ko, Seung Hwan"
+        },
+        "date": "2026.10",
+        "public": true
+      }
+    ],
+    "awards": [
+      {
+        "title": "제17차 대한의료로봇학회 학술대회 구두발표 최우수상",
+        "sub": {
+          "ko": "대한의료로봇학회 · 2026.11 · TC1 · 조규진",
+          "en": "Best Oral Presentation Award, 17th KSMR Conference · 2026.11 · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.11",
+        "public": true
+      },
+      {
+        "title": "2026 의류패션분야 공동추계학술대회 최우수논문상",
+        "sub": {
+          "ko": "2026.11 · TC4 · 박주연",
+          "en": "Best Paper Award, 2026 Joint Fall Conference of Korean Fashion and Textile Societies · 2026.11 · TC4 · Park, Juyeon"
+        },
+        "date": "2026.11",
+        "public": true
+      }
+    ],
+    "other": [
+      {
+        "title": {
+          "ko": "서울대-시흥시 「대학과 도시 포럼」 발제",
+          "en": "Talk at the SNU–Siheung “University and City Forum”"
+        },
+        "sub": {
+          "ko": "2026.12 · TC1 · 조규진",
+          "en": "2026.12 · TC1 · Cho, Kyu-Jin"
+        },
+        "date": "2026.12",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "서울대-시흥시 「대학과 도시 포럼」 발제",
+          "en": "Talk at the SNU–Siheung “University and City Forum”"
+        },
+        "sub": {
+          "ko": "2026.12 · TC4 · 김홍수",
+          "en": "2026.12 · TC4 · Kim, Hongsoo"
+        },
+        "date": "2026.12",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "건강·돌봄 로봇의 인간가치 개념 검토",
+          "en": "Review of human-value concepts for health and care robots"
+        },
+        "sub": {
+          "ko": "2026.12 · TC4 · 김홍수",
+          "en": "2026.12 · TC4 · Kim, Hongsoo"
+        },
+        "date": "2026.12",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "피지컬 AI의 사람 수준 결과 측정 검토",
+          "en": "Review of person-level outcome measures for physical AI"
+        },
+        "sub": {
+          "ko": "2026.12 · TC4 · 김홍수",
+          "en": "2026.12 · TC4 · Kim, Hongsoo"
+        },
+        "date": "2026.12",
+        "public": true
+      },
+      {
+        "title": {
+          "ko": "건강·돌봄 피지컬 AI 인간가치틀 개발 기획",
+          "en": "Planning a human-value framework for health and care physical AI"
+        },
+        "sub": {
+          "ko": "2026.12 · TC4 · 김홍수",
+          "en": "2026.12 · TC4 · Kim, Hongsoo"
+        },
+        "date": "2026.12",
+        "public": true
+      }
+    ],
+    "workforce": [
+      {
+        "title": {
+          "ko": "하이테크섬유 실무실습 교육",
+          "en": "Hands-on training in high-tech textiles"
+        },
+        "sub": {
+          "ko": "한국생산기술연구원 · 총 40시간 · 3명 · 2026.08 · TC4 · 박주연",
+          "en": "Korea Institute of Industrial Technology · 40 hours · 3 trainees · 2026.08 · TC4 · Park, Juyeon"
+        },
+        "date": "2026.08",
+        "public": true
+      }
+    ]
+  },
   "listNotes": {
     "papers": {
       "ko": "투고 중이거나 진행 중인 %s건은 게재된 뒤 공개합니다.",
