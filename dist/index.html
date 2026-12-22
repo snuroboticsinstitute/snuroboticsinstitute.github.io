@@ -472,8 +472,10 @@ a.panel:hover{background:var(--glass-hi);border-color:var(--edge-hi)}
 .card[hidden]{display:none}
 .card.text .ph.word{display:grid;place-items:center;padding:12px;background:rgba(255,227,165,.1)}
 .card.text .ph.word span{font-size:clamp(18px,1.6vw,24px);font-weight:700;letter-spacing:-.01em;color:var(--accent);text-align:center}
-.card.text[data-kind="press"] .ph.word{padding:20px}
-.card.text[data-kind="press"] .ph.word span{font-size:clamp(15px,1.4vw,21px);line-height:1.45;word-break:keep-all;overflow-wrap:anywhere}
+@font-face{font-family:"Press Serif";src:url(assets/press-serif-700.woff2) format("woff2");font-weight:700;font-display:swap}
+.card.text[data-kind="press"] .ph.word{padding:30px 22px 24px;background:linear-gradient(#2b2722,#2b2722) no-repeat 22px 16px/calc(100% - 44px) 2px,linear-gradient(#2b2722,#2b2722) no-repeat 22px 20px/calc(100% - 44px) 1px,linear-gradient(rgba(43,39,34,.35),rgba(43,39,34,.35)) no-repeat 22px calc(100% - 16px)/calc(100% - 44px) 1px,#ECE6D6}
+.card.text[data-kind="press"] .ph.word span{font-family:"Press Serif","Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",Georgia,serif;font-size:clamp(16px,1.45vw,22px);line-height:1.45;letter-spacing:-.02em;color:#1D1B18;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:640px){.card.text[data-kind="press"] .ph.word{padding:24px 14px 18px;background-position:14px 12px,14px 16px,14px calc(100% - 12px);background-size:calc(100% - 28px) 2px,calc(100% - 28px) 1px,calc(100% - 28px) 1px}.card.text[data-kind="press"] .ph.word span{font-size:14px;line-height:1.4;letter-spacing:-.03em}}
 .letter{padding:0;overflow:hidden;background:#fff}
 .letter iframe{display:block;width:100%;height:1600px;border:0}
 
