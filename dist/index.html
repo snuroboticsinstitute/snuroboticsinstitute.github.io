@@ -764,6 +764,32 @@ body[data-site="ced"] .nav a{white-space:nowrap}
 .ced-main{margin:0 0 20px;aspect-ratio:2000/1240;max-height:72vh;width:100%;overflow:hidden;background:#2b2e34}
 .ced-main img{width:100%;height:100%;object-fit:cover;display:block}
 
+/* CED match videos (2026-12-28): one large player and a list; a click plays inside the page */
+.matches{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:8px}
+.mt-stage{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;scroll-margin-top:96px}
+.mt-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mt-cover{position:absolute;inset:0;display:block;color:#fff;text-decoration:none}
+.mt-cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.mt-cover:hover img{transform:scale(1.03)}
+.mt-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,14,24,.88),rgba(10,14,24,.1) 60%)}
+.mt-play{position:absolute;z-index:1;left:50%;top:44%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;background:var(--accent);transition:transform .2s}
+.mt-play::before{content:"";position:absolute;left:37px;top:28px;border:solid transparent;border-width:18px 0 18px 28px;border-left-color:#25282E}
+.mt-cover:hover .mt-play{transform:scale(1.1)}
+.mt-cap{position:absolute;z-index:1;left:28px;right:28px;bottom:24px}
+.mt-cap b{display:block;font-size:clamp(28px,3.4vw,46px);line-height:1.1;letter-spacing:-.03em}
+.mt-cap small{display:block;margin-top:8px;font-size:16px}
+.mt-list{list-style:none;margin:0;padding:0;display:grid;grid-template-rows:repeat(5,minmax(0,1fr));gap:8px}
+.mt-list li{margin:0;min-height:0}
+.mt-list a{display:flex;align-items:center;gap:16px;height:100%;padding-right:12px;background:var(--glass);border-left:4px solid transparent;color:var(--ink);text-decoration:none}
+.mt-list a:hover{background:var(--glass-hi)}
+.mt-list a[aria-current="true"]{border-left-color:var(--accent);background:var(--glass-hi)}
+.mt-list img{flex:none;align-self:stretch;width:132px;contain:size;object-fit:cover;display:block;background:#2b2e34}
+.mt-list b{display:block;font-size:18px;line-height:1.3;letter-spacing:-.02em}
+.mt-list a[aria-current="true"] b{color:var(--accent)}
+.mt-list small{display:block;margin-top:2px;font-size:14px;line-height:1.4;color:var(--ink-2)}
+@media (max-width:1000px){.matches{grid-template-columns:1fr}.mt-list{grid-template-rows:none}.mt-list a{min-height:80px}.mt-play{top:36%;transform:scale(.68)}.mt-cover:hover .mt-play{transform:scale(.74)}.mt-cap b{font-size:26px}.mt-cap{left:18px;right:18px;bottom:16px}.mt-cap small{font-size:14px;margin-top:4px}}
+@media (prefers-reduced-motion:reduce){.mt-cover:hover img,.mt-cover:hover .mt-play{transform:none}}
+
 /* site search results */
 .sr-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--edge)}
 .sr-list a{display:block;padding:18px 4px;border-bottom:1px solid var(--edge);color:var(--ink);text-decoration:none}
@@ -1089,6 +1115,7 @@ body:has(.page:not([hidden])>#jhp) .top{background:rgba(37,40,46,.94)}</style><a
 <ol class="weeks"><li><b>매주</b>강의 2시간 · 실습 2시간 (3학점)</li><li><b>설계</b>설계 도면의 이해와 작성, CAD를 이용한 설계</li><li><b>프로그래밍</b>Matlab · Python · C/C++, 로봇 하드웨어 구동을 위한 미들웨어</li><li><b>학기 말</b>소프트웨어 · 미들웨어 · 하드웨어를 통합한 시스템 설계 프로젝트</li></ol></div></div></section>
 <section class="panel prose robocon" id="ced-robocon"><p class="kick">SNU Robocon</p><h2 class="h-md">로보콘</h2><p>수업의 마지막에는 수강생 전원이 직접 만든 로봇으로 팀별 대항전을 벌이는 로보콘이 열립니다. 로보콘에서 우승한 팀은 국가대표로 국제 로보콘 대회에 출전합니다.</p><p><a class="pill-link" href="https://www.youtube.com/@snuced.robocon" target="_blank" rel="noopener noreferrer">창의공학설계 유튜브 채널 ↗</a></p></section>
 <section id="ced-reviews"><h2 class="h-md sec">수강생 후기</h2><p class="sub wide">창의공학설계 로보콘에 참가한 팀들의 이야기입니다.</p><div class="reviews"><figure class="panel review"><blockquote>“너희가 하는 게 정석인데 실제로는 그렇게 잘 안하더라”고 조교님이 나중에 이야기해 주셨어요. 그냥 얘기하다 보면 좋은 아이디어야 많죠. 하지만 만들어 보기 전까진 그게 되는 지 안 되는 지 알 수가 없잖아요. 저희는 아이디어가 나오면 간단하게라도 만들어서 테스트를 했어요. 그래서 실제로 잘 된다고 확인된 아이디어들만 모아서 최종 로봇을 만들었어요. 다른 팀도 다 그렇게 하는 줄 알았는데 아니었더라구요. 우승했을 때는 그 동안 힘들었던 게 생각나서 울컥해서 눈물이 났어요.</blockquote><figcaption><b>팀 제로 (Ze대로 만든 Ro봇)</b></figcaption></figure><figure class="panel review"><blockquote>일주일 남겨 놓고 잘 만들었다고 평가 받은 로봇 2개를 다 부수고 다시 만드는 우리 팀을 보면서 조교님이 미쳤냐고 하셨지만 우리는 꼭 1등을 하겠다는 목표가 있었기 때문에 일주일 밤샘을 선택했어요. 평가전에서는 단독으로 잘 하면 되지만 로보콘에서는 로봇 대 로봇이 대결해서 이겨야 하니까 이기는 로봇으로 다시 만들어야 한다고 생각했어요. 전략이 적중했어요. 현실의 변수 속에서 우승은 놓쳤지만 시간을 되돌린다고 하더라도 더 잘 할 수는 없었어요. 모든 걸 쏟았으니까요.</blockquote><figcaption><b>팀 긴급구조</b></figcaption></figure><figure class="panel review"><blockquote>로보콘이라는 게임에서 이겨보자는 생각으로 한 학기 동안 똘똘 뭉쳐 다니며 룰북(규정집)을 끼고 살았어요. 늘 이길 생각을 했기 때문에 아이디어가 너무 많았어요. 여러가지 버전으로 만들고 테스트하기를 반복하면서 4강까지 가게 되었습니다. 인터넷도 없던 시절에 항공모함도 만들고 달에도 다녀왔던 기계공학에 대한 리스펙트로 이 과에 왔는데, 로보콘을 하고 나니 경영과 전략이 중요하다는 생각이 들어서 관련과 복수전공을 신청해 두었어요.</blockquote><figcaption><b>Team-3 (3조 아님)</b></figcaption></figure><figure class="panel review"><blockquote>창공에 시간을 많이 썼어요. 그런데 시간을 많이 쓴다고 꼭 생각대로 되는 것도 아니에요. 아이디어 내고, 밤 새서 만들고, 잘 안 되고… 회의하고, 다시 만들고… 그런데 그게 너무 재밌더라구요! 후배들이 들어오면 창공은 꼭 1학년 때 들으라고 권할 거 같아요. 기계인이라는 정체성을 깨달을 수 있는 지름길이고, 만약 기계과에 잘못 왔다면 그것도 창공을 통해서 확인할 수 있을 테니까요.</blockquote><figcaption><b>팀 트리플 S (SS.S)</b></figcaption></figure><figure class="panel review"><blockquote>팀을 짤 때 우승은 우리 것이라고 생각했어요. 저희는 다 고등학교 동창이고, 꿈은 제 각각이지만 물리를 무지 좋아한다는 공통점으로 한 팀이 되었거든요. 물리학적으로 가장 나은 로봇을 만들었다고 생각했어요. 실제로 1, 2차 평가 결과도 좋았구요. 다른 로봇들을 어떻게 이길 지에 대해서는 고민을 별로 하지 않았던 게 8강에서 멈춰야 했던 원인이에요. CEO가 되는 게 꿈인데 창공이 창업과 닮았다는 생각이 들어서 좋은 배움을 얻었다고 생각합니다.</blockquote><figcaption><b>팀 메시아 (MEshiah)</b></figcaption></figure><figure class="panel review"><blockquote>예선에서 게임이 꼬이면서 재시합의 기회가 주어졌지만 우리는 꺽이지 않는 마음이 중요하다고 생각해서 당당하게 탈락을 선택했습니다. 우리 팀은 물리와 수학을 좋아하고 움직이는 기계를 사랑하는 사람들의 신념 집단이거든요. 후회 없어요. 자진 탈락하고 바로 헬스장 가서 그 동안 떨어진 체력을 보충했습니다.</blockquote><figcaption><b>팀 ABCÉD</b></figcaption></figure></div></section>
+<section id="ced-matches"><h2 class="h-md sec">경기 영상</h2><p class="sub wide">한 학기를 쏟아부은 로봇들의 승부를 처음부터 끝까지 볼 수 있습니다.</p><div class="matches" data-matches><div class="mt-stage"><a class="mt-cover" href="https://www.youtube.com/watch?v=Ou5M0bVDT9E" target="_blank" rel="noopener noreferrer" data-v="Ou5M0bVDT9E" data-title="제34회 로보콘 영상"><img src="/assets/gallery/2026-07.jpg" alt="관객이 가득 찬 제34회 로보콘 경기장" width="1600" height="1066" loading="lazy"><span class="mt-play" aria-hidden="true"></span><span class="mt-cap"><b>제34회 로보콘</b><small>2026.11.20 · 2시간 23분</small></span></a></div><ol class="mt-list"><li><a href="https://www.youtube.com/watch?v=Ou5M0bVDT9E" target="_blank" rel="noopener noreferrer" data-v="Ou5M0bVDT9E" data-title="제34회 로보콘 영상" aria-current="true"><img src="/assets/gallery/2026-07-thumb.jpg" alt="" loading="lazy"><span><b>제34회 로보콘</b><small>2026.11.20 · 2시간 23분</small></span></a></li><li><a href="https://www.youtube.com/watch?v=YEtCTkM1K10" target="_blank" rel="noopener noreferrer" data-v="YEtCTkM1K10" data-title="제33회 로보콘 영상"><img src="/assets/gallery/2025-05-thumb.jpg" alt="" loading="lazy"><span><b>제33회 로보콘</b><small>2025.11.21 · 2시간 37분</small></span></a></li><li><a href="https://www.youtube.com/watch?v=3DeRS-AGgY8" target="_blank" rel="noopener noreferrer" data-v="3DeRS-AGgY8" data-title="제32회 로보콘 영상"><img src="/assets/gallery/2024-04-thumb.jpg" alt="" loading="lazy"><span><b>제32회 로보콘</b><small>2024.11.29 · 2시간 32분</small></span></a></li><li><a href="https://www.youtube.com/watch?v=mKeNwIip1vE" target="_blank" rel="noopener noreferrer" data-v="mKeNwIip1vE" data-title="제31회 로보콘 영상"><img src="https://i.ytimg.com/vi/mKeNwIip1vE/mqdefault.jpg" alt="" loading="lazy"><span><b>제31회 로보콘</b><small>2023.11.24 · 2시간 20분</small></span></a></li><li><a href="https://www.youtube.com/watch?v=vCUSWDJEf_Q" target="_blank" rel="noopener noreferrer" data-v="vCUSWDJEf_Q" data-title="2003년 로보콘 영상"><img src="https://i.ytimg.com/vi/vCUSWDJEf_Q/hqdefault.jpg" alt="" loading="lazy"><span><b>2003년 로보콘</b><small>‘라이언 일병 구하기’ · 22분</small></span></a></li></ol></div></section>
 <section id="ced-gallery"><h2 class="h-md sec">갤러리</h2><div class="panel empty" data-gal><p>사진은 준비 중입니다.</p></div></section></div></section>
 </main>
 
@@ -1634,6 +1661,15 @@ new MutationObserver(sync).observe(sec,{attributes:true,attributeFilter:['hidden
 <script>
 /* Language switch keeps the visitor on the same page of the other language. */
 document.querySelectorAll('a.lang').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();location.href=a.getAttribute('href')+location.hash;});});
+</script>
+<script>
+/* CED match videos: play in the large frame; stop when the visitor leaves the page. Without JS (or opened as a file) the links go to YouTube. */
+(function(){var host=document.querySelector('[data-matches]');if(!host)return;var stage=host.querySelector('.mt-stage'),cover=stage.innerHTML,links=host.querySelectorAll('.mt-list a'),sec=host.closest('section.page');
+function mark(id){links.forEach(function(a){if(a.dataset.v===id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});}
+host.addEventListener('click',function(e){var a=e.target.closest('a[data-v]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||!/^https?:$/.test(location.protocol))return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.v+'?autoplay=1&playsinline=1&rel=0';f.title=a.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+stage.textContent='';stage.appendChild(f);mark(a.dataset.v);var r=stage.getBoundingClientRect();if(r.top<80||r.bottom>innerHeight)stage.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});f.focus({preventScroll:true});});
+new MutationObserver(function(){if(sec.hidden&&stage.querySelector('iframe')){stage.innerHTML=cover;mark(links[0].dataset.v);}}).observe(sec,{attributes:true,attributeFilter:['hidden']});})();
 </script>
 <script>
 /* CED gallery: thumbnails from /assets/data/gallery.json, click to enlarge. */
