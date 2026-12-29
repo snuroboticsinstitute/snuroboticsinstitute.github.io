@@ -884,6 +884,11 @@ html[lang="en"] .cl-hero h1{font-size:min(4.9vw,15svh);line-height:1.04;letter-s
 .cl-hero .crumb{margin-top:12px}.cl-hero{display:flex;flex-direction:column-reverse}.cl-play{padding:8px 16px 8px 8px;font-size:15px;background:var(--deep)}.cl-play small{font-size:13px}.cl-play i{width:46px;height:46px}.cl-play i::before{left:18px;top:13px;border-width:10px 0 10px 15px}
 .cl-hero .cl-pics{margin:0 0 62px;height:88vw}.cl-hero .cl-play{left:0;right:0;bottom:-62px;justify-content:flex-start;padding:8px var(--pad)}.cl-hero.on{aspect-ratio:auto}.cl-hero.on .cl-pics{flex:none;margin:0;height:56.25vw}.cl-hero.on .cl-play{display:none}}
 
+/* 창공 머리글: 로고와 노란 동그라미를 따로 누르기 쉽게 간격 확보 / 좁은 화면에서 재생 단추 글자가 사진을 덮지 않게 */
+@media (min-width:641px) and (max-width:1370px){body[data-site="ced"] .top .logo:not(.sublogo){margin-right:0}}
+@media (min-width:761px) and (max-width:1180px){.cl-hero .cl-play{gap:12px;font-size:14px;letter-spacing:-.01em}.cl-hero .cl-play small{font-size:13px}.cl-hero .cl-play i{width:46px;height:46px}.cl-hero .cl-play i::before{left:18px;top:13px;border-width:10px 0 10px 15px}}
+@media (min-width:761px) and (max-width:900px){.cl-hero>div.t{padding-left:var(--pad)}.cl-hero .cl-play{padding-left:var(--pad)}.cl-hero h1 span{white-space:nowrap}html[lang="en"] .cl-hero h1{font-size:4.7vw}}
+@media (min-width:1371px) and (max-width:1700px){html[lang="en"] body[data-site="ced"] .top .logo:not(.sublogo){margin-right:-4px}}
 /* site search results */
 .sr-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--edge)}
 .sr-list a{display:block;padding:18px 4px;border-bottom:1px solid var(--edge);color:var(--ink);text-decoration:none}
