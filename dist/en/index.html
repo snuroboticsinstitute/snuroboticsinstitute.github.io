@@ -124,12 +124,13 @@ a.u:hover,a:hover .u{text-decoration-color:var(--accent);color:var(--accent)}
 
 /* title row: emblem and statement flush left, institute line flush right; the LED board under it */
 /* ---- 홈 추모 심포지엄 안내 띠(2026-12-29) ---- */
-.memo{display:block;background:rgba(16,20,30,.62);border-bottom:1px solid var(--edge);color:var(--ink);text-decoration:none;transition:background-color .2s}
+.memo{display:block;margin-top:72px;background:rgba(16,20,30,.62);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);color:var(--ink);text-decoration:none;transition:background-color .2s}
 .memo:hover{background:rgba(16,20,30,.82);color:var(--ink)}
-.memo .wrap{display:flex;align-items:center;gap:18px;min-height:64px;padding-top:8px;padding-bottom:8px}
-.memo img{flex:none;width:72px;height:48px;object-fit:cover}
+.memo+.feed{margin-top:0;border-top:0}
+.memo .wrap{display:flex;align-items:center;gap:20px;min-height:96px;padding-top:14px;padding-bottom:14px}
+.memo img{flex:none;width:102px;height:68px;object-fit:cover}
 .memo .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;min-width:0}
-.memo b{font-size:18px;font-weight:700;letter-spacing:-.01em}
+.memo b{font-size:20px;font-weight:700;letter-spacing:-.01em}
 .memo .t span{font-size:15px;color:var(--ink-2)}
 .memo .go{flex:none;margin-left:auto;font-size:15px;font-weight:600;white-space:nowrap}
 .memo:hover .go{text-decoration:underline;text-underline-offset:.25em}
@@ -984,7 +985,6 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
 
 <main id="main">
 <section class="page home" data-route="/" data-site="ri" data-title="SNU Robotics Institute">
-  <a class="memo" href="https://robotics.snu.ac.kr/jaeheungpark-memorial/en/" target="_blank" rel="noopener noreferrer"><div class="wrap"><img src="/jaeheungpark-memorial/assets/winter.jpg" alt="" width="72" height="48"><div class="t"><b>SNU Humanoid Symposium in Memory of Professor Jaeheung Park</b><span>December 29, 2026</span></div><span class="go"><i style="font-style:normal">Memorial website </i>→</span></div></a>
   <section class="hero" aria-labelledby="statement">
     <div class="wrap">
       <div class="hero-text">
@@ -1024,6 +1024,7 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
     </div>
   </section>
 
+  <a class="memo" href="https://robotics.snu.ac.kr/jaeheungpark-memorial/en/" target="_blank" rel="noopener noreferrer"><div class="wrap"><img src="/jaeheungpark-memorial/assets/winter.jpg" alt="" width="72" height="48"><div class="t"><b>SNU Humanoid Symposium in Memory of Professor Jaeheung Park</b><span>December 29, 2026</span></div><span class="go"><i style="font-style:normal">Memorial website </i>→</span></div></a>
   <section class="feed" aria-labelledby="feed-title">
     <div class="wrap">
       <div class="sec-bar"><h2 id="feed-title">Updates</h2><a class="u" href="#/updates/">All updates</a></div>
