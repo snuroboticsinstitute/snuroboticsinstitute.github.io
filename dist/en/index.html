@@ -123,6 +123,17 @@ a.u:hover,a:hover .u{text-decoration-color:var(--accent);color:var(--accent)}
 .search-panel button:hover{background:var(--navy-deep)}
 
 /* title row: emblem and statement flush left, institute line flush right; the LED board under it */
+/* ---- 홈 추모 심포지엄 안내 띠(2026-12-29) ---- */
+.memo{display:block;background:rgba(16,20,30,.62);border-bottom:1px solid var(--edge);color:var(--ink);text-decoration:none;transition:background-color .2s}
+.memo:hover{background:rgba(16,20,30,.82);color:var(--ink)}
+.memo .wrap{display:flex;align-items:center;gap:18px;min-height:64px;padding-top:8px;padding-bottom:8px}
+.memo img{flex:none;width:72px;height:48px;object-fit:cover}
+.memo .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;min-width:0}
+.memo b{font-size:18px;font-weight:700;letter-spacing:-.01em}
+.memo .t span{font-size:15px;color:var(--ink-2)}
+.memo .go{flex:none;margin-left:auto;font-size:15px;font-weight:600;white-space:nowrap}
+.memo:hover .go{text-decoration:underline;text-underline-offset:.25em}
+@media (max-width:640px){.memo .wrap{gap:12px}.memo img{width:54px;height:54px}.memo b{font-size:16px;line-height:1.35}.memo .t span{font-size:13.5px}.memo .go i{display:none}}
 .hero{padding-top:40px}
 .hero-text{display:flex;justify-content:space-between;align-items:flex-start;gap:40px}
 .title{margin:0;min-width:0;flex:none}
@@ -973,6 +984,7 @@ window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash
 
 <main id="main">
 <section class="page home" data-route="/" data-site="ri" data-title="SNU Robotics Institute">
+  <a class="memo" href="https://robotics.snu.ac.kr/jaeheungpark-memorial/en/" target="_blank" rel="noopener noreferrer"><div class="wrap"><img src="/jaeheungpark-memorial/assets/winter.jpg" alt="" width="72" height="48"><div class="t"><b>SNU Humanoid Symposium in Memory of Professor Jaeheung Park</b><span>December 29, 2026</span></div><span class="go"><i style="font-style:normal">Memorial website </i>→</span></div></a>
   <section class="hero" aria-labelledby="statement">
     <div class="wrap">
       <div class="hero-text">
