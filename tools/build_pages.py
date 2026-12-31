@@ -222,11 +222,33 @@ def feed(dist, sections, cfg):
     return len(items)
 
 
+HOME_NEWS = 8
+CARD = re.compile(r'<li class="card[^"]*"[^>]*>.*?</li>', re.S)
+
+
+def sync_home_news(doc):
+    """The home page shows the newest HOME_NEWS cards of the updates list, whatever their kind
+    (news, press, events, notices). The first <ul class="cards"> is the home list, the second the full list."""
+    lists = list(re.finditer(r'<ul class="cards"[^>]*>', doc))
+    if len(lists) < 2:
+        raise SystemExit('cannot find the home and updates card lists')
+    full_start = lists[1].end()
+    newest = CARD.findall(doc[full_start:doc.index('</ul>', full_start)])[:HOME_NEWS]
+    if len(newest) < HOME_NEWS:
+        raise SystemExit('the updates list has fewer cards than the home page shows')
+    home_start = lists[0].end()
+    home_end = doc.index('</ul>', home_start)
+    old = doc[home_start:home_end]
+    lead = old[:len(old) - len(old.lstrip())]
+    tail = old[len(old.rstrip()):]
+    return doc[:home_start] + lead + ''.join(newest) + tail + doc[home_end:]
+
+
 def build(dist):
     dist = Path(dist)
     docs = {}
     for lang, cfg in LANGS.items():
-        before, sections, after = split((dist / cfg['file']).read_text(encoding='utf-8'))
+        before, sections, after = split(sync_home_news((dist / cfg['file']).read_text(encoding='utf-8')))
         data = {name: json.loads((dist / 'assets' / 'data' / f'{name}.json').read_text(encoding='utf-8')) for name in ('projects', 'achievements')}
         if '/research/' in sections:
             sections['/research/'] = fill_box(sections['/research/'], 'data-projects', projects_html(data['projects'], lang, cfg))
@@ -370,4 +392,9 @@ def build(dist):
 
 
 if __name__ == '__main__':
-    build(sys.argv[1])
+    if sys.argv[1] == '--sync-home-news':     # python3 tools/build_pages.py --sync-home-news dist : rewrite the two source files only
+        for cfg in LANGS.values():
+            f = Path(sys.argv[2]) / cfg['file']
+            f.write_text(sync_home_news(f.read_text(encoding='utf-8')), encoding='utf-8')
+    else:
+        build(sys.argv[1])
