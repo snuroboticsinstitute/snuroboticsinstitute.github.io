@@ -1,0 +1,1752 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; media-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘날의 휴머노이드를 움직이는 이론을 세운 과학자, 故 박재흥 교수를 기리다 | 서울대학교 로보틱스연구소</title>
+<meta name="description" content="“휴머노이드의 겨울을 버텨준 박재흥 교수 덕에 오늘날 휴머노이드의 봄이 왔다”, 로보틱스 학자들 안타까운 추모사 울고, 공부하고, 울고, 공부하고… 침울한 분위기 속에도 휴머노이드의 미래에 대한 열띤 발표 종일 이어져 뛰어나지만 자기를 내세우지 않고 따뜻했던 사람,…">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="서울대학교 로보틱스연구소">
+<meta property="og:title" content="오늘날의 휴머노이드를 움직이는 이론을 세운 과학자, 故 박재흥 교수를 기리다 | 서울대학교 로보틱스연구소">
+<meta property="og:description" content="“휴머노이드의 겨울을 버텨준 박재흥 교수 덕에 오늘날 휴머노이드의 봄이 왔다”, 로보틱스 학자들 안타까운 추모사 울고, 공부하고, 울고, 공부하고… 침울한 분위기 속에도 휴머노이드의 미래에 대한 열띤 발표 종일 이어져 뛰어나지만 자기를 내세우지 않고 따뜻했던 사람,…">
+<meta property="og:url" content="https://robotics.snu.ac.kr/s/778db829e14e/">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:image" content="https://robotics.snu.ac.kr/assets/humanoid-symposium-keynote.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="ko_KR">
+<style>
+/*
+  The research reel loops fixed to the window behind the whole page under a white veil:
+  one even veil, no fades, so all type is white. The menu bar is the same glass as the cards; the footer sits on dark glass.
+  Title row: the Seoul National University logo flush left, the institute line flush right.
+  Under it an LED board: a grid of white points at 15%. On arrival it spells "Dream to Reality"
+  (0.5s in, 1.5s held, 0.5s out), then two brighter capsules open from shut as a robot's eyes; now and then they smile
+  that turn toward the cursor once a second (cubic-bezier .22,1,.36,1) and blink now and then.
+  Hovering a research-group card fades the eyes out and sweeps in that group's picture, right-aligned and seen only
+  through the points, with the group code spelled in white points on the left; leaving sweeps it out from the left.
+  Every card that opens another page, and the education / research / venture panels, are flat glass
+  (30px backdrop blur, a hairline edge, no bevel, no shadow).
+  Updates sit in poster proportion (1 : 1.414) so a poster fills its card.
+*/
+@font-face{font-family:"Pretendard SNU";src:url(/assets/pretendard-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard SNU";src:url(/assets/pretendard-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Pretendard SNU";src:url(/assets/pretendard-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --paper:#FFFFFF;
+  --navy:#003084;        /* logo navy */
+  --navy-deep:#00245F;   /* pressed state */
+  --grey:#AFAFAF;        /* logo grey: icon accents, rules, never text */
+  /* over the darkened reel: white type, the navy lifted to a light tint */
+  --ink:#FFFFFF;
+  --ink-2:rgba(255,255,255,.84);
+  --grey-type:#D3D6DB;   /* the English line */
+  --accent:#FFE3A5;      /* point colour, the warm yellow of SNU in the institute logo */
+  --rule:rgba(255,255,255,.18);
+  --line:rgba(255,255,255,.42);  /* section rules: translucent white */
+  --wash:rgba(255,255,255,.06);
+  --glass:rgba(255,255,255,.10); --glass-hi:rgba(255,255,255,.2);
+  --edge:rgba(255,255,255,.4); --edge-hi:rgba(255,255,255,.8);
+  --veil:.24;            /* white over the reel: low, so the reel reads dark and white type holds well */
+  --on-navy:#FFFFFF; --on-navy-2:#C9D3E6;
+  --sans:"Pretendard SNU","Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --max:1360px; --pad:clamp(20px,4vw,56px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{background:var(--paper);overflow-x:clip;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;isolation:isolate;background:transparent;color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+::selection{background:var(--navy);color:var(--on-navy)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left,0px));padding-right:max(var(--pad),env(safe-area-inset-right,0px))}
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.02em;overflow-wrap:break-word;min-width:0}
+.u{text-decoration:underline;text-decoration-color:rgba(255,255,255,.5);text-decoration-thickness:1px;text-underline-offset:.25em}
+a.u:hover,a:hover .u{text-decoration-color:var(--accent);color:var(--accent)}
+
+/* the reel, fixed to the window; the veil over it */
+.reel{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none}
+.reel video{width:100%;height:100%;object-fit:cover;filter:blur(9px) contrast(.78) saturate(.8);transform:scale(1.06)}  /* soft and hazy: a mood, not a picture (scaled so the blur never shows its edge) */
+.veil{position:fixed;inset:0;z-index:-2;pointer-events:none;background:rgba(255,255,255,var(--veil))}
+
+/* glass: every card that opens another page */
+.groups a,.card a,.eco-col{background:var(--glass);border:1px solid var(--edge);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);transition:background-color .2s,border-color .2s}
+.groups a:hover,.card a:hover{background:var(--glass-hi);border-color:var(--edge-hi)}
+.groups a:active,.card a:active{background:rgba(255,255,255,.4)}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--edge)}
+/* the same glass, drawn on a layer twice the bar's height and masked back to the bar:
+   a 30px blur sampled only inside an 80px bar barely blurs at all, so it samples what lies below too */
+.top::before{content:"";position:absolute;left:0;right:0;top:0;height:200%;z-index:-1;pointer-events:none;
+  background:linear-gradient(to bottom,var(--glass) 0 50%,transparent 50%);  /* the same glass as the cards */
+  -webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);
+  -webkit-mask-image:linear-gradient(to bottom,#000 0 50%,transparent 50%);mask-image:linear-gradient(to bottom,#000 0 50%,transparent 50%)}
+/* an open menu or search lies over busy content: darken the bar's glass so the type still reads */
+.top:has(.nav.open)::before,.top:has(.search-panel:not([hidden]))::before{background:linear-gradient(to bottom,rgba(10,14,24,.6) 0 50%,transparent 50%)}
+.top .wrap{display:flex;align-items:center;gap:32px;min-height:80px}
+.logo{flex:none;display:block}
+.logo img{width:clamp(200px,22vw,300px)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;font-size:16px;font-weight:600;text-decoration:none}
+.nav a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.nav a:active{color:var(--navy-deep)}
+.tools{display:flex;align-items:center;gap:8px;flex:none;font-size:15px}
+.tools .lang{color:var(--ink-2);text-decoration:none;padding:10px 8px}
+.tools .lang:hover{color:var(--accent)}
+.search-toggle,.menu-toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.search-toggle:hover,.menu-toggle:hover{background:var(--wash)}
+.search-toggle:active,.menu-toggle:active{background:var(--rule)}
+.search-toggle svg{width:18px;height:18px}
+.menu-toggle{display:none}
+.search-panel{border-top:1px solid var(--edge)}
+.search-panel[hidden]{display:none}
+.search-panel form{display:flex;gap:12px;align-items:center;padding:20px 0}
+.search-panel label{font-weight:600;flex:none}
+.search-panel input{flex:1;min-width:0;height:52px;border:0;border-bottom:2px solid var(--ink);background:transparent;font:inherit;font-size:22px;color:var(--ink);padding:0 4px}
+.search-panel input:focus{outline:none;border-bottom-color:var(--accent)}
+.search-panel button{min-height:48px;padding:0 20px;border:0;background:var(--navy);color:var(--on-navy);font:inherit;font-weight:600;cursor:pointer}
+.search-panel button:hover{background:var(--navy-deep)}
+
+/* title row: emblem and statement flush left, institute line flush right; the LED board under it */
+/* ---- 홈 추모 심포지엄 안내 띠(2026-12-29) ---- */
+.memo{display:block;margin-top:72px;background:rgba(16,20,30,.62);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);color:var(--ink);text-decoration:none;transition:background-color .2s}
+.memo:hover{background:rgba(16,20,30,.82);color:var(--ink)}
+.memo+.feed{margin-top:0;border-top:0}
+.memo .wrap{display:flex;align-items:center;gap:20px;min-height:96px;padding-top:14px;padding-bottom:14px}
+.memo img{flex:none;width:102px;height:68px;object-fit:cover}
+.memo .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;min-width:0}
+.memo b{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.memo .t span{font-size:15px;color:var(--ink-2)}
+.memo .go{flex:none;margin-left:auto;font-size:15px;font-weight:600;white-space:nowrap}
+.memo:hover .go{text-decoration:underline;text-underline-offset:.25em}
+@media (max-width:640px){.memo .wrap{gap:12px}.memo img{width:54px;height:54px}.memo b{font-size:16px;line-height:1.35}.memo .t span{font-size:13.5px}.memo .go i{display:none}}
+.hero{padding-top:40px}
+.hero-text{display:flex;justify-content:space-between;align-items:flex-start;gap:40px}
+.title{margin:0;min-width:0;flex:none}
+.title img{width:clamp(200px,18vw,248px)}
+.lead{flex:none;min-width:0}
+.slogan{margin:18px 0 0;font-size:clamp(34px,4.4vw,64px);font-weight:700;line-height:1.05;letter-spacing:-.02em;color:var(--accent);white-space:nowrap}
+.hero .side{max-width:31em;text-align:right;text-wrap:balance}
+.hero .side p{margin:0;font-size:16px;color:var(--ink-2)}
+.hero .side .links{display:flex;justify-content:flex-end;align-items:center;gap:20px;margin-top:10px;font-size:15px;font-weight:600}
+.hero .nrl img{width:96px}
+.board{position:relative;height:clamp(240px,31vw,460px);margin-top:32px}
+.board canvas{display:block;width:100%;height:100%}
+
+/* research index: one plain line icon per group */
+.index{margin-top:20px}
+.sec-bar{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 0}
+.sec-bar h2{font-size:22px;letter-spacing:-.01em}
+.sec-bar a{font-size:15px;font-weight:600;white-space:nowrap}
+.groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 8px repeat(4,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+.groups li.split{grid-column-start:5}
+.groups li.tc{--accent:#A9DCF7}   /* TC cards: light sky blue; PG cards keep the point yellow */
+.groups a{display:flex;flex-direction:column;height:100%;padding:24px 20px 26px;text-decoration:none}
+.icon{width:32px;height:32px;margin-bottom:28px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+.groups b{display:block;font-size:14px;font-weight:600;color:var(--accent)}
+.groups strong{display:block;margin-top:4px;font-size:17px;line-height:1.45;font-weight:700}
+.groups span{display:block;margin-top:auto;padding-top:16px;font-size:14px;color:var(--ink-2)}
+.sec-title{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 28px;min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0;font-size:14px;color:var(--ink-2)}
+
+/* feed: cards in poster proportion (1 : 1.414, the A-series sheet), 8px apart.
+   .poster  the poster image fills the whole card
+   .article a 1:1 photo, the title in the space left under it */
+.feed{margin-top:80px;border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0 0 8px}
+.card{aspect-ratio:1/1.4142;min-width:0}
+.card a{display:flex;flex-direction:column;height:100%;text-decoration:none;overflow:hidden}
+.card .ph{flex:none;aspect-ratio:1/1;overflow:hidden;background:var(--wash)}.card .ph{position:relative}.card.closed .ph img{filter:grayscale(.5) brightness(.72)}.badge-closed{position:absolute;z-index:3;right:12px;top:12px;padding:5px 11px 4px;border-radius:999px;background:rgba(16,20,30,.82);border:1px solid rgba(255,255,255,.55);color:#fff;font-size:13px;font-weight:700;letter-spacing:.02em;line-height:1.3}.notice-closed{margin:0 0 22px;padding:14px 18px;border:1px solid rgba(255,227,165,.55);border-radius:10px;background:rgba(255,227,165,.08);color:var(--accent);font-weight:700}.cta-apply.is-closed{background:rgba(255,255,255,.12);color:rgba(255,255,255,.6);cursor:default;pointer-events:none}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tx{position:relative;flex:1;min-height:0;padding:10px 12px 26px}
+.card h3{font-size:15px;line-height:1.4;font-weight:700;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card a:hover h3{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.card .cat{position:absolute;left:12px;bottom:8px;font-size:12px;line-height:1.4;color:var(--accent);font-weight:600}
+.card.poster img{width:100%;height:100%;object-fit:cover}
+
+/* ecosystem: three columns of text and a line that turns back */
+.eco{margin-top:96px;border-top:1px solid var(--line)}
+.eco-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.eco-col{padding:28px 28px 30px}   /* glass panels, like the cards */
+.eco-col h3{font-size:44px;line-height:1.1;letter-spacing:-.035em;color:var(--accent)}
+.eco-col .line{margin:10px 0 0;font-size:15px;color:var(--ink-2)}
+.eco-col h4{margin:28px 0 8px;font-size:19px;line-height:1.45;font-weight:700}
+.eco-col p{margin:0 0 16px;font-size:16px;color:var(--ink-2)}
+.eco-col a{font-weight:600}
+.loop{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start;padding:24px 0}
+.loop svg{width:44px;height:32px}
+.loop svg path{fill:none;stroke:var(--accent);stroke-width:3}
+.loop p{margin:0;font-size:16px;color:var(--ink-2);max-width:48em}
+.loop p b{color:var(--ink)}
+
+/* engage: the one band in the point colour, with type and rules in the footer's dark grey */
+.engage{margin-top:96px;background:var(--glass);border-top:1px solid var(--edge);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);color:var(--band-ink);--band-ink:var(--ink);--band-ink-2:var(--ink-2)}
+.engage .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;padding-top:48px;padding-bottom:56px}
+.engage h2{font-size:clamp(30px,3.2vw,44px);line-height:1.2;letter-spacing:-.03em}
+.engage .lede{margin:16px 0 0;color:var(--band-ink-2);font-size:16px}
+.engage .lede a{color:var(--band-ink);font-weight:600;text-decoration-color:var(--edge-hi)}
+.engage .lede a:hover{color:var(--band-ink);text-decoration-color:var(--band-ink)}
+.engage ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--band-ink)}
+.engage li{border-bottom:1px solid var(--edge)}
+.engage .row{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:68px;padding:12px 0;font-size:20px;font-weight:600;text-decoration:none;color:var(--band-ink)}
+.engage a.row:hover{text-decoration:underline;text-underline-offset:.25em}
+.engage a.row:active{color:var(--band-ink-2)}
+.engage .row.off{color:var(--band-ink-2)}
+.engage .row small{font-size:14px;font-weight:400;color:var(--band-ink-2);white-space:nowrap}
+.engage .row small[aria-hidden="true"]{font-size:18px;color:var(--accent)}
+.engage a.row:hover{color:var(--accent)}
+.engage :focus-visible{outline-color:var(--band-ink)}
+
+/* footer */
+.foot{padding:56px 0 calc(48px + env(safe-area-inset-bottom,0px));background:rgba(10,14,24,.72);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px)}  /* dark glass: the foot of the window is white */
+.foot .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:40px}
+.foot .logo img{width:220px}
+@font-face{font-family:"Slogan Light";src:url(/assets/slogan-light-300.woff2) format("woff2");font-weight:300;font-display:swap}
+.foot-slogan{margin:12px 0 0;font-size:20px;font-weight:300;font-family:"Slogan Light",var(--sans);line-height:1.1;letter-spacing:-.01em;color:var(--accent)}
+.foot address{margin-top:20px;font-style:normal;font-size:15px;line-height:1.8;color:var(--ink-2)}
+.foot address a{text-decoration:none}
+.foot address a:hover{color:var(--accent);text-decoration:underline}
+.foot h2{font-size:15px;margin-bottom:12px}
+.foot .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;list-style:none;margin:0;padding:0;font-size:15px}
+.foot .links a{display:inline-block;padding:4px 0;text-decoration:none}
+.foot .links a:hover{color:var(--accent);text-decoration:underline}
+.social{display:flex;gap:8px;list-style:none;margin:0;padding:0}
+.social a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--rule);color:var(--ink)}
+.social a:hover{color:var(--accent);border-color:var(--accent)}
+.social svg{width:20px;height:20px;fill:currentColor}
+.crest{display:flex;align-items:center;gap:12px;margin-top:24px;font-size:14px;color:var(--ink-2)}
+.crest img{width:36px}
+.copy{margin:24px 0 0;font-size:13px;color:var(--ink-2)}
+
+@media (max-width:1180px){
+  .groups{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .groups li.split{grid-column-start:auto}
+  .cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:960px){
+  .hero-text{gap:24px}
+  .hero .side{max-width:26em}
+  .top .wrap{flex-wrap:wrap;gap:12px;min-height:68px;padding-top:12px;padding-bottom:12px}
+  .menu-toggle{display:inline-flex;margin-left:auto}
+  .nav{order:3;flex:1 0 100%;margin:0;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+  .nav a{min-height:52px;padding:0 2px;border-bottom:1px solid var(--rule);font-size:18px}
+  .tools{order:2}
+  .tools .lang{padding:10px 4px;font-size:15px}
+  .eco-cols{grid-template-columns:1fr}
+  .eco-col{padding:24px 22px 26px}
+  .engage .wrap{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot .wrap{grid-template-columns:1fr 1fr}
+  .foot .wrap > :first-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .hero{padding-top:28px}
+  .hero-text{flex-direction:column;gap:14px}
+  .title img{width:196px}
+  .slogan{margin-top:12px;font-size:40px}
+  .hero .side{text-align:left}
+  .hero .side p{font-size:15px}
+  .hero .side .links{justify-content:flex-start}
+  .board{height:clamp(200px,58vw,260px);margin-top:24px}
+  .sec-bar{flex-direction:column;align-items:flex-start;gap:6px}
+  .groups{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .icon{width:28px;height:28px;margin-bottom:20px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card h3{font-size:14px;-webkit-line-clamp:2}
+  .card .tx{padding:8px 10px 24px}
+  .card .cat{left:10px;bottom:6px}
+  .sec-title{gap:4px}
+  .legend{flex-direction:column;gap:2px}
+  .foot .wrap{grid-template-columns:1fr}
+  .search-toggle span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ================= site: three sites in one file, subpages share the main page's glass ================= */
+:root{--tc:#A9DCF7;--pg:var(--accent)}
+.page[hidden]{display:none}
+.page:not(.home){padding:40px 0 96px}
+[id]{scroll-margin-top:104px}
+body[data-site="ri"] [data-for]:not([data-for~="ri"]),
+body[data-site="nrl"] [data-for]:not([data-for~="nrl"]),
+body[data-site="ced"] [data-for]:not([data-for~="ced"]){display:none!important}
+.m-only{display:none}
+
+/* header: the two sister sites sit apart from the menu as outlined pills */
+.tools .pills{display:flex;gap:8px}
+.site-pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid rgba(255,227,165,.55);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap;background:rgba(255,255,255,.04);transition:background-color .2s,border-color .2s}
+.site-pill:hover{background:rgba(255,227,165,.14);border-color:var(--accent)}
+.site-pill img{height:21px;width:auto}
+.site-pill.ced span::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:var(--accent);vertical-align:.12em}
+.site-pill.back{border-color:var(--edge-hi)}
+.sublogo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.sublogo img{width:auto;height:36px}
+.sublogo span{display:flex;flex-direction:column;line-height:1.3}
+.sublogo b{font-size:15px;font-weight:700}
+.sublogo small{font-size:12px;color:var(--ink-2)}
+.ced-mark{display:inline-grid!important;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#25282E;font-weight:700;font-size:14px}
+.nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+
+/* page head */
+.pg-head{padding:24px 0 8px}
+.crumb{margin:0;font-size:14px;color:var(--ink-2);letter-spacing:.02em}
+.pg-head h1{margin-top:8px;font-size:clamp(32px,3.4vw,48px);line-height:1.15;letter-spacing:-.03em}
+.pg-head .lead{max-width:44em;margin:14px 0 0;font-size:17px;color:var(--ink-2)}
+.subtabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 32px}
+.subtabs a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--edge);border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;background:var(--glass);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px)}
+.subtabs a:hover{border-color:var(--edge-hi);background:var(--glass-hi)}
+.subtabs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:#25282E}
+.subtabs.jump a.tc{border-color:rgba(169,220,247,.5)}
+.subtabs.jump a.pg{border-color:rgba(255,227,165,.5)}
+
+/* glass panels */
+.panel{background:var(--glass);border:1px solid var(--edge);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);padding:28px 32px;margin:0 0 8px}
+a.panel{display:block;text-decoration:none;transition:background-color .2s,border-color .2s}
+a.panel:hover{background:var(--glass-hi);border-color:var(--edge-hi)}
+.panel.empty{padding:40px 32px;color:var(--ink-2)}
+.panel.empty p{margin:0}
+.prose{max-width:none}
+.prose p,.prose li{font-size:16.5px;color:var(--ink-2)}
+.prose p{margin:0 0 14px;max-width:46em}
+.prose p:last-child{margin-bottom:0}
+.prose ul{margin:0;padding-left:1.2em;max-width:46em}
+.prose li{margin:4px 0}
+.prose .big,.big{font-size:clamp(19px,1.7vw,23px);line-height:1.55;color:var(--ink);font-weight:600}
+.h-lg{font-size:clamp(24px,2.3vw,32px);line-height:1.25;letter-spacing:-.025em;margin-bottom:14px}
+.h-md{font-size:clamp(20px,1.7vw,24px);line-height:1.3;letter-spacing:-.02em;margin-bottom:12px}
+.h-sm{font-size:17px;line-height:1.4;margin:22px 0 8px;letter-spacing:-.01em}
+.prose .h-sm:first-child,.h-md+.h-sm{margin-top:0}
+.h-md.sec{margin:48px 0 12px}
+.kick{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--accent)}
+.note{margin:12px 0 0;font-size:14px;color:var(--ink-2)}
+.sub{margin:4px 0 0;font-size:15px;color:var(--ink-2)}
+.sub.wide{margin:0 0 16px;max-width:52em}
+.draft{display:inline-block;margin:0 0 18px!important;padding:2px 10px;border:1px dashed var(--edge-hi);font-size:13px!important}
+.message .sign{margin-top:28px;color:var(--ink)}
+.message .sign strong{font-size:20px;margin-left:8px}
+.no{display:block;font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:8px}
+.two>.panel{margin:0}
+.pill-link{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--edge-hi);border-radius:999px;font:inherit;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;background:transparent;cursor:pointer}
+.pill-link:hover{border-color:var(--accent);color:var(--accent)}
+
+/* video, photos */
+.video .frame16{position:relative;aspect-ratio:16/9;background:rgba(0,0,0,.25)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.photo{padding:0;margin:0;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo figcaption{padding:10px 16px;font-size:13px;color:var(--ink-2)}
+.two.pics .photo{aspect-ratio:3/2}
+.loc address{font-style:normal;font-size:17px;margin:4px 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+
+/* vision, steps */
+.principles{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.principles li{margin:0}
+.principles li:first-child{grid-column:1/-1}
+.principles h3{font-size:19px;margin-bottom:8px}
+.principles p{margin:0;font-size:16px;color:var(--ink-2)}
+.steps{list-style:none;margin:8px 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.steps li{margin:0}
+.quote-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,300px);gap:48px;align-items:center;margin:36px 0}
+.quote-row .pullq{margin:0}
+.quote-row .quote-ph{margin:0;aspect-ratio:11/15;overflow:hidden;background:#2b2e34}
+.quote-row .quote-ph img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.quote-row{grid-template-columns:1fr;gap:24px;margin:28px 0}.quote-row .quote-ph{max-width:280px}}
+.pullq{margin:36px 0;padding:4px 0 4px 28px;border-left:3px solid var(--accent);max-width:44em}
+.pullq blockquote{margin:0;font-size:clamp(22px,2.3vw,32px);line-height:1.5;font-weight:600;letter-spacing:-.02em;text-wrap:pretty}
+@font-face{font-family:"Quote Serif";src:url(/assets/quote-serif-600.woff2) format("woff2");font-weight:600;font-display:swap}
+.pullq blockquote{font-family:"Quote Serif","Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;font-size:clamp(19px,1.8vw,25px);line-height:1.7;letter-spacing:-.01em}
+.pullq blockquote span{display:block;margin-bottom:.35em}
+.pullq figcaption{margin-top:16px;font-size:15px;color:var(--accent)}
+@media (max-width:640px){.pullq{margin:28px 0;padding-left:18px}}
+.origin{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.origin li{margin:0;display:flex;flex-direction:column}
+.origin b{display:block;margin-bottom:14px;font-size:14px;font-weight:600;color:var(--accent);letter-spacing:.02em}
+.origin b i{font-style:normal;margin-right:.6em;opacity:.75}
+.origin blockquote{margin:0;font-size:16px;line-height:1.75}
+.origin blockquote::before{content:"“";display:block;height:.55em;font-size:44px;line-height:1;color:var(--accent);font-weight:700}
+.origin-src{margin:10px 0 0;font-size:14px;color:var(--ink-2);text-align:right}
+@media (max-width:1100px){.origin{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.origin{grid-template-columns:1fr}}
+.steps strong{display:block;font-size:19px;line-height:1.35}
+.steps small{display:block;margin-top:4px;font-size:14px;color:var(--ink-2)}
+.steps.road li:not(.on){opacity:.72}
+.steps.road li.on{border-color:var(--accent)}
+
+/* history */
+.timeline .yr{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;padding:20px 0;border-top:1px solid var(--line-2,rgba(255,255,255,.14))}
+.timeline .yr:first-child{border-top:0;padding-top:0}
+.timeline .yr:last-child{padding-bottom:0}
+.timeline h2{font-size:28px;letter-spacing:-.02em;color:var(--accent)}
+.timeline ul{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;padding:6px 0}
+.timeline .md{font-size:14px;font-weight:600;color:var(--ink-2);padding-top:2px}
+.timeline p{margin:0;font-size:16.5px}
+
+/* people */
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;margin:4px 0 24px;border:1px solid var(--edge);border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px)}
+.seg button{min-height:38px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.seg button small{font-size:12px;color:var(--ink-2);margin-left:2px}
+.seg button:hover{background:rgba(255,255,255,.1)}
+.seg button[aria-selected="true"]{background:var(--accent);color:#25282E}
+.seg button[aria-selected="true"] small{color:rgba(37,40,46,.7)}
+.mgroup{margin:0 0 48px}
+.mgroup[hidden]{display:none}
+.mgroup>.h-sm{margin-top:28px}
+.mhead{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:16px}
+.mhead .seg{margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:12px}
+.filters label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--ink-2)}
+.filters input,.filters select{height:42px;min-width:200px;padding:0 12px;border:1px solid var(--edge);border-radius:0;background:rgba(10,14,24,.35);color:var(--ink);font:inherit;font-size:15px}
+.filters select option{color:#1E2125}
+.filters input:focus,.filters select:focus{outline:2px solid var(--accent);outline-offset:0}
+.callout{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 22px;margin:0 0 16px;border:1px solid rgba(255,227,165,.5);background:rgba(255,227,165,.08)}
+.callout p{margin:0;font-size:15px;color:var(--ink-2);max-width:60em}
+.callout strong{color:var(--ink)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.pcard{display:flex;gap:14px;padding:16px;background:var(--glass);border:1px solid var(--edge);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);min-width:0}
+.pcard[hidden]{display:none}
+.pcard .ph{position:relative;flex:none;width:56px;height:70px;background:rgba(255,255,255,.08);overflow:hidden}
+.pcard .ph::before{content:attr(data-i);position:absolute;inset:0;display:grid;place-items:center;font-size:20px;font-weight:700;color:var(--ink-2)}
+.pcard .ph img{position:relative;width:100%;height:100%;object-fit:cover}
+.pcard .pt{min-width:0;flex:1}
+.pcard h3{font-size:17px;line-height:1.35}
+.pcard .en{margin:0;font-size:13px;color:var(--ink-2)}
+.pcard .dept{margin:2px 0 0;font-size:14px;color:var(--ink-2)}
+.pcard .lab{display:block;margin-top:4px;font-size:13.5px;line-height:1.45;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.pcard .lab:hover{color:var(--accent);text-decoration:underline}
+.pcard .role{display:block;font-size:13px;font-weight:600;color:var(--accent);margin-bottom:2px}
+.pcard.staff{padding:16px 18px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
+.chip,.tag{display:inline-flex;align-items:center;min-height:24px;padding:0 8px;font-size:12px;font-weight:600;line-height:1;text-decoration:none;border:1px solid;white-space:nowrap}
+.chip.tc{color:var(--tc);border-color:rgba(169,220,247,.45)}
+.chip.pg{color:var(--pg);border-color:rgba(255,227,165,.45)}
+.chip:hover{background:rgba(255,255,255,.1)}
+.chip.quiet{color:var(--ink-2);border-color:var(--edge)}
+.tag.nrl{color:#25282E;background:var(--accent);border-color:var(--accent)}
+.tag.k-p{color:#25282E;background:var(--ink);border-color:var(--ink)}
+.tag.k-a{color:var(--ink);border-color:var(--edge-hi)}
+.fld{margin-left:4px;font-size:12px;color:var(--ink-2);opacity:.85}
+.fld::before{content:"· "}
+.none{color:var(--ink-2)}
+
+/* field bar: who works together */
+.fbar .bar{display:flex;height:12px;gap:2px;margin:10px 0}
+.fbar.big .bar{height:20px}
+.fbar .bar span,.fbar i{background:var(--c)}
+.fbar .key{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0;font-size:13px;color:var(--ink-2)}
+.fbar .key i{display:inline-block;width:10px;height:10px;margin-right:6px}
+.fbar .key b{color:var(--ink);margin-left:2px}
+.f0{--c:#FFE3A5}.f1{--c:#A9DCF7}.f2{--c:#F2A9A0}.f3{--c:#B9E3B0}.f4{--c:#D4C2F0}.f5{--c:#C9CDD3}
+
+/* links between sites */
+.linkcard{display:flex!important;align-items:center;gap:20px;margin-top:8px}
+.linkcard img{height:36px;width:auto}
+.linkcard span{display:flex;flex-direction:column;flex:1}
+.linkcard strong{font-size:17px}
+.linkcard small{font-size:14px;color:var(--ink-2)}
+.linkcard b{font-size:22px;color:var(--accent)}
+.ced-badge{flex:none!important;display:grid!important;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--accent);color:#25282E;font-weight:700;font-size:15px}
+
+/* talent */
+.feature{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:32px;align-items:start}
+.facts{display:grid;grid-template-columns:60px minmax(0,1fr);gap:6px 16px;margin:18px 0 0;font-size:15px}
+.facts dt{font-weight:600;color:var(--accent)}
+.facts dd{margin:0;color:var(--ink-2)}
+.poster{display:block;text-decoration:none}
+.poster img{width:100%;aspect-ratio:1/1.414;object-fit:cover;background:rgba(255,255,255,.06)}
+.poster span{display:block;margin-top:8px;font-size:13px;color:var(--ink-2)}
+.tutor{display:flex;gap:20px;align-items:flex-start}
+.tutor img{flex:none;width:96px;height:120px;object-fit:cover;background:rgba(255,255,255,.06)}
+.tutor .dept{font-size:14px;color:var(--ink-2)}
+
+/* updates: text cards keep the poster proportion */
+.page .cards{margin-top:0}
+.card[hidden]{display:none}
+.card.text .ph.word{display:grid;place-items:center;padding:12px;background:rgba(255,227,165,.1)}
+.card.text .ph.word span{font-size:clamp(18px,1.6vw,24px);font-weight:700;letter-spacing:-.01em;color:var(--accent);text-align:center}
+@font-face{font-family:"Press Serif";src:url(/assets/press-serif-700.woff2?v=3) format("woff2");font-weight:700;font-display:swap}
+.card.text[data-kind="press"] .ph.word{padding:30px 22px 24px;background:linear-gradient(#2b2722,#2b2722) no-repeat 22px 16px/calc(100% - 44px) 2px,linear-gradient(#2b2722,#2b2722) no-repeat 22px 20px/calc(100% - 44px) 1px,linear-gradient(rgba(43,39,34,.35),rgba(43,39,34,.35)) no-repeat 22px calc(100% - 16px)/calc(100% - 44px) 1px,#ECE6D6}
+.card.text[data-kind="press"] .ph.word span{font-family:"Press Serif","Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",Georgia,serif;font-size:clamp(16px,1.45vw,22px);line-height:1.45;letter-spacing:-.02em;color:#1D1B18;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:640px){.card.text[data-kind="press"] .ph.word{padding:24px 14px 18px;background-position:14px 12px,14px 16px,14px calc(100% - 12px);background-size:calc(100% - 28px) 2px,calc(100% - 28px) 1px,calc(100% - 28px) 1px}.card.text[data-kind="press"] .ph.word span{font-size:14px;line-height:1.4;letter-spacing:-.03em}}
+.letter{padding:0;overflow:hidden;background:#fff}
+.letter iframe{display:block;width:100%;height:1600px;border:0}
+
+/* NRL */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:8px}
+.stats .stat{margin:0}
+.stat strong{display:block;font-size:clamp(28px,2.6vw,40px);line-height:1.1;letter-spacing:-.03em;color:var(--accent)}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--ink-2)}
+.gtiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:8px}
+.gtile{margin:0;padding:22px}
+.gtile b{display:block;font-size:13px;letter-spacing:.06em}
+.gtile.tc b{color:var(--tc)}
+.gtile.pg b{color:var(--pg)}
+.gtile strong{display:block;margin:6px 0;font-size:18px}
+.gtile span{font-size:14px;color:var(--ink-2);line-height:1.5}
+.gtile.pg:nth-child(5){grid-column:1}
+.matrix .mx-scroll{overflow-x:auto;margin-top:16px}
+.matrix table{width:100%;min-width:720px;border-collapse:collapse}
+.matrix th,.matrix td{padding:14px 12px;border:1px solid var(--edge);text-align:left;vertical-align:top}
+.matrix thead th{font-size:13px}
+.matrix th a{display:block;text-decoration:none;font-weight:700}
+.matrix th small{display:block;font-size:12px;font-weight:500;color:var(--ink-2)}
+.matrix th.tc a{color:var(--tc)}
+.matrix th.pg a{color:var(--pg)}
+.matrix .q{font-size:12px;font-weight:500;color:var(--ink-2)}
+.matrix td b{display:block;font-size:15px}
+.matrix td small{font-size:13px;color:var(--ink-2)}
+.group{padding:0;margin-bottom:8px}
+.group.tc{border-left:3px solid var(--tc)}
+.group.pg{border-left:3px solid var(--pg)}
+.group.tc .kick{color:var(--tc)}
+.gtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:0}
+.gtext{padding:32px}
+.gpic{margin:0;min-height:100%;overflow:hidden;background:rgba(255,255,255,.04)}
+.gpic img{width:100%;height:100%;object-fit:cover}
+.gteam{padding:24px 32px 28px;border-top:1px solid var(--edge)}
+.leads{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0;font-size:15px;color:var(--ink-2)}
+.leads b{color:var(--ink);margin-left:4px}
+.leads .cnt{margin-left:auto}
+.gteam .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:16px 0}
+.gteam h4{margin:0 0 8px;font-size:14px;color:var(--ink-2)}
+.names{display:flex;flex-wrap:wrap;gap:4px 14px;list-style:none;margin:0;padding:0;font-size:15px}
+.names small{margin-left:4px;font-size:12px;color:var(--ink-2)}
+
+/* CED */
+.weeks{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--edge)}
+.weeks li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--edge);font-size:15px;color:var(--ink-2)}
+.weeks b{color:var(--accent)}
+.robocon{margin-top:8px;border-color:rgba(255,227,165,.5)}
+.reviews{columns:2;column-gap:8px}
+.review{break-inside:avoid;margin:0 0 8px}
+.review blockquote{margin:0;font-size:16px;line-height:1.75;color:var(--ink)}
+.review figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:14px;color:var(--ink-2)}
+.badge{flex:none;padding:2px 10px;border-radius:999px;background:var(--accent);color:#25282E;font-size:12px;font-weight:700}
+
+
+@media (max-width:1180px){
+  .gtiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gtile.pg:nth-child(5){grid-column:auto}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sublogo span{display:none}
+}
+@media (max-width:960px){
+  .m-only{display:block}
+  .nav .site-pill{margin:12px 0 0;border-bottom:1px solid rgba(255,227,165,.55)}
+  .tools .pills,.tools .site-pill.back{display:none}
+  .two,.principles,.stats,.gtop,.feature{grid-template-columns:1fr}
+  .gpic{aspect-ratio:16/9}
+  .reviews{columns:1}
+  .callout{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:640px){
+  .page:not(.home){padding:24px 0 72px}
+  .panel{padding:22px 20px}
+  .gtext,.gteam{padding:22px 20px}
+  .timeline .yr{grid-template-columns:1fr;gap:8px}
+  .gtiles,.steps{grid-template-columns:1fr}
+  .pgrid{grid-template-columns:1fr}
+  .filters,.filters label,.filters input,.filters select{width:100%;min-width:0}
+  .gteam .cols{grid-template-columns:1fr}
+  .leads .cnt{margin-left:0}
+  .tutor{flex-direction:column}
+  .letter iframe{height:1900px}
+  .sublogo img{height:30px}
+}
+
+/* images are never cropped: the picture is contained, and the same picture fills the rest of its box behind it
+   (blur 30px, brightness -50%, opacity 50%) */
+.fitbox{position:relative;overflow:hidden;display:block}
+.fitbox{isolation:isolate}
+/* the blur fades a layer's own edges to clear, so the backing layer reaches 90px past the box on every side:
+   only its solid middle shows, and it fills the whole box however small the picture sits in it */
+.fitbox>img.fit-bg{position:absolute!important;top:-90px;left:-90px;width:calc(100% + 180px)!important;height:calc(100% + 180px)!important;max-width:none;object-fit:cover!important;filter:blur(30px) brightness(.5);opacity:.5;pointer-events:none;z-index:0}
+.fitbox>img:not(.fit-bg){z-index:1}
+.fitbox>img:not(.fit-bg){position:relative;width:100%!important;height:100%!important;object-fit:contain!important}
+.photo .fitbox{aspect-ratio:3/2}
+.tutor .fitbox{flex:none;width:96px;height:120px}
+.poster .fitbox{aspect-ratio:1/1.414}
+.card.poster a>.fitbox{height:100%}
+
+/* poster card opens the poster large, like a pop-up notice */
+.card.poster a{cursor:zoom-in}
+.card.poster a::after{content:"크게 보기";position:absolute;right:8px;bottom:8px;z-index:2;padding:4px 10px;border-radius:999px;background:rgba(10,14,24,.7);color:#fff;font-size:12px;font-weight:600;opacity:0;transition:opacity .2s}
+.card.poster a{position:relative}
+.card.poster a:hover::after,.card.poster a:focus-visible::after{opacity:1}
+.pop{padding:0;border:0;background:transparent;max-width:none;max-height:none;overflow:visible;color:var(--ink)}
+.pop::backdrop{background:rgba(6,10,20,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pop[open]{animation:pop-in .28s cubic-bezier(.22,1,.36,1)}
+@keyframes pop-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+.pop-in{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px}
+.pop-in img{display:block;width:auto;height:auto;max-height:calc(100vh - 120px);max-width:calc(100vw - 32px);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.pop-x{position:absolute;top:-6px;right:-6px;transform:translate(50%,-50%);width:44px;height:44px;border:1px solid var(--edge-hi);border-radius:50%;background:rgba(10,14,24,.8);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.pop-x:hover{background:var(--accent);color:#25282E;border-color:var(--accent)}
+.pop-foot{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;margin:0;font-size:14px;color:#fff}
+@media (max-width:640px){.pop-x{top:8px;right:8px;transform:none}}
+@media (prefers-reduced-motion:reduce){.pop[open]{animation:none}}
+
+/* research projects + highlights: read from the main site's data files (/assets/data/*.json) */
+.rx{margin:0 0 8px}
+.rx-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 4px}
+.rx-head .seg{margin:4px 0 20px;border-radius:24px}
+.rx-count{margin:0 0 20px;font-size:15px;color:var(--ink-2)}
+.rx .seg[hidden],.rx-more[hidden]{display:none}
+.proj{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.proj li{margin:0}
+.proj h3{font-size:clamp(18px,1.5vw,21px);line-height:1.4;letter-spacing:-.01em;margin:0 0 14px}
+.proj h3 a{text-decoration:none}
+.proj h3 a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.proj dl{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0;font-size:15px}
+.proj dl div{display:flex;gap:8px}
+.proj dt{color:var(--accent);font-weight:600}
+.proj dd{margin:0;color:var(--ink-2)}
+.hl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.hl article{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.hl .media{position:relative;display:block;aspect-ratio:16/9;background:var(--wash);overflow:hidden}
+.hl .media img{width:100%;height:100%;object-fit:cover;transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.hl a.media:hover img{transform:scale(1.03)}
+.hl .media.play::after{content:"";position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%23fff'/%3E%3C/svg%3E") center/28px no-repeat;border:1px solid var(--edge-hi)}
+.hl .media.tile{display:grid;place-items:center;padding:16px;background:rgba(255,227,165,.1)}
+.hl .media.tile span{font-size:clamp(18px,1.6vw,24px);font-weight:700;color:var(--accent);text-align:center}
+.hl .body{padding:20px 24px 24px}
+.hl .date{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--accent)}
+.hl h3{font-size:clamp(18px,1.5vw,21px);line-height:1.4;letter-spacing:-.01em;margin:0 0 10px}
+.hl .sum{margin:0 0 10px;font-size:15.5px;color:var(--ink-2)}
+.hl .who{margin:0 0 14px;font-size:14px;color:var(--grey-type)}
+.hl ul{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--rule);display:grid;gap:6px;font-size:14px}
+.hl li{display:flex;gap:10px;align-items:baseline}
+.hl li b{flex:none;min-width:4.5em;font-weight:600;color:var(--accent);font-size:12.5px}
+.hl li a{color:var(--ink-2);text-underline-offset:.2em}
+.hl li a:hover{color:var(--ink)}
+.rx-more{display:flex;justify-content:center;margin:16px 0 8px}
+.rx-more button{min-height:44px;padding:0 24px;border:1px solid var(--edge);border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.rx-more button:hover{border-color:var(--edge-hi);background:var(--glass-hi)}
+@media (max-width:760px){.hl{grid-template-columns:1fr}.hl .body{padding:18px 20px 22px}.proj dl{flex-direction:column}}
+
+/* home: a few research highlights (entries marked "home": n in the main site's achievements.json) */
+.robots{margin-top:20px}
+.robots[hidden]{display:none}
+.robots+.index{margin-top:56px;border-top:1px solid var(--line)}
+.robots-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+.robots-grid a{display:flex;flex-direction:column;height:100%;text-decoration:none;background:var(--glass);border:1px solid var(--edge);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);overflow:hidden}
+.robots-grid a:hover{border-color:var(--edge-hi);background:var(--glass-hi)}
+.robots-grid .ph{aspect-ratio:16/9;overflow:hidden;background:var(--wash)}
+.robots-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.robots-grid a:hover img{transform:scale(1.04)}
+.robots-grid .tx{padding:12px 14px 16px}
+.robots-grid .cat{display:block;margin-bottom:4px;font-size:12px;font-weight:600;color:var(--accent)}
+.robots-grid h3{font-size:16px;line-height:1.4;font-weight:700;letter-spacing:-.01em}
+.robots-grid a:hover h3{text-decoration:underline;text-underline-offset:.2em}
+@media (max-width:900px){.robots-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.robots-grid h3{font-size:14.5px}.robots-grid .tx{padding:10px 10px 12px}}
+
+/* NRL home: introduction, TC + PG and faculty stacked on one long page */
+.page.in-stack{padding-bottom:40px}
+.page.in-stack~.page.in-stack{padding-top:8px}
+.page.in-stack~.page.in-stack .pg-head{border-top:1px solid var(--line);padding-top:48px}
+.page.in-stack~.page.in-stack .crumb{display:none}
+.page.in-stack:last-of-type{padding-bottom:96px}
+
+/* venture: companies founded by institute faculty */
+.vgrid{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.vcard{display:flex;flex-direction:column;gap:10px;height:100%;margin:0;text-decoration:none}
+.vcard:hover{border-color:var(--edge-hi);background:var(--glass-hi)}
+.vname{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.vname strong{font-size:22px;letter-spacing:-.02em}
+.vname em{font-style:normal;font-size:14px;font-weight:600;color:var(--accent)}
+.vcard p{margin:0;flex:1;font-size:15.5px;color:var(--ink-2)}
+.vmeta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding-top:12px;border-top:1px solid var(--rule);font-size:14px;color:var(--ink-2)}
+.vmeta span:first-child{color:var(--ink);font-weight:600}
+.vmeta b{margin-left:auto;font-size:18px;color:var(--accent)}
+@media (max-width:900px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.vgrid{grid-template-columns:1fr}}
+
+/* education: large link to the Creative Engineering Design site, right under the page title */
+.ced-hero{gap:28px;padding:36px 40px;margin:20px 0 8px;border-color:rgba(255,227,165,.55)}
+.ced-hero:hover{border-color:var(--accent);background:var(--glass-hi)}
+.ced-hero .ced-badge{width:72px;height:72px;font-size:20px}
+.ced-hero strong{font-size:clamp(26px,2.6vw,36px);line-height:1.2;letter-spacing:-.02em}
+.ced-hero strong em{font-style:normal;font-weight:600;color:var(--accent);margin-left:.25em;white-space:nowrap}
+.ced-hero small{margin-top:6px;font-size:16px}
+.ced-hero b{font-size:32px}
+.ced-hero b.go{flex:none;display:inline-flex;align-items:center;gap:.5em;padding:12px 22px;border-radius:999px;background:var(--accent);color:#25282E;font-size:16px;font-weight:700;white-space:nowrap}
+.ced-hero b.go span{display:inline;flex:none}
+.ced-hero:hover b.go{background:#fff}
+@media (max-width:760px){.ced-hero{flex-wrap:wrap}.ced-hero b.go{width:100%;justify-content:center;font-size:15px}}
+@media (max-width:560px){.ced-hero{gap:16px;padding:24px 20px}.ced-hero .ced-badge{width:52px;height:52px;font-size:15px}.ced-hero b{font-size:24px}.ced-hero strong em{display:block;margin-left:0}}
+
+/* CED introduction: text beside a muted, auto-playing course video */
+.ced-video{position:relative;aspect-ratio:16/9;background:#000;margin-top:6px}
+.ced-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (min-width:900px){#ced-intro{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-items:start}#ced-intro h2{grid-column:1/-1}#ced-intro p{max-width:none}.ced-video{margin-top:6px}}
+section[data-route="/ced/"] .pg-head{margin-bottom:28px}
+#ced-course h3{color:var(--accent);font-size:20px}
+.weeks li{grid-template-columns:84px minmax(0,1fr)}
+/* language link is always shown, so the header tightens on mid-size screens */
+@media (max-width:1240px){.top .wrap{gap:16px}.top .logo:not(.sublogo) img{width:200px}.nav a{padding:0 8px;font-size:15px}.tools{gap:6px}.site-pill{padding:0 11px;font-size:13px}.search-toggle span{display:none}}
+@media (max-width:1080px){.top .logo:not(.sublogo) img{width:170px}.nav a{padding:0 6px}}
+.m-lang{display:none}
+
+/* 창공 화면: 왼쪽 위에 연구소 로고를 함께 보여 줌(2026-11-30) */
+body[data-site="ced"] .top .logo:not(.sublogo){display:flex;align-items:center;align-self:stretch;padding-right:20px;margin-right:-12px;border-right:1px solid var(--edge-hi)}
+body[data-site="ced"] .top .logo:not(.sublogo) img{width:150px}
+@media (max-width:1240px){body[data-site="ced"] .tools .site-pill.back{display:none}}
+@media (max-width:1700px){body[data-site="ced"] .sublogo span{display:none}}
+body[data-site="ced"] .nav a{white-space:nowrap}
+@media (max-width:640px){body[data-site="ced"] .top .logo:not(.sublogo){padding-right:12px;margin-right:-4px}body[data-site="ced"] .top .logo:not(.sublogo) img{width:112px}}
+@media (max-width:640px){.tools .lang{display:none}.m-lang{display:block}}
+/* hero sentence breaks only between clauses on wide screens */
+@media (min-width:961px){.hero .side .ln{display:block;white-space:nowrap}}
+
+/* NRL outcomes (/nrl/results/, numbers in /assets/data/nrl-results.json) */
+.rs-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.rs-jump a{padding:8px 14px;border:1px solid var(--edge);font-size:14px;text-decoration:none;background:var(--glass)}
+.rs-jump a:hover{border-color:var(--accent)}
+.rs-asof{margin:0 0 8px;font-size:14px;color:var(--ink-2)}
+.rs-cat{margin:40px 0 0;scroll-margin-top:96px}
+.rs-grid{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.rs-grid li{margin:0;padding:22px 22px 20px}
+.rs-grid strong{display:block;font-size:clamp(30px,3vw,40px);line-height:1;color:var(--accent);font-weight:700}
+.rs-grid strong em{font-style:normal;font-size:15px;font-weight:600;margin-left:4px}
+.rs-grid .rs-d{display:block;margin-top:6px;font-size:13px;color:var(--accent);opacity:.8}
+.rs-grid b{display:block;margin-top:14px;font-size:16px}
+.rs-grid li.rs-btn{cursor:pointer;transition:border-color .2s}
+.rs-grid li.rs-btn:hover,.rs-grid li.rs-btn:focus-visible,.rs-grid li.rs-btn[aria-expanded="true"]{border-color:var(--accent)}
+.rs-grid .rs-more{display:block;margin-top:8px;font-size:13px;color:var(--accent)}
+.rs-list{margin:8px 0 0;padding:24px 28px}
+.rs-list h3{margin:0 0 12px;font-size:17px}
+.rs-list ol{margin:0;padding:0 0 0 1.4em}
+.rs-list li{margin:0 0 12px;line-height:1.5}
+.rs-list li a{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--edge-hi)}
+.rs-list li a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.rs-list li small{display:block;margin-top:2px;font-size:13px;color:var(--ink-2)}
+.rs-list .rs-note{margin:8px 0 0;font-size:13px;color:var(--ink-2)}
+.rs-grid small{display:block;margin-top:4px;font-size:13px;line-height:1.5;color:var(--ink-2)}
+@media (max-width:960px){.rs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.rs-grid li{padding:16px}.rs-grid small{display:none}}
+/* CED gallery (photos listed in /assets/data/gallery.json) */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.gal button{display:block;padding:0;border:0;background:#2b2e34;aspect-ratio:4/3;overflow:hidden;cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.gal button:hover img{transform:scale(1.04)}
+.gal button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.gal-more{display:block;margin:16px auto 0;min-height:44px;padding:0 20px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.gal-more:hover{background:var(--wash)}
+.gal-box{width:min(1100px,94vw);max-height:94vh;padding:0;border:0;background:transparent;overflow:visible}
+.gal-box::backdrop{background:rgba(0,0,0,.88)}
+.gal-box figure{margin:0;text-align:center}
+.gal-box img{max-width:100%;max-height:80vh;object-fit:contain;display:block;margin:0 auto}
+.gal-box figcaption{margin-top:12px;font-size:14px;color:#e5e5e5}
+.gal-box button{position:absolute;width:44px;height:44px;border:0;background:rgba(0,0,0,.5);color:#fff;font-size:30px;line-height:1;cursor:pointer}
+.gal-box .x{top:-48px;right:0}.gal-box .pv{top:40%;left:0}.gal-box .nx{top:40%;right:0}
+@media (max-width:900px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Education page photo mosaic */
+.tour-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}
+.tour-photos figure{margin:0;overflow:hidden;background:#2b2e34;aspect-ratio:3/4}
+.tour-photos figure.wide{grid-column:1/-1;aspect-ratio:16/8}
+.tour-photos figure.wide img{object-position:50% 40%}
+.tour-photos img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.tour-photos{grid-template-columns:1fr 1fr 1fr}.tour-photos figure.wide{aspect-ratio:4/3}}
+.edu-photos{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:1fr 1fr;gap:8px;margin:0 0 8px;aspect-ratio:1248/520}
+.edu-photos figure{margin:0;overflow:hidden;background:#2b2e34}
+.edu-photos figure:first-child{grid-row:1/3}
+.edu-photos img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:640px){.edu-photos{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;aspect-ratio:auto}.edu-photos figure{aspect-ratio:4/3}.edu-photos figure:first-child{grid-row:auto;grid-column:1/3;aspect-ratio:16/10}}
+.ced-main{margin:0 0 20px;aspect-ratio:2000/1240;max-height:72vh;width:100%;overflow:hidden;background:#2b2e34}
+.ced-main img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* CED match videos (2026-12-28): one large player and a list; a click plays inside the page */
+.matches{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:8px}
+.mt-stage{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;scroll-margin-top:96px}
+.mt-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mt-cover{position:absolute;inset:0;display:block;color:#fff;text-decoration:none}
+.mt-cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.mt-cover:hover img{transform:scale(1.03)}
+.mt-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,14,24,.88),rgba(10,14,24,.1) 60%)}
+.mt-play{position:absolute;z-index:1;left:50%;top:44%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;background:var(--accent);transition:transform .2s}
+.mt-play::before{content:"";position:absolute;left:37px;top:28px;border:solid transparent;border-width:18px 0 18px 28px;border-left-color:#25282E}
+.mt-cover:hover .mt-play{transform:scale(1.1)}
+.mt-cap{position:absolute;z-index:1;left:28px;right:28px;bottom:24px}
+.mt-cap b{display:block;font-size:clamp(28px,3.4vw,46px);line-height:1.1;letter-spacing:-.03em}
+.mt-cap small{display:block;margin-top:8px;font-size:16px}
+.mt-list{list-style:none;margin:0;padding:0;display:grid;grid-template-rows:repeat(5,minmax(0,1fr));gap:8px}
+.mt-list li{margin:0;min-height:0}
+.mt-list a{display:flex;align-items:center;gap:16px;height:100%;padding-right:12px;background:var(--glass);border-left:4px solid transparent;color:var(--ink);text-decoration:none}
+.mt-list a:hover{background:var(--glass-hi)}
+.mt-list a[aria-current="true"]{border-left-color:var(--accent);background:var(--glass-hi)}
+.mt-list img{flex:none;align-self:stretch;width:132px;contain:size;object-fit:cover;display:block;background:#2b2e34}
+.mt-list b{display:block;font-size:18px;line-height:1.3;letter-spacing:-.02em}
+.mt-list a[aria-current="true"] b{color:var(--accent)}
+.mt-list small{display:block;margin-top:2px;font-size:14px;line-height:1.4;color:var(--ink-2)}
+@media (max-width:1000px){.matches{grid-template-columns:1fr}.mt-list{grid-template-rows:none}.mt-list a{min-height:80px}.mt-play{top:36%;transform:scale(.68)}.mt-cover:hover .mt-play{transform:scale(.74)}.mt-cap b{font-size:26px}.mt-cap{left:18px;right:18px;bottom:16px}.mt-cap small{font-size:14px;margin-top:4px}}
+@media (prefers-reduced-motion:reduce){.mt-cover:hover img,.mt-cover:hover .mt-play{transform:none}}
+
+/* ---- 창공 화면(2026-12-29): 경기장 파랑(단체 티셔츠) + 신호 노랑, 학생 얼굴이 먼저 ---- */
+body[data-site="ced"]{--blue:#1B55C4;--deep:#0C2B6B;--sig:#FFD24A;background:var(--deep)}
+body[data-site="ced"] .reel,body[data-site="ced"] .veil{display:none}
+body[data-site="ced"] .top{background:var(--deep);border-bottom-color:transparent}
+body[data-site="ced"] .top::before{display:none}
+body[data-site="ced"] .ced-mark{background:var(--sig)}
+body[data-site="ced"] .foot{background:#081D4A}
+section[data-route="/ced/"]{--accent:var(--sig);font-size:18px}
+section[data-route="/ced/"] .panel{background:none;border:0;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+section[data-route="/ced/"] .wrap>section{margin:0 calc(50% - 50vw);padding:clamp(56px,8vw,112px) calc(50vw - 50%)}
+section[data-route="/ced/"] h2.h-md{margin:0 0 28px;font-size:clamp(36px,5.4vw,76px);line-height:1.08;letter-spacing:-.045em}
+section[data-route="/ced/"] .sub.wide{margin-bottom:28px;font-size:18px}
+section.page[data-route="/ced/"]{padding-top:0}
+.cl-hero{position:relative;margin:0 calc(50% - 50vw);height:min(calc(100svh - 80px),56vw);min-height:560px;overflow:hidden;background:var(--deep)}
+.cl-hero img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.cl-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--blue) 0,rgba(27,85,196,.78) 20%,rgba(27,85,196,0) 58%)}
+.cl-hero h1{margin:0;font-size:clamp(58px,13.2vw,214px);line-height:.98;letter-spacing:-.075em;white-space:nowrap;margin-left:-.04em}
+.cl-hero .crumb{margin-top:16px;font-size:clamp(18px,1.9vw,26px);font-weight:600;color:#fff}
+section[data-route="/ced/"] #ced-intro{background:var(--blue);padding-top:clamp(32px,4vw,56px)}
+#ced-intro p{font-size:18px;line-height:1.8}
+.cl-faces{display:grid;grid-template-columns:1fr 1.3fr 1fr;margin:0 calc(50% - 50vw)}
+.cl-faces img{width:100%;height:clamp(200px,30vw,480px);object-fit:cover;object-position:50% 35%}
+section[data-route="/ced/"] #ced-origin{background:var(--sig);color:var(--deep);--accent:var(--deep);--ink-2:var(--deep)}
+#ced-origin .origin{gap:36px}
+#ced-origin .origin b{font-size:22px;font-weight:700}#ced-origin .origin b i{opacity:1}
+#ced-origin blockquote{font-size:17px}#ced-origin blockquote::before{display:none}
+#ced-origin .origin-src{margin-top:36px;font-size:17px;font-weight:600}
+section[data-route="/ced/"] #ced-course{background:#fff;color:#14233F;--accent:var(--blue);--ink:#14233F;--ink-2:#3B4A67;--edge:#C9D3E6}
+section[data-route="/ced/"] #ced-course .two{display:block}
+section[data-route="/ced/"] #ced-course h3{font-size:clamp(24px,2.4vw,32px);line-height:1.3;letter-spacing:-.03em;margin:0 0 14px}
+#ced-course .panel p{max-width:46em}
+.cl-each{margin-top:40px;font-weight:700}
+.cl-line{list-style:none;margin:20px 0 72px;padding:0;display:grid;grid-template-columns:6fr 4fr 4fr;font-size:17px}
+.cl-line li{position:relative;margin:0;padding:48px 28px 0 0;line-height:1.65}
+.cl-line li::before{content:"";position:absolute;left:0;right:0;top:8px;height:12px;background:#14233F;border-block:3px solid #14233F;background-image:linear-gradient(#fff,#fff);background-size:100% 3px;background-position:0 50%;background-repeat:no-repeat}
+.cl-line li::after{content:"";position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--blue);border:5px solid #fff;box-shadow:0 0 0 3px #14233F}
+.cl-line li:last-child::after{background:var(--sig)}
+.cl-line b{display:block;font-size:clamp(34px,4.4vw,60px);line-height:1.15;letter-spacing:-.05em;color:var(--blue)}
+section[data-route="/ced/"] #ced-robocon{background:linear-gradient(90deg,rgba(12,43,107,.94) 0,rgba(12,43,107,.6) 45%,rgba(12,43,107,0) 80%),url(/assets/gallery/2026-16.jpg) 50% 60%/cover;padding-block:clamp(88px,13vw,190px);border:0}
+#ced-robocon .kick{display:none}#ced-robocon p{max-width:30em;font-size:19px}
+section[data-route="/ced/"] #ced-reviews{background:var(--blue)}
+section[data-route="/ced/"] .reviews{column-gap:20px}
+section[data-route="/ced/"] .review{background:#fff;color:#14233F;--ink:#14233F;--ink-2:var(--blue);padding:32px 32px 28px;margin-bottom:20px}
+.cl-say{margin:0 0 16px;font-size:clamp(26px,2.7vw,38px);line-height:1.25;letter-spacing:-.045em;font-weight:700;color:var(--blue)}
+.review:nth-child(3n+2){background:var(--sig)!important}.review:nth-child(3n+2) .cl-say,.review:nth-child(3n+2) figcaption{color:var(--deep)}
+section[data-route="/ced/"] .review blockquote{font-size:16px}
+section[data-route="/ced/"] #ced-matches{padding-bottom:0}
+.gal button:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+#ced-origin h2 span{display:block}
+@media (min-width:1200px){#ced-origin h2 span{display:inline}section[data-route="/ced/"] #ced-origin h2{font-size:clamp(48px,4.9vw,68px);white-space:nowrap}}
+html[lang="en"] .cl-hero h1{font-size:clamp(46px,8.8vw,144px);white-space:normal;max-width:9.6em;letter-spacing:-.06em}
+html[lang="en"] .cl-hero h1 span{display:block}
+@media (min-width:761px) and (max-width:1240px){html[lang="en"] .cl-hero h1{font-size:7vw}}
+@media (max-width:900px){.reviews{columns:1}}
+section[data-route="/ced/"] #ced-intro{display:block}
+section[data-route="/ced/"] #ced-intro p{max-width:44em;font-size:clamp(18px,1.5vw,21px)}
+.cl-play{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:16px;color:#fff;text-decoration:none;font-size:18px;font-weight:700;line-height:1.35}
+.cl-play small{display:block;font-size:15px;font-weight:400}
+.cl-play i{flex:none;position:relative;width:76px;height:76px;border-radius:50%;background:var(--sig);transition:transform .2s}
+.cl-play i::before{content:"";position:absolute;left:30px;top:22px;border:solid transparent;border-width:16px 0 16px 25px;border-left-color:var(--deep)}
+.cl-play:hover i{transform:scale(1.1)}
+.cl-play:focus-visible{outline:3px solid #fff;outline-offset:6px}
+.cl-hero iframe{position:absolute;inset:0;z-index:2;width:100%;height:100%;border:0;background:#000}
+@media (max-width:1100px){.cl-play{position:static;margin-top:22px}.cl-play i{width:60px;height:60px}.cl-play i::before{left:23px;top:17px;border-width:13px 0 13px 20px}}
+@media (max-width:760px){.cl-hero.on{height:auto!important;min-height:0;aspect-ratio:16/9}.cl-hero{height:calc(100svh - 150px);min-height:480px}.cl-hero img{object-position:27% 50%}
+.cl-hero h1{font-size:17.6vw}.cl-faces{grid-template-columns:1fr 1fr}.cl-faces img:nth-child(2){grid-column:1/3;grid-row:1;height:56vw}.cl-faces img{height:36vw}
+.cl-line{grid-template-columns:1fr;gap:0;margin-bottom:56px}.cl-line li{padding:0 0 32px 52px}.cl-line li::before{left:8px;right:auto;top:0;bottom:0;width:12px;height:auto;border-block:0;border-inline:3px solid #14233F;background-size:3px 100%;background-position:50% 0}.cl-line li:last-child::before{bottom:auto;height:20px}.cl-line li::after{top:8px}
+section[data-route="/ced/"] #ced-robocon{background:linear-gradient(0deg,rgba(12,43,107,.96) 30%,rgba(12,43,107,.1) 85%),url(/assets/gallery/2026-16.jpg) 40% 0/auto 62% no-repeat var(--deep);padding-top:56vw}
+section[data-route="/ced/"] .review{padding:26px 24px}}
+
+/* 첫 화면: 왼쪽에 제목, 오른쪽에 글자를 얹지 않은 사진 */
+.cl-hero{display:grid;grid-template-columns:minmax(0,1fr) min(66vw,max(626px,calc((100svh - 80px)*1.16)));height:min(max(540px,calc(100svh - 80px)),57vw);background:var(--blue)}
+.cl-hero::after{display:none}
+.cl-hero>div.t{position:relative;inset:auto;left:auto;bottom:auto;display:flex;flex-direction:column;justify-content:center;padding:0 24px 108px max(var(--pad),6.6vw)}
+.cl-hero h1{font-size:min(13.4vw,calc(29svh - 62px));line-height:1.02;letter-spacing:-.07em;color:var(--sig)}
+.cl-hero h1 span{display:block}
+html[lang="en"] .cl-hero h1{font-size:min(4.9vw,15svh);line-height:1.04;letter-spacing:-.05em;max-width:none}
+.cl-hero .crumb{margin-top:24px;font-size:clamp(17px,1.5vw,22px)}
+.cl-pics{display:flex;flex-direction:column;gap:8px;min-width:0;min-height:0}
+.cl-hero .cl-pics img{width:100%;min-height:0;height:0;object-fit:cover}
+.cl-hero .cl-pics .a{flex:68;object-position:40% 30%}.cl-hero .cl-pics .b{flex:32;object-position:20% 60%}
+.cl-hero .cl-pics .w{flex:1;object-position:40% 45%}
+.cl-play,.cl-hero .cl-play{position:absolute;left:0;right:auto;bottom:32px;margin:0;padding:0 0 0 max(var(--pad),6.6vw)}
+.cl-play i{width:60px;height:60px}.cl-play i::before{left:23px;top:17px;border-width:13px 0 13px 20px}
+@media (max-width:760px){.cl-hero{display:block;height:auto;min-height:0}.cl-pics{position:relative;height:84vw}
+.cl-hero>div.t{padding:26px 0 0 var(--pad)}.cl-hero h1{font-size:17.6vw}.cl-hero h1 span{display:inline}html[lang="en"] .cl-hero h1{font-size:13.4vw}html[lang="en"] .cl-hero h1 span{display:block}
+.cl-hero .crumb{margin-top:12px}.cl-hero{display:flex;flex-direction:column-reverse}.cl-play{padding:8px 16px 8px 8px;font-size:15px;background:var(--deep)}.cl-play small{font-size:13px}.cl-play i{width:46px;height:46px}.cl-play i::before{left:18px;top:13px;border-width:10px 0 10px 15px}
+.cl-hero .cl-pics{margin:0 0 62px;height:88vw}.cl-hero .cl-play{left:0;right:0;bottom:-62px;justify-content:flex-start;padding:8px var(--pad)}.cl-hero.on{aspect-ratio:auto}.cl-hero.on .cl-pics{flex:none;margin:0;height:56.25vw}.cl-hero.on .cl-play{display:none}}
+
+/* 창공 머리글: 로고와 노란 동그라미를 따로 누르기 쉽게 간격 확보 / 좁은 화면에서 재생 단추 글자가 사진을 덮지 않게 */
+@media (min-width:641px) and (max-width:1370px){body[data-site="ced"] .top .logo:not(.sublogo){margin-right:0}}
+@media (min-width:761px) and (max-width:1180px){.cl-hero .cl-play{gap:12px;font-size:14px;letter-spacing:-.01em}.cl-hero .cl-play small{font-size:13px}.cl-hero .cl-play i{width:46px;height:46px}.cl-hero .cl-play i::before{left:18px;top:13px;border-width:10px 0 10px 15px}}
+@media (min-width:761px) and (max-width:900px){.cl-hero>div.t{padding-left:var(--pad)}.cl-hero .cl-play{padding-left:var(--pad)}.cl-hero h1 span{white-space:nowrap}html[lang="en"] .cl-hero h1{font-size:4.7vw}}
+@media (min-width:1371px) and (max-width:1700px){html[lang="en"] body[data-site="ced"] .top .logo:not(.sublogo){margin-right:-4px}}
+/* 창공 학생 사진 줄: 2022·2024·2025·2026년 한 장씩 */
+.cl-faces{grid-template-columns:1.1fr 1fr 1.55fr 1.25fr}
+.cl-faces img{height:clamp(200px,25vw,520px)}
+.cl-faces .a{object-position:42% 12%}.cl-faces .b{object-position:28% 30%}.cl-faces .c{object-position:60% 60%}.cl-faces .d{object-position:62% 40%}
+@media (max-width:760px){.cl-faces{grid-template-columns:1fr 1fr}.cl-faces img,.cl-faces img:nth-child(2){grid-column:auto;grid-row:auto;height:46vw}.cl-faces .c{object-position:88% 60%}}
+/* site search results */
+.sr-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--edge)}
+.sr-list a{display:block;padding:18px 4px;border-bottom:1px solid var(--edge);color:var(--ink);text-decoration:none}
+.sr-list a:hover{background:var(--wash)}
+.sr-list small{display:block;font-size:13px;color:var(--accent);font-weight:600;margin-bottom:4px}
+.sr-list strong{display:block;font-size:19px}
+.sr-list span{display:block;margin-top:4px;font-size:15px;color:var(--ink-2);max-width:60em}
+.sr-status{margin:0 0 18px;color:var(--ink-2)}
+
+/* news articles kept on this site */
+.art h2{margin-top:30px}
+.art ul,.art ol{margin-bottom:16px}
+.art-mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;max-width:759px;aspect-ratio:3/1;margin:0}
+.art-fig .art-mosaic img{width:100%;max-width:none;height:100%;object-fit:cover;display:block;background:#2b2e34}
+@media (max-width:640px){.art-mosaic{grid-template-columns:1fr 1fr;aspect-ratio:auto}.art-fig .art-mosaic img{aspect-ratio:3/4}.art-fig .art-mosaic img:first-child{grid-column:1/3;aspect-ratio:3/2}}
+.art-mosaic.pair{grid-template-columns:1fr 1fr;aspect-ratio:8/5}
+@media (max-width:640px){.art-mosaic.pair{grid-template-columns:1fr 1fr;aspect-ratio:8/5}.art-fig .art-mosaic.pair img,.art-fig .art-mosaic.pair img:first-child{grid-column:auto;aspect-ratio:auto}}
+.art-mosaic.duo{grid-template-columns:2.25fr 1fr;aspect-ratio:13/6}
+@media (max-width:640px){.art-mosaic.duo{grid-template-columns:2.25fr 1fr;aspect-ratio:13/6}.art-fig .art-mosaic.duo img,.art-fig .art-mosaic.duo img:first-child{grid-column:auto;aspect-ratio:auto}}
+.art-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:759px}
+.art-pair.trio{grid-template-columns:1fr 1fr 1fr}
+@media (max-width:640px){.art-pair.wide{grid-template-columns:1fr;gap:0}}
+.art-fig{margin:0 0 22px;max-width:759px}.art-fig img{width:auto;max-width:100%;height:auto;display:block}.art-fig figcaption{margin-top:8px;font-size:14px;color:var(--ink-2)}
+.art-video{position:relative;aspect-ratio:16/9;background:#000;margin:0 0 22px;max-width:60em}.art-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.art-time{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;white-space:nowrap;margin-left:6px}
+.notice-sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:0 0 30px;max-width:60em;background:var(--rule);border:1px solid var(--edge)}
+.notice-sum div{padding:18px 22px;background:rgba(16,20,30,.55)}
+.notice-sum dt{margin:0 0 6px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--accent)}
+.notice-sum dd{margin:0;font-size:17px;font-weight:600;line-height:1.45;color:var(--ink);word-break:keep-all}
+@media (max-width:640px){.notice-sum{grid-template-columns:1fr}}
+.art a.attach{display:flex;align-items:center;gap:16px;max-width:60em;margin:32px 0 16px;padding:16px 20px;border:1px solid var(--edge);background:var(--glass);color:var(--ink);text-decoration:none}
+.art a.attach:hover{border-color:var(--accent)}
+.attach .ic{flex:none;display:grid;place-items:center;width:42px;height:50px;border:1px solid var(--edge);font-size:11px;font-weight:700;color:var(--accent)}
+.attach .nm{flex:1;min-width:0;font-weight:600;line-height:1.45;word-break:keep-all}
+.attach .nm small{display:block;margin-top:2px;font-size:13px;font-weight:400;color:var(--ink-2)}
+.attach .dl{flex:none;font-size:14px;font-weight:700;color:var(--accent)}
+.art a.cta-apply{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:999px;background:var(--accent);color:#25282E;font-size:16px;font-weight:700;text-decoration:none}
+.art a.cta-apply:hover{filter:brightness(1.07)}
+.art .apply-note{margin:12px 0 0;max-width:60em;font-size:14px;line-height:1.6;color:var(--grey-type);word-break:keep-all}
+.art .apply-note+.apply-note{margin-top:4px}
+@media (max-width:640px){.art a.cta-apply{width:100%;justify-content:center}.attach .dl{display:none}}
+</style>
+<script>/* Where the visitor is, as '#/people/' or '#/people/postdocs'. On the published site every page has its own address (tools/build_pages.py sets __STATIC); opened straight from this file, the address after # is used. */
+window.__loc=function(){var s=window.__STATIC;return s?'#'+s.route+location.hash.slice(1):location.hash;};</script>
+<link rel="alternate" type="application/rss+xml" title="서울대학교 로보틱스연구소 소식" href="/rss.xml">
+<script>/* Added by tools/build_pages.py: this page has its own address. */
+window.__STATIC={"route":"/updates/humanoid-symposium-report-2026/","base":"","routes":["/","/about/director-message/","/about/vision/","/about/history/","/people/","/about/directions/","/research/","/research/achievements/","/education/","/venture/","/updates/","/updates/humanoid-symposium-report-2026/","/updates/pg3-medical-exchange/","/updates/robotics-flywheel/","/updates/ai-robot-challenge/","/updates/nrl-selected/","/updates/opening-ceremony/","/updates/hyunsong-donation/","/updates/ali-shtarbanov-impact/","/updates/yong-lae-park-robosoft-best-paper/","/updates/scan-context-plus-plus/","/updates/iccas-2021-bipedal-walking/","/updates/vist-arirang-tv/","/updates/rllab-icra-2022/","/updates/amy-kyungwon-han-joins/","/updates/elite-summer-school-2022/","/updates/jongwoo-lim-joins/","/updates/seminar-oussama-khatib/","/updates/young-min-kim-joins/","/updates/jinsoo-kim-joins/","/updates/jonghyun-choi-joins/","/updates/kmooc-robotics-lectures/","/updates/daniel-huczala-best-paper/","/updates/in-memory-of-jaeheung-park/","/updates/opening-ceremony-invitation/","/updates/ali-shtarbanov-vision/","/updates/seminar-wearable-robotics/","/updates/seminar-michael-milford/","/updates/humanoid-symposium-2026/","/updates/faculty-recruitment-2027-05/","/updates/seminar-taeyoon-lee/","/updates/seminar-zeynep-temel/","/updates/shape-humanoid-win/","/updates/probe-it-grand-prize/","/updates/robocon-34/","/updates/ai-research-partner/","/updates/lg-physical-ai-mou/","/updates/robotics-day-2026/","/updates/robotics-day-2024/","/updates/dstek-seminar/","/updates/haedong-building/","/updates/newsletter-01/","/engage/","/engage/membership/","/engage/giving/","/search/","/visit/","/nrl/","/nrl/tc-pg/","/nrl/faculty/","/nrl/results/","/ced/","/nrl/about/"]};
+(function(){var S=__STATIC;
+function toPath(h){var p=h.replace(/^#/,'')||'/';if(p.charAt(0)!=='/')p='/'+p;var R=S.routes;if(R.indexOf(p)>=0)return S.base+p;
+var c=p.replace(/\/$/,'').lastIndexOf('/'),b=p.slice(0,c+1),t=p.slice(c+1).replace(/\/$/,'');return R.indexOf(b)>=0?S.base+b+(t?'#'+t:''):S.base+'/';}
+if(location.hash.indexOf('#/')===0){location.replace(toPath(location.hash));return;}   /* addresses shared before the change */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#/"]');if(!a)return;e.preventDefault();location.href=toPath(a.getAttribute('href'));},true);
+document.addEventListener('submit',function(e){var f=e.target;if(!f.closest||!f.closest('#search-panel')||document.querySelector('section[data-route="/search/"]'))return;
+e.preventDefault();var v=(f.querySelector('input[name="q"]').value||'').trim();if(v)location.href=S.base+'/search/#'+encodeURIComponent(v);},true);
+})();</script>
+</head>
+<body data-site="ri">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- one plain icon per research area: home, person in a leg frame, capsule, soft gripper, module network, twin cubes, shield -->
+  <symbol id="i-pg1" viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/><rect style="stroke:var(--grey)" x="9.5" y="13" width="5" height="4.5" rx="1"/></symbol>
+  <symbol id="i-pg2" viewBox="0 0 24 24"><circle cx="10" cy="4" r="2"/><path d="M10 6.5V13M6.5 10 10 8.5l3.5 1.5M10 13l-2.5 8M10 13l2.5 8"/><path style="stroke:var(--grey)" d="M8.5 13.5h7.5v3.2l1.5 4.3M12.5 17h4"/></symbol>
+  <symbol id="i-pg3" viewBox="0 0 24 24"><rect x="3" y="8.5" width="18" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path style="stroke:var(--grey)" d="M10.2 9.6l3.6 4.8"/></symbol>
+  <symbol id="i-tc1" viewBox="0 0 24 24"><path d="M6 3.5h12M12 3.5V6M7.5 6h9"/><path d="M8 6c-2.2 4-1.4 9 2.5 13"/><path d="M16 6c2.2 4 1.4 9-2.5 13"/><circle style="stroke:var(--grey)" cx="12" cy="13" r="2.6"/></symbol>
+  <symbol id="i-tc2" viewBox="0 0 24 24"><path d="M6.3 7.2 10.6 10.8M17.7 7.2l-4.3 3.6M6.3 16.8l4.3-3.6M17.7 16.8l-4.3-3.6"/><circle cx="5" cy="6" r="1.8"/><circle cx="19" cy="6" r="1.8"/><circle cx="5" cy="18" r="1.8"/><circle cx="19" cy="18" r="1.8"/><circle style="stroke:var(--grey)" cx="12" cy="12" r="2"/></symbol>
+  <symbol id="i-tc3" viewBox="0 0 24 24"><path d="M2.5 10 7 7.5l4.5 2.5v5L7 17.5 2.5 15zM2.5 10 7 12.5l4.5-2.5M7 12.5v5"/><path style="stroke:var(--grey)" stroke-dasharray="1.6 1.6" d="M12.5 10 17 7.5l4.5 2.5v5L17 17.5 12.5 15zM12.5 10l4.5 2.5 4.5-2.5M17 12.5v5"/></symbol>
+  <symbol id="i-tc4" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8.2-7 10-4-1.8-7-5-7-10V6z"/><path d="M8.7 12l2.3 2.3 4.4-4.6"/></symbol>
+</svg>
+
+<div class="reel" aria-hidden="true"><video id="hero-video" autoplay poster="/assets/faa850fde4.jpg" muted loop playsinline preload="auto" aria-hidden="true"><source src="/assets/2ab9c07f4b.mp4" type="video/mp4"><source src="/assets/269be5b971.webm" type="video/webm"></video></div>
+<div class="veil" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" data-for="ri ced" href="/" aria-label="서울대학교 로보틱스연구소 홈"><img src="/assets/e5b92e2e18.png" alt="서울대학교 로보틱스연구소" width="300" height="20"></a>
+    <a class="logo sublogo" data-for="nrl" href="/nrl/" aria-label="국가연구소 홈"><img src="/assets/5829220a7c.png" alt="국가연구소 NRL 2.0" width="121" height="36"><span><b>인간중심 피지컬 AI 로보틱스 연구소</b><small>서울대학교 로보틱스연구소 · NRL 2.0</small></span></a>
+    <a class="logo sublogo" data-for="ced" href="/ced/" aria-label="창의공학설계 홈"><span class="ced-mark">창공</span><span><b>창의공학설계</b><small>SNU Creative Engineering Design</small></span></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <ul data-for="ri">
+        <li><a href="/about/director-message/" data-sec="/about/">소개</a></li>
+        <li><a href="/people/" data-sec="/people/">사람들</a></li>
+        <li><a href="/research/achievements/" data-sec="/research/">연구</a></li>
+        <li><a href="/education/" data-sec="/education/">교육</a></li>
+        <li><a href="/venture/" data-sec="/venture/">창업</a></li>
+        <li><a href="/updates/" data-sec="/updates/">소식</a></li>
+        <li><a href="/visit/" data-sec="/engage/ /visit/">참여하기</a></li>
+        <li class="m-only"><a class="site-pill nrl" href="/nrl/" aria-label="국가연구소 NRL 2.0 사이트"><img src="/assets/5829220a7c.png" alt="" width="70" height="21"></a></li><li class="m-only"><a class="site-pill ced" href="/ced/"><span>창의공학설계</span></a></li>
+        <li class="m-only m-lang"><a class="lang" lang="en" hreflang="en" href="/en/updates/">English</a></li>
+      </ul>
+      <ul data-for="nrl">
+        <li><a href="/nrl/about/" data-sec="/nrl/about/" data-exact>소개</a></li>
+        <li><a href="/nrl/tc-pg/" data-sec="/nrl/tc-pg/">TC + PG</a></li>
+        <li><a href="/nrl/faculty/" data-sec="/nrl/faculty/">교수진</a></li>
+        <li><a href="/nrl/results/" data-sec="/nrl/results/">성과</a></li>
+        <li class="m-only"><a class="site-pill back" href="/">← 로보틱스연구소</a></li>
+        <li class="m-only m-lang"><a class="lang" lang="en" hreflang="en" href="/en/updates/">English</a></li>
+      </ul>
+      <ul data-for="ced">
+        <li><a href="/ced/#ced-intro">수업 소개</a></li><li><a href="/ced/#ced-course">교육과정</a></li><li><a href="/ced/#ced-robocon">로보콘</a></li><li><a href="/ced/#ced-reviews">수강생 후기</a></li><li><a href="/ced/#ced-gallery">갤러리</a></li>
+        <li class="m-only"><a class="site-pill back" href="/">← 로보틱스연구소</a></li>
+        <li class="m-only m-lang"><a class="lang" lang="en" hreflang="en" href="/en/updates/">English</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <span class="pills" data-for="ri"><a class="site-pill nrl" href="/nrl/" aria-label="국가연구소 NRL 2.0 사이트"><img src="/assets/5829220a7c.png" alt="" width="70" height="21"></a><a class="site-pill ced" href="/ced/"><span>창의공학설계</span></a></span>
+      <a class="site-pill back" data-for="nrl ced" href="/">← 로보틱스연구소</a>
+      <a class="lang" lang="en" hreflang="en" href="/en/updates/">English</a>
+      <button class="search-toggle" id="search-toggle" type="button" aria-expanded="false" aria-controls="search-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>검색</span></button>
+    </div>
+  </div>
+  <div class="search-panel" id="search-panel" hidden>
+    <div class="wrap">
+      <form role="search" action="/search/" method="get">
+        <label for="q">홈페이지 검색</label>
+        <input id="q" type="search" name="q" placeholder="사람, 연구, 소식" autocomplete="off" maxlength="120" required>
+        <button type="submit">검색</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page " data-route="/updates/humanoid-symposium-report-2026/" data-site="ri" data-title="오늘날의 휴머노이드를 움직이는 이론을 세운 과학자, 故 박재흥 교수를 기리다"><div class="wrap"><header class="pg-head"><p class="crumb">소식 · 행사·영상 · 2026.12.29</p><h1>오늘날의 휴머노이드를 움직이는 이론을 세운 과학자, 故 박재흥 교수를 기리다</h1></header><nav class="subtabs" aria-label="소식으로 돌아가기"><a href="/updates/">← 소식 전체 보기</a></nav><style>#humanoid-symposium-report-2026.art{background:#fff;color:#1E2A33;padding:36px 40px;border:1px solid #d9dee3;backdrop-filter:none;-webkit-backdrop-filter:none}#humanoid-symposium-report-2026 p,#humanoid-symposium-report-2026 li{color:#1E2A33}#humanoid-symposium-report-2026 figcaption,#humanoid-symposium-report-2026 .art-note{color:#3d4752}#humanoid-symposium-report-2026 .art-note{font-size:13px !important}#humanoid-symposium-report-2026 h2{max-width:46em;margin-left:auto;margin-right:auto}#humanoid-symposium-report-2026 p,#humanoid-symposium-report-2026 .art-fig{margin-left:auto;margin-right:auto}#humanoid-symposium-report-2026 .art-fig{text-align:left}#humanoid-symposium-report-2026 a{color:#1E2A33;text-decoration:underline}</style><article class="panel prose art" id="humanoid-symposium-report-2026"><p><strong>“휴머노이드의 겨울을 버텨준 박재흥 교수 덕에 오늘날 휴머노이드의 봄이 왔다”, 로보틱스 학자들 안타까운 추모사</strong></p><p><strong>울고, 공부하고, 울고, 공부하고… 침울한 분위기 속에도 휴머노이드의 미래에 대한 열띤 발표 종일 이어져</strong></p><p><strong>뛰어나지만 자기를 내세우지 않고 따뜻했던 사람, 인간 박재흥에 대한 그리움을 담은 추모식 뒤따라</strong></p><p>지난해 6월 53세의 나이로 타계한 휴머노이드의 대가 박재흥
+교수(1973-2026)를 추모하는 심포지엄이 2026년 12월 29일 로보틱스연구소
+주최로 해동첨단공학관에서 열렸다.</p>
+<p>동료와 제자들에게 연구를 이어가 달라고 마지막까지 부탁했던 박 교수의
+뜻을 기리며, 학내외 교수, 학생, 기업인 등 200여 명이 현장을 찾았다.
+심포지엄과 추모식 전 과정은 유튜브 채널로 생중계되었다.</p>
+<figure class="art-fig"><img src="/assets/humanoid-symposium-keynote.jpg" alt="심포지엄 무대에서 발표가 진행되는 모습" width="1600" height="1067" loading="lazy"><figcaption>심포지엄에는 200여명의 동료, 제자, 기업인 등이 참여했다.</figcaption></figure><p>박재흥 교수의 제자들을 이어서 지도하는 동료 교수 중 한 명이자 로봇
+동역학 분야 권위자인 박종우 교수(기계공학부)가 기조강연을 맡았다. 그는
+서울대 교수직을 거절하고 연구 여건이 좋은 미국에 남으려던 박 교수를
+설득했던 일화를 들려주며, 박 교수가 공저한 논문이 오늘날 휴머노이드를
+걷게 하는 이론이 된 이유를 쉽게 풀어 설명했다.</p>
+<p>이어서 “박재흥 교수가 졸업시킨 거의 모든 학생들의 논문 심사에
+참여했다”고 할 만큼 인연이 깊은 학과 동료였던 곽노준
+교수(지능정보융합학과)가 단상에 올랐다. 그는 2015년 DARPA(미 국방부 주최
+재난구조로봇대회)에 출전하던 때의 열정을 영상과 함께 보여주며, 당시에 시작한 연구가 현재 얼마나 다양한 연구성과로 이어졌는지 설명했다.</p>
+<p>휴머노이드의 피부와 근육을 연구하는 박용래 교수(기계공학부)는 박재흥
+교수와 과제를 함께 하며 시작했던 휴머노이드를 지금도 계속 개발하고
+있다며, 최근 발달된 모습을 영상으로 공개했다.</p>
+<p>박재흥 교수가 참여했던 ‘휴머노이드 로봇 AI 센터’를 이어서 맡고 있는
+이준기 교수(AI연구원)는 로봇이 더 빠르게 학습하기 위해서는 데이터
+플라이휠이 잘 돌아야 한다며 센터 활용을 당부했다.</p>
+<p>박 교수의 첫번째 박사과정 학생으로 KIST에서 휴머노이드 제어 연구실을 책임지고 있는 이이수 박사는 ‘휴머노이드의 겨울’을 생생히 기억했다. “제안서를 쓸 때마다 연거푸 탈락했고 ‘휴머노이드는 왜 하느냐’는 질문까지 받았다”며, 교수님이 “이제부터 제안서에 휴머노이드를 빼자”라고 하신 뒤부터 거짓말처럼 과제에 선정되기 시작했다고 회고했다. 그는 “교수님이 연구비가 없어 고생하실 때도 나는 눈싸움을 하며 재미나게 놀았다”며 당시의 추우면서도 따뜻했던 분위기를 회상하기도 했다. 독립한 제자의 발표 슬라이드에는 “혹독한 겨울에도 묵묵히 땅을 일구고 길을 내주셨기에, 뿌리내린 연구들이 봄을 맞아 꽃피고 열매를 맺기 시작했습니다”라는 문구가 쓰여 있었다.</p>
+<p>박재흥 교수와 함께 의료·휴머노이드 기업 ‘블루로빈’을 창업했던 허성문 대표가 다음 발표에 나섰다. 그는 박 교수의 마지막 로봇이었던 P-73이 그의 이름과 출생연도, 키를 딴 모델명을 가진 이족로봇이라고 설명하고, 로봇은 인간을 도와야 한다는 박 교수의 신념에 따라 병원에서 일하는 로봇으로 실증하고 있다고 전했다.</p>
+<p>로봇을 위한 컴퓨터 비전 최신 연구를 하고 있는 주한별
+교수(컴퓨터공학부)는 박재흥 교수와 인연은 없었지만 그가 구축한 테이블
+시스템을 넘겨 받아 연구를 이어가고 있다고 소개했다.</p>
+<p>시뮬레이션 전문가인 이동준 교수(기계공학부)는 “박재흥 교수가 만든
+토카비를 보면 가슴이 웅장해진다”며 상상을 현실로 만드는데 도전했던 박
+교수의 연구 여정에 경의를 표했다. 그는 로봇의 학습은 ‘챗지피티’의
+학습처럼 쉬운 것이 아니기 때문에 휴머노이드의 봄이 금방 끝나지 않으려면
+연구방식의 혁신이 필요하다고 강조했다.</p>
+<p>고 박재흥 교수는 이론에만 머물지 않고 제자들과 실제 휴머노이드를 만들고 큰 대회에 도전했다. 학생대표로 대회에 참가했던 김상현 교수(경희대학교 기계공학부)는 AI 이전에 수학과 열정으로 이족보행 로봇을 만들었던 과거를 회상했다. 그는 박 교수의 전신제어 연구를 확장해 잇고 있다.</p>
+<p>조규진 로보틱스연구소장(기계공학부)은 박재흥 교수와 함께 사람을 닮은
+로봇 손을 만들기 위해 고군분투하던 시절을 회고했다. 의대 교수의 도움을
+받아 시신의 힘줄을 직접 만져보면서 인간 손의 기능성을 구현할 방법을 찾던
+연구가 이후 다양한 로봇 손 개발로 이어진 과정을 설명했다.</p>
+<p>최종현 교수(전기·정보공학부)는 지난 40년 동안 로봇의 기능성을
+향상시키는 연구에만 매몰되었다고 짚고, 변화하는 환경에 제때 반응하는
+빠른 로봇을 만들기 위한 최신 연구를 소개했다.</p>
+<p>휴머노이드의 팔(조작) 부분을 담당했던 박수한 교수(광운대학교
+로봇학부)는 로봇 팔을 어떻게 만들지에 대한 정답이 없던 시절 박재흥
+교수가 길을 정했다고 설명하고, 토카비라는 역작을 함께 만들었던
+자부심으로 로봇 조작 기술을 발전시키고 있는 모습을 보여주었다.</p>
+<p>휴머노이드 연구를 이어가고 있는 또 다른 제자 김준형
+박사(한국기계연구원 AI로봇연구소)는 ‘휴머노이드 데이터 팩토리’ 사업을
+통해 진행하고 있는 휴머노이드 플랫폼 개발 과정을 밝혔다. 그는 매주
+연구원에 들어설 때마다 ‘교수님 이름에 먹칠하면 안 되겠다’고 다짐한다며,
+박재흥 교수와 함께했던 동역학 기반 제어 연구가 앞으로 더 중요해질
+것이라고 전망했다.</p>
+<p>도재영 교수(전기·정보공학부)는 밥 잘 사 주던 선배 교수 박재흥을
+추억하며, LLM에서 출발한 자신의 연구가 피지컬 AI로 넓어진 과정과 LLM으로
+로봇을 제어하는 실증 연구를 설명했다.</p>
+<p>아바타 로봇 대회에서 세계 8위를 거두었을 때 대표 학생이었던 임대규
+박사(로브로스 COAI)는 로봇을 산업현장에 적용하는 일을 하고 있다고
+소개하고, 실험실 로봇이 실제로 쓰이기 위해 남은 과제가 무엇인지 생생한
+현장 목소리와 함께 전달했다.</p>
+<p>스탠퍼드 유학시절 같은 연구실을 나눠 썼던 신동준 교수(연세대학교
+기계공학부)는 ‘재흥이 형’이 성격상 말하지 않았을 자랑을 이제라도 대신
+해보고 싶다고 말했다. 그는 박 교수가 대학원 시절 수퍼 TA로 불리며
+오늘날까지 이어지는 전신제어 논문을 썼던 이야기를 사진과 함께 자세히
+전했다.</p>
+
+<h2 class="h-sm">Zero Ego, Full Heart</h2>
+<p>심포지엄이 끝나고 오후 5시부터 추모식이 시작되었다.</p>
+<p>박재흥 교수의 지도교수였던 오사마 카팁 교수(스탠퍼드
+로보틱스연구소장)는 영상으로 추모의 마음을 전했다. 그는 박 교수가
+‘어려운 문제를 즐기는 과학자’였다고 회상하며, 그의 뛰어남과 헌신으로
+전신제어 이론을 만들 수 있었다고 설명했다. 추모사는 박 교수의 따뜻함,
+호기심, 미소에 대한 애정과 그리움으로 끝이 났다.</p>
+<p>전신제어 논문의 또 다른 공저자였던 루이스 센티스 교수(텍사스 오스틴
+대학 교수)는 불과 몇 주 전인 12월 8일 휴머노이드 분야 최대 학회인
+‘IEEE-RAS 휴머노이드 2026’의 행사 중에 열린 추모 발표의 영상을 미리
+보내왔다. 그 역시 박재흥 교수를 너무나 뛰어나면서도 “에고는 내세우지
+않고 따뜻한 마음만 가득했던 사람(zero ego, full heart)”으로
+기억했다.</p>
+<p>오래 친분이 있던 배지훈 교수(한양대 로봇공학과)가 무대에 올라 울음을
+토했다. 박재흥 교수가 마지막까지 총괄했던 ‘휴머노이드 2025’ 학회 준비에
+참여했던 김주형 교수(UC 일리노이)는 사람을 미워할 줄 모르던 박 교수의
+인품을 증언하며 목이 메었다.</p>
+<p>제자들을 대표해 무대에 오른 이해성 박사는 청중들을 추억 속으로
+끌어들이며 눈물짓게 했다. 그는 대학원 초년 시절 수리비가 천만 원이나
+나오게 로봇을 부숴 먹고도 혼나지 않았던 이야기, 박 교수가 병상에서
+준비한 발표자료를 대신 발표해야 했던 일화, 그리고 사망을 불과 한 달여
+앞둔 시점에 박재흥 교수에게 직접 연락을 받았던 순간을 전했다. “포닥을 한
+해 더 하면서 남은 학생들 인건비 떨어지지 않게 챙겨줄 수 있겠니?” 박
+교수가 서명한 마지막 박사논문을 받았던 이해성 박사는 그가 생전에 항상
+헤어질 때 했다던 인사말로 발표를 마무리했다. “그럼, 수고”</p>
+<p>제자들은 교수님에 대한 마음을 담은 감사패를 유가족에게 전했고, 아내
+조윤영씨가 유가족 대표로 무대에 올랐다. 난생 처음 마이크를 잡아보는 것이
+남편의 추모식이라며 입을 연 그녀는 박재흥 교수의 건강이 갑자기 나빠져서
+일일이 인사할 기회를 못 드렸다며 미안함을 전했고, 그래도 처음으로
+코로나가 고맙다고 덧붙였다. “덕분에 남편의 강의 동영상이 많아서 언제든
+틀어볼 수 있습니다.”</p>
+<figure class="art-fig"><img src="/assets/humanoid-symposium-group.jpg" alt="추모식에 참석한 동료와 제자들이 단체 기념사진을 찍고 있다" width="1600" height="888" loading="lazy"><figcaption>추모식에 참석한 동료와 제자들이 기념사진을 촬영하고 있다.</figcaption></figure><p class="art-note">심포지엄과 추모식의 전 과정은 서울대학교 로보틱스연구소 유튜브채널을 통해 생중계 되었으며, 영상은 차후 제한적으로 공개될 예정이다.</p><p class="art-more"><a class="u" href="https://robotics.snu.ac.kr/jaeheungpark-memorial/" target="_blank" rel="noopener noreferrer">추모 홈페이지에서 메시지 남기기 ↗</a></p></article></div></section></main>
+
+<dialog class="pop" id="poster-pop" aria-label="교육과정 포스터"><div class="pop-in"><button class="pop-x" type="button" data-pop-close aria-label="닫기">×</button><img alt="소프트로봇 전문인력양성 2026년도 소프트 소재 및 구동 관련 교육과정 포스터" width="829" height="1176"><p class="pop-foot"><span>2026년도 소프트 소재 및 구동 관련 교육과정 · 2026.10.28</span></p></div></dialog>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="/" aria-label="서울대학교 로보틱스연구소 홈"><img src="/assets/e5b92e2e18.png" alt="서울대학교 로보틱스연구소" width="220" height="15"></a>
+      <p class="foot-slogan" lang="en">Dream to Reality</p>
+      <address>서울대학교 로보틱스연구소<br>서울시 관악구 관악로 1 서울대학교 303동 551호<br><a href="tel:+8228801638">02-880-1638</a> &nbsp; <a href="mailto:ri@snu.ac.kr">ri@snu.ac.kr</a></address>
+      <p class="crest"><img src="/assets/090ee20e73.png" alt="" width="36" height="38">서울대학교</p>
+    </div>
+    <nav aria-labelledby="more-title">
+      <h2 id="more-title">더 둘러보기</h2>
+      <ul class="links">
+        <li><a href="/about/director-message/">소개</a></li>
+        <li><a href="/people/">사람들</a></li>
+        <li><a href="/research/achievements/">연구</a></li>
+        <li><a href="/education/">교육</a></li>
+        <li><a href="/venture/">창업</a></li>
+        <li><a href="/updates/">소식</a></li>
+        <li><a href="/visit/">참여하기</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>소셜 미디어</h2>
+      <ul class="social">
+        <li><a href="https://www.youtube.com/@SNURoboticsInstitute" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7s-.2-1.7-.9-2.4c-.8-.9-1.7-.9-2.1-1C17.1 3.4 12 3.4 12 3.4s-5.1 0-8 .2c-.4.1-1.3.1-2.1 1C1.2 5.3 1 7 1 7S.8 9 .8 11v2C.8 15 1 17 1 17s.2 1.7.9 2.4c.8.9 1.9.9 2.4 1 1.7.2 7.7.2 7.7.2s5.1 0 8-.2c.4-.1 1.3-.1 2.1-1 .7-.7.9-2.4.9-2.4s.2-2 .2-4v-2C23.2 9 23 7 23 7ZM9.6 15.5v-7l6.2 3.5-6.2 3.5Z"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/snu-robotics-institute" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.4 7.4H1V22h4.4V7.4ZM3.2 1a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2ZM23 13.5c0-4.4-2.4-6.4-5.6-6.4-2.6 0-3.8 1.5-4.4 2.5V7.4H8.6V22H13v-8.1c0-2.1.4-4.1 3-4.1s2.6 2.4 2.6 4.2v8H23v-8.5Z"/></svg></a></li>
+      </ul>
+      <p class="copy">© 2026 SNU Robotics Institute</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const menuBtn = document.getElementById('menu-toggle'), nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.textContent = open ? '메뉴 닫기' : '메뉴';
+  });
+  const sBtn = document.getElementById('search-toggle'), panel = document.getElementById('search-panel'), q = document.getElementById('q');
+  sBtn.addEventListener('click', () => {
+    const open = panel.hidden;
+    panel.hidden = !open;
+    sBtn.setAttribute('aria-expanded', String(open));
+    if (open) q.focus();
+  });
+  q.addEventListener('keydown', e => { if (e.key === 'Escape') { panel.hidden = true; sBtn.setAttribute('aria-expanded', 'false'); sBtn.focus(); } });
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  // the reel plays from the first moment and keeps looping; if a browser holds autoplay back, the first touch, key or scroll starts it
+  const v = document.getElementById('hero-video') || document.createElement('video');   // pages built one per address have the reel only on the home page
+  v.muted = true;
+  const go = () => { if (v.paused) v.play().catch(() => {}); };
+  go();
+  v.addEventListener('loadeddata', go);
+  v.addEventListener('pause', () => { if (!document.hidden) setTimeout(go, 50); });
+  v.addEventListener('ended', () => { v.currentTime = 0; go(); });
+  ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(t => addEventListener(t, go, { passive: true }));
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) go(); });
+
+  // LED board: white points at 15%; two brighter capsules are a robot's eyes.
+  // Once a second they turn toward the cursor on cubic-bezier(.22,1,.36,1); they blink every few seconds.
+  // Hovering a group card swaps the eyes for that group's picture and code, both drawn only in the points.
+  (() => {
+    const cv = document.getElementById('led'); if (!cv) return;
+    const ctx = cv.getContext('2d'), base = document.createElement('canvas'), bctx = base.getContext('2d');
+    const bez = (x1, y1, x2, y2) => {               // cubic-bezier timing function
+      const cx = 3 * x1, bx = 3 * (x2 - x1) - cx, ax = 1 - cx - bx, cy = 3 * y1, by = 3 * (y2 - y1) - cy, ay = 1 - cy - by;
+      const sx = t => ((ax * t + bx) * t + cx) * t, sy = t => ((ay * t + by) * t + cy) * t, dx = t => (3 * ax * t + 2 * bx) * t + cx;
+      return x => { let t = x; for (let i = 0; i < 6; i++) { const e = sx(t) - x, d = dx(t); if (Math.abs(e) < 1e-5 || !d) break; t -= e / d; } return sy(Math.min(1, Math.max(0, t))); };
+    };
+    const look = bez(.22, 1, .36, 1), DUR = 700;
+    const easeIn = t => t * t, easeOut = t => 1 - (1 - t) * (1 - t);
+    let W = 0, H = 0, dpr = 1, P = 16, R = 3.7, cols = 0, rows = 0, ox = 0, oy = 0, eW = 4, eH = 13, gap = 15, rx = 0, ry = 0;
+    const pos = { x: 0, y: 0 }, from = { x: 0, y: 0 }, to = { x: 0, y: 0 };
+    let openT0 = -1, smileStart = -1, nextSmile = Infinity;
+    let t0 = 0, mouse = null, lastMove = 0, nextWander = 0, nextLook = 0, blinkAt = performance.now() + 1600, blinkStart = -1, raf = 0, onScreen = true;
+    const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+    const aim = (x, y, now) => { if (Math.abs(x - to.x) < .5 && Math.abs(y - to.y) < .5) return; from.x = pos.x; from.y = pos.y; to.x = x; to.y = y; t0 = now; };
+    const follow = now => {
+      if (!mouse) return;
+      const r = cv.getBoundingClientRect();
+      const nx = clamp((mouse.x - (r.left + r.width / 2)) / (innerWidth * .5), -1, 1), ny = clamp((mouse.y - (r.top + r.height / 2)) / (innerHeight * .5), -1, 1);
+      aim(nx * rx, ny * ry, now);
+    };
+    const layout = () => {
+      const r = cv.getBoundingClientRect(); if (!r.width) return;
+      dpr = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height;
+      cv.width = base.width = Math.round(W * dpr); cv.height = base.height = Math.round(H * dpr);
+      P = W < 640 ? 8 : W < 1000 ? 13 : 16;   // finer points on phones so letters still read R = P * .23;
+      cols = Math.floor(W / P); rows = Math.floor(H / P); ox = (W - (cols - 1) * P) / 2; oy = (H - (rows - 1) * P) / 2;
+      eH = Math.max(5, Math.round(rows * .46)); eW = Math.max(3, Math.round(eH * .3)); gap = Math.round(eW * 3.8);
+      rx = Math.max(0, cols / 2 - gap / 2 - eW / 2 - 2) * P; ry = Math.max(0, rows / 2 - eH / 2 - 1.5) * P;
+      layoutId++;
+      bctx.setTransform(dpr, 0, 0, dpr, 0, 0); bctx.clearRect(0, 0, W, H); bctx.fillStyle = 'rgba(255,255,255,.15)';
+      for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) { bctx.beginPath(); bctx.arc(ox + i * P, oy + j * P, R, 0, 6.283); bctx.fill(); }
+      pos.x = clamp(pos.x, -rx, rx); pos.y = clamp(pos.y, -ry, ry); to.x = from.x = pos.x; to.y = from.y = pos.y;
+      follow(performance.now()); draw(performance.now());
+    };
+    const opening = now => {                            // eyes arrive shut, then open
+      if (openT0 < 0) return 1;
+      const t = now - openT0; return t < 200 ? 0 : t < 560 ? easeOut((t - 200) / 360) : 1;
+    };
+    const lid = now => Math.min(opening(now), blink(now));
+    const blink = now => {                              // 1 open .. 0 shut
+      if (smileStart >= 0) { if (blinkAt < now + 400) blinkAt = now + 400; return 1; }   // no blinking mid-smile
+      if (blinkStart < 0 && now >= blinkAt) blinkStart = now;
+      if (blinkStart < 0) return 1;
+      const t = now - blinkStart;
+      if (t < 80) return 1 - easeIn(t / 80);
+      if (t < 130) return 0;
+      if (t < 270) return easeOut((t - 130) / 140);
+      blinkStart = -1; blinkAt = now + (Math.random() < .25 ? 160 : 2400 + Math.random() * 3600);
+      return 1;
+    };
+    // ---- research-group pictures on the board ----
+    const smooth = bez(.4, 0, .2, 1), EYE = 450, IN = 800, OUT = 800, SOFT = .32;
+    const groups = [];   // research-group pictures on hover were removed (2026-11-30)
+    let cg = null, inT0 = 0, outT0 = -1, layoutId = 0;
+    const eyeT = { from: 0, to: 0, t0: 0 };            // the eyes wait for the welcome to finish
+    // welcome: 0.5s in, 1.5s held, 0.5s out, centred, then the eyes open
+    const I_IN = 500, I_HOLD = 1500, I_OUT = 500;
+    let introT0 = -1, introDone = false, introCache = null;
+    const introCov = () => {
+      if (introCache && introCache.id === layoutId) return introCache;
+      const S4 = 4, tc = document.createElement('canvas'); tc.width = cols * S4; tc.height = rows * S4;
+      const INTRO = cols < 64 ? ['Dream to', 'Reality'] : ['Dream to Reality'];   // the official slogan; two lines on a narrow board
+      const t = tc.getContext('2d'), font = f => `700 ${f}px "Pretendard SNU","Pretendard",system-ui,sans-serif`;
+      let fs = rows * (INTRO.length > 2 ? .27 : INTRO.length > 1 ? .36 : .5) * S4; t.font = font(fs);
+      const wMax = Math.max(...INTRO.map(l => t.measureText(l).width)); if (wMax > tc.width * .86) { fs *= tc.width * .86 / wMax; t.font = font(fs); }
+      t.fillStyle = '#fff'; t.textAlign = 'center'; t.textBaseline = 'middle';
+      const lh = fs * 1.18; INTRO.forEach((l, n) => t.fillText(l, tc.width / 2, tc.height / 2 + (n - (INTRO.length - 1) / 2) * lh));
+      const td = t.getImageData(0, 0, tc.width, tc.height).data, cov = new Float32Array(cols * rows);
+      for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+        let a = 0; for (let y = 0; y < S4; y++) for (let x = 0; x < S4; x++) a += td[((j * S4 + y) * tc.width + i * S4 + x) * 4 + 3];
+        cov[j * cols + i] = a / (255 * S4 * S4);
+      }
+      return (introCache = { id: layoutId, cov });
+    };
+    const wake = now => { setEye(1, now); openT0 = now; nextSmile = now + 4500 + Math.random() * 4000; };   // eyes come back shut and open
+    const endIntro = now => { if (introDone) return; introDone = true; wake(now); };
+    const drawIntro = now => {
+      if (introDone || introT0 < 0) return;
+      const t = now - introT0;
+      if (t >= I_IN + I_HOLD + I_OUT) { endIntro(now); return; }
+      const a = t < I_IN ? smooth(t / I_IN) : t < I_IN + I_HOLD ? 1 : 1 - smooth((t - I_IN - I_HOLD) / I_OUT);
+      const c = introCov().cov;
+      ctx.save(); ctx.fillStyle = '#fff'; ctx.shadowColor = 'rgba(255,255,255,.9)';
+      for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+        const b = c[j * cols + i] * a; if (b < .06) continue;
+        ctx.globalAlpha = Math.min(1, b); ctx.shadowBlur = 10 * b;
+        ctx.beginPath(); ctx.arc(ox + i * P, oy + j * P, R * (1 + .12 * b), 0, 6.283); ctx.fill();
+      }
+      ctx.restore();
+    };
+    const eyeA = now => eyeT.from + (eyeT.to - eyeT.from) * smooth(Math.min(1, (now - eyeT.t0) / EYE));
+    const setEye = (v, now) => { eyeT.from = eyeA(now); eyeT.to = v; eyeT.t0 = now; };
+    const show = g => { const now = performance.now(); introDone = true; if (cg !== g || outT0 >= 0) inT0 = now; cg = g; outT0 = -1; setEye(0, now); };
+    const hide = g => { if (cg === g && outT0 < 0) outT0 = performance.now(); };
+    const prepare = g => {                              // sample the picture and the code onto the dot grid, once per layout
+      if (g.cache && g.cache.id === layoutId) return g.cache;
+      if (!g.im.complete || !g.im.naturalWidth) return null;
+      const ic = Math.max(1, Math.round(Math.min(rows * P * 16 / 9, W * (W < 640 ? .5 : .66)) / P)), i0 = cols - ic;
+      const oc = document.createElement('canvas'); oc.width = ic; oc.height = rows;
+      const o = oc.getContext('2d'), iw = g.im.naturalWidth, ih = g.im.naturalHeight, k = Math.max(ic / iw, rows / ih);
+      o.imageSmoothingQuality = 'high';
+      o.drawImage(g.im, (iw - ic / k) / 2, (ih - rows / k) / 2, ic / k, rows / k, 0, 0, ic, rows);   // cover, centred
+      const px = o.getImageData(0, 0, ic, rows).data, colors = [];
+      const lift = v => Math.round(255 * Math.pow(v / 255, .8));   // a little gamma lift: dark pictures still read through small points
+      for (let n = 0; n < ic * rows; n++) colors.push(`rgb(${lift(px[n * 4])},${lift(px[n * 4 + 1])},${lift(px[n * 4 + 2])})`);
+      const S4 = 4, tx0 = Math.max(2, Math.round(cols * .03)), tcols = Math.max(1, i0 - tx0 - 2);
+      const tc = document.createElement('canvas'); tc.width = tcols * S4; tc.height = rows * S4;
+      const t = tc.getContext('2d');
+      let fs = rows * .38 * S4 * 1.36; t.font = `700 ${fs}px "Pretendard SNU","Pretendard",system-ui,sans-serif`;
+      const tw = t.measureText(g.code).width; if (tw > tc.width) { fs *= tc.width / tw; t.font = `700 ${fs}px "Pretendard SNU","Pretendard",system-ui,sans-serif`; }
+      t.fillStyle = '#fff'; t.textBaseline = 'middle'; t.fillText(g.code, 0, tc.height / 2);
+      const td = t.getImageData(0, 0, tc.width, tc.height).data, cov = new Float32Array(tcols * rows);
+      for (let j = 0; j < rows; j++) for (let i = 0; i < tcols; i++) {
+        let a = 0; for (let y = 0; y < S4; y++) for (let x = 0; x < S4; x++) a += td[((j * S4 + y) * tc.width + i * S4 + x) * 4 + 3];
+        cov[j * tcols + i] = a / (255 * S4 * S4);
+      }
+      return (g.cache = { id: layoutId, i0, ic, colors, tx0, tcols, cov });
+    };
+    const drawGroup = now => {
+      if (cg && outT0 >= 0 && now - outT0 > OUT) { cg = null; outT0 = -1; wake(now); }   // swept out: the eyes come back
+      if (!cg) return;
+      const c = prepare(cg); if (!c) return;
+      const pA = smooth(Math.min(1, (now - inT0) / IN)), pE = outT0 >= 0 ? smooth(Math.min(1, (now - outT0) / OUT)) : 0;
+      const vis = i => { const u = i / Math.max(1, cols - 1);  // both sweeps travel left to right
+        return Math.min(1, Math.max(0, (pA * (1 + SOFT) - u) / SOFT)) * (1 - Math.min(1, Math.max(0, (pE * (1 + SOFT) - u) / SOFT))); };
+      ctx.save();
+      for (let i = c.i0; i < cols; i++) {               // the picture, seen only through the points
+        const v = vis(i) * Math.min(1, (i - c.i0) / Math.max(1, c.ic * .5)); if (v < .01) continue; ctx.globalAlpha = v;   // left edge fades: clear at the start, solid from half the width
+        for (let j = 0; j < rows; j++) { ctx.fillStyle = c.colors[j * c.ic + (i - c.i0)]; ctx.beginPath(); ctx.arc(ox + i * P, oy + j * P, R * 1.45, 0, 6.283); ctx.fill(); }
+      }
+      ctx.fillStyle = '#fff'; ctx.shadowColor = 'rgba(255,255,255,.9)';
+      for (let i = 0; i < c.tcols; i++) {               // the group code in white points
+        const v = vis(c.tx0 + i); if (v < .01) continue;
+        for (let j = 0; j < rows; j++) {
+          const b = c.cov[j * c.tcols + i] * v; if (b < .08) continue;
+          ctx.globalAlpha = Math.min(1, b); ctx.shadowBlur = 10 * b;
+          ctx.beginPath(); ctx.arc(ox + (c.tx0 + i) * P, oy + j * P, R * (1 + .12 * b), 0, 6.283); ctx.fill();
+        }
+      }
+      ctx.restore();
+    };
+
+    const draw = now => {
+      ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); ctx.drawImage(base, 0, 0);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const k = Math.min(1, (now - t0) / DUR), e = look(k);
+      pos.x = from.x + (to.x - from.x) * e; pos.y = from.y + (to.y - from.y) * e;
+      const ea = eyeA(now);
+      // smile: the eyes squeeze into happy arcs, then open again
+      if (smileStart < 0 && now >= nextSmile && blinkStart < 0 && ea > .99 && !cg && opening(now) >= 1) smileStart = now;
+      let sm = 0;
+      if (smileStart >= 0) {
+        const t = now - smileStart;
+        if (t < 260) sm = smooth(t / 260); else if (t < 1900) sm = 1; else if (t < 2220) sm = 1 - smooth((t - 1900) / 320);
+        else { smileStart = -1; nextSmile = now + 6000 + Math.random() * 7000; }
+      }
+      const open = lid(now), w = eW * P, h = Math.max(P * .7, eH * P * open * (1 - sm)), rr = Math.min(w, h) / 2;
+      const mx = W / 2 + pos.x, cy = H / 2 + pos.y, eyes = [mx - gap * P / 2, mx + gap * P / 2];
+      if (ea > .01) {
+      // soft bloom under each eye
+      if (sm < .99) {
+        ctx.save(); ctx.globalAlpha = ea * (1 - sm); ctx.shadowColor = 'rgba(255,255,255,.75)'; ctx.shadowBlur = 36; ctx.fillStyle = 'rgba(255,255,255,.07)';
+        for (const ex of eyes) { ctx.beginPath(); ctx.roundRect(ex - w / 2, cy - h / 2, w, h, rr); ctx.fill(); }
+        ctx.restore();
+      }
+      const re = P * 2.9, th = P * .55, eyc = cy - eH * P * .1 + re;
+      const arcD = (x, y, cx, ccy, r, a0, a1) => {      // distance to an arc stroke
+        const an = Math.atan2(y - ccy, x - cx);
+        if (an >= a0 && an <= a1) return Math.abs(Math.hypot(x - cx, y - ccy) - r) - th;
+        return Math.min(Math.hypot(x - cx - r * Math.cos(a0), y - ccy - r * Math.sin(a0)), Math.hypot(x - cx - r * Math.cos(a1), y - ccy - r * Math.sin(a1))) - th;
+      };
+      const lum = d => { let b = d <= 0 ? 1 : d < P * .9 ? 1 - d / (P * .9) : 0; if (d < P * 2.2) b = Math.max(b, .1 * (1 - d / (P * 2.2))); return b; };
+      ctx.save(); ctx.shadowColor = 'rgba(255,255,255,.9)'; ctx.fillStyle = '#fff';
+      const span = (gap / 2 + eW / 2 + 3) * P;
+      const i0 = Math.max(0, Math.floor((mx - span - ox) / P)), i1 = Math.min(cols - 1, Math.ceil((mx + span - ox) / P));
+      const j0 = Math.max(0, Math.floor((cy - eH * P / 2 - 2 * P - oy) / P)), j1 = Math.min(rows - 1, Math.ceil((cy + eH * P / 2 + 2 * P - oy) / P));
+      for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) {
+        const x = ox + i * P, y = oy + j * P;
+        let b = 0;
+        if (sm < .99) for (const ex of eyes) {          // open eyes: two capsules
+          const qx = Math.abs(x - ex) - (w / 2 - rr), qy = Math.abs(y - cy) - (h / 2 - rr);
+          b = Math.max(b, lum(Math.hypot(Math.max(qx, 0), Math.max(qy, 0)) + Math.min(Math.max(qx, qy), 0) - rr) * (1 - sm));
+        }
+        if (sm > .01) {                                 // smiling: eyes only, as ^ ^
+          const d = Math.min(arcD(x, y, eyes[0], eyc, re, -2.62, -.52), arcD(x, y, eyes[1], eyc, re, -2.62, -.52));
+          b = Math.max(b, lum(d) * sm);
+        }
+        if (b < .02) continue;
+        ctx.globalAlpha = Math.min(1, b * .95) * ea; ctx.shadowBlur = 12 * b;
+        ctx.beginPath(); ctx.arc(x, y, R * (1 + .12 * b), 0, 6.283); ctx.fill();
+      }
+      ctx.restore();
+      }
+      drawIntro(now);
+      drawGroup(now);
+    };
+    const loop = now => {
+      if (now >= nextLook) {                            // one glance a second, not a chase
+        nextLook = now + 1000;
+        if (mouse && now - lastMove < 6000) follow(now);
+        else aim((Math.random() * 2 - 1) * rx * .7, (Math.random() * 2 - 1) * ry * .6, now);   // nobody pointing: look about
+      }
+      draw(now); raf = requestAnimationFrame(loop);
+    };
+    const run = () => { cancelAnimationFrame(raf); if (onScreen && !document.hidden) raf = requestAnimationFrame(loop); };
+    const note = e => { mouse = { x: e.clientX, y: e.clientY }; lastMove = performance.now(); };   // only remembered; the glance reads it
+    addEventListener('pointermove', note, { passive: true });
+    addEventListener('pointerdown', note, { passive: true });
+    let lt; addEventListener('resize', () => { clearTimeout(lt); lt = setTimeout(layout, 120); });
+    new IntersectionObserver(es => { onScreen = es[0].isIntersecting; run(); }).observe(cv);
+    document.addEventListener('visibilitychange', run);
+    layout(); run();
+    window.__ledShow = () => { layout(); run(); if (introT0 < 0) (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { if (introT0 < 0) introT0 = performance.now(); }); };   // the router calls this whenever the home page is shown
+  })();
+
+})();
+</script>
+<script>
+(() => {
+  // ---------- hash router: #/people/ shows that page; a trailing word is an anchor (#/nrl/tc-pg/tc1) ----------
+  const pages = [...document.querySelectorAll('.page')];
+  const byRoute = new Map(pages.map(p => [p.dataset.route, p]));
+  const nav = document.getElementById('nav'), menuBtn = document.getElementById('menu-toggle');
+  const resolve = h => {
+    let path = (h || '').replace(/^#/, '') || '/';
+    if (!path.startsWith('/')) path = '/' + path;
+    if (path === '/nrl/about/') return { page: byRoute.get('/nrl/'), anchor: '', solo: true };
+    if (byRoute.has(path)) return { page: byRoute.get(path), anchor: '' };
+    const cut = path.replace(/\/$/, '').lastIndexOf('/');
+    const base = path.slice(0, cut + 1), tail = path.slice(cut + 1).replace(/\/$/, '');
+    if (byRoute.has(base)) return { page: byRoute.get(base), anchor: decodeURIComponent(tail) };
+    return { page: byRoute.get('/'), anchor: '' };
+  };
+  let current = null;
+  // the NRL site is short: its home (#/nrl/) shows introduction, TC + PG and faculty one after another;
+  // a menu item shows that part alone
+  const NRL_STACK = ['/nrl/', '/nrl/tc-pg/', '/nrl/faculty/'].map(r => byRoute.get(r));
+  const show = () => {
+    const { page, anchor, solo } = resolve(__loc());
+    const stack = page.dataset.route === '/nrl/' && !solo;
+    const key = page.dataset.route + (stack ? '+' : '');
+    const changed = key !== current;
+    if (changed) {
+      const group = stack ? NRL_STACK : [page];
+      pages.forEach(p => { p.hidden = !group.includes(p); p.classList.toggle('in-stack', stack && group.includes(p)); });
+      current = key;
+      document.body.dataset.site = page.dataset.site;
+      const site = page.dataset.site;
+      document.title = page.dataset.route === '/' ? '서울대학교 로보틱스연구소 | SNU Robotics Institute' : ['/nrl/', '/ced/'].includes(page.dataset.route) ? (site === 'nrl' ? '인간중심 피지컬 AI 로보틱스 연구소 | 서울대학교 국가연구소 NRL 2.0' : '창의공학설계 | 서울대학교') :
+        page.dataset.title + ' | ' + (site === 'nrl' ? '국가연구소 NRL 2.0' : site === 'ced' ? '창의공학설계' : '서울대학교 로보틱스연구소');
+      const route = solo ? '/nrl/about/' : stack ? '/nrl/#all' : page.dataset.route;
+      nav.querySelectorAll('a[data-sec]').forEach(a => {
+        const hit = a.hasAttribute('data-exact') ? route === a.dataset.sec : a.dataset.sec.split(' ').some(s => route.startsWith(s));
+        if (hit) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      });
+      const frame = page.querySelector('iframe[data-srcdoc]');
+      if (frame && !frame.srcdoc) {
+        frame.addEventListener('load', () => { try { frame.style.height = frame.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {} });
+        frame.srcdoc = frame.dataset.srcdoc;
+      }
+      if (route === '/' && window.__ledShow) requestAnimationFrame(() => window.__ledShow());
+      dispatchEvent(new Event('resize'));
+    }
+    nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = '메뉴';
+    // anchors: a section id, a people tab, or a group filter
+    let target = anchor ? page.querySelector('#' + CSS.escape(anchor)) : null;
+    if (anchor && page.querySelector('[data-seg="people"]')) {
+      const b = page.querySelector(`[data-seg="people"] [data-show="${anchor}"]`);
+      if (b) { b.click(); target = page.querySelector('.seg'); }
+    }
+    if (anchor && /^(tc|pg)\d$/.test(anchor) && page.querySelector('select[data-filter="g"]')) {
+      const sel = page.querySelector('select[data-filter="g"]'); sel.value = anchor.toUpperCase(); sel.dispatchEvent(new Event('change'));
+      target = null;
+    }
+    if (target) requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+    else if (changed || !anchor) scrollTo(0, 0);
+  };
+  addEventListener('hashchange', show);
+
+  // ---------- segmented tabs ----------
+  document.querySelectorAll('.seg').forEach(seg => {
+    const scope = seg.closest('.page');
+    seg.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      seg.querySelectorAll('button').forEach(x => x.setAttribute('aria-selected', String(x === b)));
+      const v = b.dataset.show;
+      if (seg.dataset.seg === 'people') { scope.querySelectorAll('[data-part]').forEach(s => { s.hidden = v !== 'all' && s.dataset.part !== v; }); const fp = scope.querySelector('[data-part="faculty"]'); if (fp) filter(fp); }
+      if (seg.dataset.seg === 'news') { let n = 0; scope.querySelectorAll('.cards .card').forEach(c => { c.hidden = v !== 'all' && c.dataset.kind !== v; if (!c.hidden) n++; }); scope.querySelectorAll('[data-empty]').forEach(m => { m.hidden = n > 0 || m.dataset.empty !== v; }); }
+      if (seg.dataset.seg === 'kind') { scope.dataset.kind = v; filter(scope); }
+    });
+  });
+
+  // ---------- faculty shown in a fresh random order on every visit (as on the live site) ----------
+  document.querySelectorAll('[data-shuffle]').forEach(list => {
+    const cards = [...list.children];
+    for (let i = cards.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [cards[i], cards[k]] = [cards[k], cards[i]]; }
+    cards.forEach(c => list.appendChild(c));
+  });
+
+  // ---------- people filters: search words, group, kind ----------
+  const filter = scope => {
+    const list = scope.querySelector('[data-list]'); if (!list) return;
+    const q = (scope.querySelector('[data-filter="q"]')?.value || '').trim().toLowerCase();
+    const g = scope.querySelector('[data-filter="g"]')?.value || '';
+    const k = scope.dataset.kind && scope.dataset.kind !== 'all' ? scope.dataset.kind : '';
+    let n = 0;
+    list.querySelectorAll('.pcard').forEach(c => {
+      const ok = (!q || c.dataset.q.includes(q)) && (!g || c.dataset.groups.split(' ').includes(g)) && (!k || c.dataset.kind === k);
+      c.hidden = !ok; if (ok) n++;
+    });
+    const none = list.parentElement.querySelector('.none'); if (none) none.hidden = n > 0;
+    // people page: while the faculty search or group filter is in use on the "all" tab, hide postdocs and operations (they are not searched)
+    if (scope.dataset.part === 'faculty') {
+      const pg = scope.closest('.page'), t = pg.querySelector('[data-seg="people"] [aria-selected="true"]')?.dataset.show || 'all';
+      pg.querySelectorAll('[data-part]').forEach(s => { if (s !== scope) s.hidden = t !== 'all' ? s.dataset.part !== t : !!(q || g); });
+    }
+  };
+  document.querySelectorAll('[data-filter]').forEach(el => {
+    const scope = el.closest('.mgroup') || el.closest('.page');
+    el.addEventListener(el.tagName === 'SELECT' ? 'change' : 'input', () => filter(scope));
+  });
+
+  // ---------- copy address ----------
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => {
+    const t = document.querySelector(b.dataset.copy).textContent.trim(), st = b.closest('.panel').querySelector('[data-copy-status]');
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => { st.textContent = '주소를 복사했습니다.'; }, () => { st.textContent = t; });
+  }));
+
+  // ---------- images: contain, never crop; the same picture, blurred and dimmed, fills the leftover space ----------
+  document.querySelectorAll('.card .ph img, .card.poster > a > img, .gpic img, .photo img, .pcard .ph img, .tutor img, .poster img').forEach(img => {
+    let box = img.parentElement;
+    if (!box.matches('.ph, .gpic')) { box = document.createElement('span'); img.before(box); box.append(img); }
+    const wrapped = !box.matches('.ph, .gpic');
+    const lost = () => { if (wrapped) box.remove(); else box.querySelectorAll('.fit-bg').forEach(x => x.remove()); };   // a picture that cannot load leaves no empty frame
+    img.addEventListener('error', lost);
+    if (img.complete && img.src && !img.naturalWidth && img.loading !== 'lazy') { lost(); return; }
+    box.classList.add('fitbox');
+    const bg = img.cloneNode(false);
+    bg.className = 'fit-bg'; bg.alt = ''; bg.removeAttribute('width'); bg.removeAttribute('height'); bg.setAttribute('aria-hidden', 'true');
+    bg.onerror = () => bg.remove();
+    img.before(bg);
+  });
+
+  // ---------- poster pop-up ----------
+  const pop = document.getElementById('poster-pop');
+  if (pop) {
+    let opener = null;
+    document.addEventListener('click', e => {
+      const a = e.target.closest('[data-pop]');
+      if (a) {
+        e.preventDefault(); opener = a;
+        const src = a.dataset.poster || a.querySelector('img:not(.fit-bg)').src;
+        pop.querySelector('img').src = src;
+        pop.showModal();
+        return;
+      }
+      if (e.target.closest('[data-pop-close]') || e.target === pop) pop.close();   // the close button, the link, or the dim area outside the poster
+    });
+    pop.addEventListener('close', () => { if (opener) opener.focus(); });
+  }
+
+  show();
+})();
+</script>
+<script>
+// Research projects and highlights: the same data files the main site uses, drawn in this design's style
+(() => {
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+  const pick = v => (v && typeof v === 'object' && !Array.isArray(v) ? v.ko || '' : v || '');
+  const ext = (a, url) => { a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
+  const local = url => url === '/research/nrl/' ? '#/nrl/' : url; // main-site pages that live inside this design
+  const seg = (label, items, onPick) => {
+    const s = el('div', 'seg'); s.setAttribute('role', 'tablist'); s.setAttribute('aria-label', label);
+    items.forEach(([v, text], i) => {
+      const b = el('button', '', text); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', String(i === 0));
+      b.addEventListener('click', () => { s.querySelectorAll('button').forEach(x => x.setAttribute('aria-selected', String(x === b))); onPick(v); });
+      s.append(b);
+    });
+    s.hidden = items.length < 3; // "전체" plus at least two choices
+    return s;
+  };
+  const load = (box, key) => fetch(box.dataset[key], { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject(r.status));
+
+  const pbox = document.querySelector('[data-projects]');
+  if (pbox) load(pbox, 'projects').then(data => {
+    const projects = data.projects || []; if (!projects.length) return;
+    const key = p => pick(p.pi_key) || pick(p.pi);
+    const pis = [...new Set(projects.map(key).filter(Boolean))];
+    let pi = null;
+    const count = el('p', 'rx-count'), list = el('ol', 'proj');
+    const row = p => {
+      const li = el('li', 'panel'), h = el('h3'), url = local(pick(p.url));
+      if (url) { const a = el('a', '', pick(p.title)); if (url.startsWith('#')) a.href = url; else ext(a, url); h.append(a); } else h.textContent = pick(p.title);
+      const dl = el('dl');
+      [['사업', pick(p.program)], ['지원', pick(p.agency)], ['기간', p.period], ['연구책임자', pick(p.pi)]].forEach(([k, v]) => { if (!v) return; const d = el('div'); d.append(el('dt', '', k), el('dd', '', v)); dl.append(d); });
+      li.append(h, dl); return li;
+    };
+    const render = () => { const rows = projects.filter(p => pi === null || key(p) === pi); count.textContent = `연구과제 ${rows.length}건`; list.replaceChildren(...rows.map(row)); };
+    const head = el('div', 'rx-head'); head.append(seg('연구책임자', [[null, '전체'], ...pis.map(n => [n, n])], v => { pi = v; render(); }), count);
+    pbox.replaceChildren(head, list); render();
+  }).catch(() => {});
+
+  const abox = document.querySelector('[data-achievements]');
+  if (abox) load(abox, 'achievements').then(data => {
+    const items = (data.achievements || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    if (!items.length) return;
+    const PAGE = 6, ORDER = ['video', 'project', 'article', 'paper', 'award', 'patent'];
+    const TYPES = { video: '영상', project: '프로젝트', article: '기사', paper: '논문', award: '수상', patent: '특허·기술이전' };
+    const yt = url => (String(url).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/) || [])[1];
+    const fields = (data.fields || []).map(pick).filter(f => items.some(i => pick(i.field) === f));
+    let field = null, shown = PAGE;
+    const list = el('div', 'hl'), more = el('div', 'rx-more'), moreBtn = el('button', '', '성과 더 보기');
+    moreBtn.type = 'button'; moreBtn.addEventListener('click', () => { shown += PAGE; render(); }); more.append(moreBtn);
+    const card = i => {
+      const art = el('article', 'panel'); art.id = 'achievement-' + i.id;
+      const links = (i.links || []).slice().sort((a, b) => ORDER.indexOf(a.type) - ORDER.indexOf(b.type));
+      const video = links.find(l => l.type === 'video' && yt(l.url));
+      const thumb = i.image || (video && `https://i.ytimg.com/vi/${yt(video.url)}/hqdefault.jpg`);
+      if (thumb) {
+        const m = ext(el('a', 'media'), video ? video.url : (i.image_url || links[0]?.url || '#'));
+        const img = el('img'); img.src = thumb; img.alt = pick(i.title); img.loading = 'lazy'; img.decoding = 'async'; m.append(img);
+        if (video) { m.classList.add('play'); m.setAttribute('aria-label', `영상 보기: ${pick(i.title)}`); } else { m.setAttribute('aria-hidden', 'true'); m.tabIndex = -1; }
+        art.append(m);
+      } else { const t = el('div', 'media tile'); t.setAttribute('aria-hidden', 'true'); t.append(el('span', '', i.venue || '')); art.append(t); }
+      const body = el('div', 'body');
+      body.append(el('p', 'date', String(i.date).replace('-', '.')), el('h3', '', pick(i.title)));
+      if (pick(i.summary)) body.append(el('p', 'sum', pick(i.summary)));
+      if (pick(i.people)) body.append(el('p', 'who', pick(i.people)));
+      if (links.length) {
+        const ul = el('ul');
+        links.forEach(l => { const li = el('li'); li.append(el('b', '', TYPES[l.type] || '')); const label = [pick(l.title), pick(l.source)].filter(Boolean).join(' · ');
+          li.append(l.url ? ext(el('a', '', label + ' ↗'), l.url) : el('span', '', label)); ul.append(li); });
+        body.append(ul);
+      }
+      art.append(body); return art;
+    };
+    const render = () => { const rows = items.filter(i => field === null || pick(i.field) === field); list.replaceChildren(...rows.slice(0, shown).map(card)); more.hidden = rows.length <= shown; };
+    const head = el('div', 'rx-head'); head.append(seg('연구 분야', [[null, '전체'], ...fields.map(f => [f, f])], v => { field = v; shown = PAGE; render(); }));
+    abox.replaceChildren(head, list, more); render();
+    // #/research/achievements/achievement-<id>: make sure that card is on the page, then go to it
+    const focus = () => {
+      const m = __loc().match(/^#\/research\/achievements\/(achievement-[\w-]+)/); if (!m) return;
+      const idx = items.findIndex(i => 'achievement-' + i.id === m[1]); if (idx < 0) return;
+      if (field !== null || idx >= shown) { field = null; shown = Math.max(shown, Math.ceil((idx + 1) / PAGE) * PAGE); head.querySelectorAll('button').forEach((x, n) => x.setAttribute('aria-selected', String(n === 0))); render(); }
+      requestAnimationFrame(() => document.getElementById(m[1])?.scrollIntoView({ block: 'start' }));
+    };
+    addEventListener('hashchange', focus); focus();
+  }).catch(() => {});
+
+  const hbox = document.querySelector('[data-home-highlights]');
+  if (hbox) load(hbox, 'homeHighlights').then(data => {
+    const yt = url => (String(url).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/) || [])[1];
+    const items = (data.achievements || []).filter(i => i.home).sort((a, b) => a.home - b.home);
+    if (!items.length) return;
+    hbox.replaceChildren(...items.map(i => {
+      const video = (i.links || []).find(l => l.type === 'video' && yt(l.url));
+      const src = i.image || (video && `https://i.ytimg.com/vi/${yt(video.url)}/hqdefault.jpg`);
+      const li = el('li'), a = el('a'), ph = el('div', 'ph'), tx = el('div', 'tx');
+      a.href = '#/research/achievements/achievement-' + i.id;
+      if (src) { const img = el('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; ph.append(img); }
+      tx.append(el('span', 'cat', pick(i.field)), el('h3', '', pick(i.title)));
+      a.append(ph, tx); li.append(a); return li;
+    }));
+    hbox.closest('section').hidden = false;
+  }).catch(() => {});
+})();
+</script>
+<script>
+/* CED hero: the recap video plays in place of the photo; the photo returns when the visitor leaves the page. */
+(function(){var a=document.querySelector('.cl-play');if(!a)return;var h=a.closest('.cl-hero'),sec=h.closest('section.page');
+a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||!/^https?:$/.test(location.protocol))return;e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.v+'?autoplay=1&playsinline=1&rel=0';f.title=a.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';h.querySelector('.cl-pics').appendChild(f);h.classList.add('on');f.focus({preventScroll:true});});
+new MutationObserver(function(){var f=h.querySelector('iframe');if(sec.hidden&&f){f.remove();h.classList.remove('on');}}).observe(sec,{attributes:true,attributeFilter:['hidden']});})();
+</script>
+<script>
+/* Language switch keeps the visitor on the same page of the other language. */
+document.querySelectorAll('a.lang').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();location.href=a.getAttribute('href')+location.hash;});});
+</script>
+<script>
+/* CED match videos: play in the large frame; stop when the visitor leaves the page. Without JS (or opened as a file) the links go to YouTube. */
+(function(){var host=document.querySelector('[data-matches]');if(!host)return;var stage=host.querySelector('.mt-stage'),cover=stage.innerHTML,links=host.querySelectorAll('.mt-list a'),sec=host.closest('section.page');
+function mark(id){links.forEach(function(a){if(a.dataset.v===id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});}
+host.addEventListener('click',function(e){var a=e.target.closest('a[data-v]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||!/^https?:$/.test(location.protocol))return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.v+'?autoplay=1&playsinline=1&rel=0';f.title=a.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+stage.textContent='';stage.appendChild(f);mark(a.dataset.v);var r=stage.getBoundingClientRect();if(r.top<80||r.bottom>innerHeight)stage.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});f.focus({preventScroll:true});});
+new MutationObserver(function(){if(sec.hidden&&stage.querySelector('iframe')){stage.innerHTML=cover;mark(links[0].dataset.v);}}).observe(sec,{attributes:true,attributeFilter:['hidden']});})();
+</script>
+<script>
+/* CED gallery: thumbnails from /assets/data/gallery.json, click to enlarge. */
+(function(){var host=document.querySelector('[data-gal]');if(!host)return;var en=document.documentElement.lang==='en';
+var T=en?{more:'Show more photos',close:'Close',prev:'Previous photo',next:'Next photo',open:'View larger'}:{more:'사진 더 보기',close:'닫기',prev:'이전 사진',next:'다음 사진',open:'크게 보기'};
+var pick=function(v){return v&&typeof v==='object'?(v[en?'en':'ko']||v.ko||''):(v||'');};
+fetch('/assets/data/gallery.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():Promise.reject(r.status);}).then(function(d){
+var ps=(d.photos||[]).filter(function(p){return !p.skip;});if(!ps.length)return;
+var PAGE=12,shown=PAGE+1,i=0,grid=document.createElement('div');grid.className='gal';
+var more=document.createElement('button');more.type='button';more.className='gal-more';more.textContent=T.more;
+var box=document.createElement('dialog');box.className='gal-box';
+box.innerHTML='<button type="button" class="x" aria-label="'+T.close+'">×</button><button type="button" class="pv" aria-label="'+T.prev+'">‹</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="nx" aria-label="'+T.next+'">›</button>';
+document.body.appendChild(box);var img=box.querySelector('img'),cap=box.querySelector('figcaption');
+function show(n){i=(n+ps.length)%ps.length;var p=ps[i];img.src=p.src;img.alt=pick(p.alt)||pick(p.caption);cap.textContent=[p.year,pick(p.caption)].filter(Boolean).join(' · ');}
+box.querySelector('.x').onclick=function(){box.close();};box.querySelector('.pv').onclick=function(){show(i-1);};box.querySelector('.nx').onclick=function(){show(i+1);};
+box.addEventListener('click',function(e){if(e.target===box)box.close();});
+box.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});
+function render(){grid.textContent='';ps.slice(0,shown).forEach(function(p,n){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',T.open+': '+(pick(p.alt)||pick(p.caption)));
+var im=document.createElement('img');im.src=p.thumb||p.src;im.alt='';im.loading='lazy';b.appendChild(im);b.onclick=function(){show(n);box.showModal();};grid.appendChild(b);});more.hidden=shown>=ps.length;}
+more.onclick=function(){shown+=PAGE;render();};host.textContent='';host.className='';host.appendChild(grid);host.appendChild(more);render();
+}).catch(function(){});})();
+</script>
+<script>
+/* Site search: runs in the page over its own sections, people, updates and the research data files. */
+(function(){var T={"title": "“%s” 검색 결과", "none": "검색 결과가 없습니다. 이름·전공·연구그룹 등 다른 검색어를 입력해 보세요.", "n": "건", "page": "페이지", "person": "사람", "hl": "연구성과", "proj": "연구과제", "news": "소식", "enter": "검색어를 입력하세요."},EN=false,sec=document.querySelector('section[data-route="/search/"]');if(!sec)return;
+var h1=sec.querySelector('h1'),st=sec.querySelector('.sr-status'),ul=sec.querySelector('.sr-list'),form=document.querySelector('#search-panel form'),q=document.getElementById('q'),idx=null;
+var norm=function(v){return (v||'').normalize('NFKC').toLowerCase().replace(/[\s·.,()\-–—]/g,'');};
+var pick=function(v){return v&&typeof v==='object'?(v[EN?'en':'ko']||v.ko||''):(v||'');};
+var clean=function(t){return (t||'').replace(/\s+/g,' ').trim();};
+var txt=function(e){var w=document.createTreeWalker(e,4),a=[],n;while(n=w.nextNode())a.push(n.nodeValue);return a.join(' ');};
+function build(){var out=[],seen={};function add(kind,title,text,url){title=clean(title);if(!title)return;var k=kind+'|'+title+'|'+url;if(seen[k])return;seen[k]=1;out.push({kind:kind,title:title,text:clean(text),url:url,nt:norm(title),nx:norm(title+' '+text)});}
+document.querySelectorAll('section.page').forEach(function(p){var r=p.dataset.route;if(r==='/search/'||r==='/')return;var c=p.cloneNode(true);c.querySelectorAll('script,style,iframe,nav,.pcard,.card').forEach(function(e){e.remove();});add(T.page,p.dataset.title,txt(c),'#'+r);
+p.querySelectorAll('.pcard').forEach(function(c){var n=c.querySelector('h3');if(n)add(T.person,n.textContent,txt(c).replace(n.textContent,''),'#'+r);});
+p.querySelectorAll('.card').forEach(function(c){var a=c.matches('a')?c:c.querySelector('a');var t=c.querySelector('.ph.word span')||c.querySelector('h3');if(a&&t)add(T.news,t.textContent,txt(c),a.getAttribute('href'));});});
+return Promise.all(['achievements','projects'].map(function(f){return fetch('/assets/data/'+f+'.json').then(function(r){return r.json();}).catch(function(){return {};});})).then(function(d){
+(d[0].achievements||[]).forEach(function(a){add(T.hl,pick(a.title),[pick(a.summary),pick(a.people),pick(a.lab),pick(a.field)].join(' '),'#/research/achievements/achievement-'+a.id);});
+(d[1].projects||[]).forEach(function(p){add(T.proj,pick(p.title),[pick(p.program),pick(p.agency),pick(p.pi)].join(' '),'#/research/');});return out;});}
+function run(query){query=clean(query).slice(0,120);h1.textContent=query?T.title.replace('%s',query):sec.dataset.title;ul.textContent='';if(!norm(query)){st.textContent=T.enter;return;}
+(idx?Promise.resolve(idx):build().then(function(o){idx=o;return o;})).then(function(items){var c=norm(query),ws=query.split(/\s+/).map(norm).filter(Boolean);
+var res=items.filter(function(i){return i.nx.indexOf(c)>=0||ws.every(function(w){return i.nx.indexOf(w)>=0;});}).map(function(i){return {i:i,s:(i.nt===c?100:0)+(i.nt.indexOf(c)>=0?50:0)+ws.filter(function(w){return i.nt.indexOf(w)>=0;}).length*10};}).sort(function(a,b){return b.s-a.s;}).slice(0,80);
+st.textContent=res.length?(EN?res.length+T.n:'검색 결과 '+res.length+T.n):T.none;
+res.forEach(function(r){var li=document.createElement('li'),a=document.createElement('a'),k=document.createElement('small'),t=document.createElement('strong'),d=document.createElement('span');
+a.href=r.i.url;if(/^https?:/.test(r.i.url)){a.target='_blank';a.rel='noopener noreferrer';}k.textContent=r.i.kind;t.textContent=r.i.title;
+var x=r.i.text,p=x.toLowerCase().indexOf(ws[0]?query.split(/\s+/)[0].toLowerCase():'');p=p<0?0:Math.max(0,p-40);d.textContent=(p?'…':'')+x.slice(p,p+150)+(x.length>p+150?'…':'');a.append(k,t,d);li.append(a);ul.append(li);});});}
+function fromHash(){var m=__loc().match(/^#\/search\/(.*)$/);if(m){var v='';try{v=decodeURIComponent(m[1].replace(/\/$/,''));}catch(e){}if(q)q.value=v;run(v);}}
+if(form)form.addEventListener('submit',function(e){e.preventDefault();var v=clean(q.value);if(!v)return;location.hash=(window.__STATIC?'':'#/search/')+encodeURIComponent(v);var b=document.getElementById('search-toggle');if(b&&b.getAttribute('aria-expanded')==='true')b.click();});
+addEventListener('hashchange',fromHash);fromHash();})();
+</script>
+<script>/* Memorial film: a silent loop runs only while it is on screen; a click plays the full film from YouTube. */
+(function(){var a=document.getElementById('jh-film-btn');if(!a)return;var v=a.querySelector('video'),box=null;
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&window.IntersectionObserver)new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)v.play().catch(function(){});else v.pause()})}).observe(a);
+a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||!/^https?:$/.test(location.protocol))return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/eiXOIObRE-M?autoplay=1&playsinline=1&rel=0';f.title=a.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+box=document.createElement('div');box.className='jh-film-frame';box.append(f);a.replaceWith(box);f.focus()});
+window.addEventListener('hashchange',function(){setTimeout(function(){if(box&&!box.offsetParent){box.replaceWith(a);box=null}},0)})})();</script>
+<script>/* Event video: plays in place of the poster; without JavaScript the link opens YouTube. */
+(function(){var a=document.getElementById('jh-lv-video');if(!a)return;var box=null;
+a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||!/^https?:$/.test(location.protocol))return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/wU_u00NzJtM?autoplay=1&playsinline=1&rel=0';f.title=a.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+box=document.createElement('div');box.className='jh-lv-frame';box.append(f);a.replaceWith(box);f.focus()});
+/* Leaving this view stops the video and puts the poster back. */
+window.addEventListener('hashchange',function(){setTimeout(function(){if(box&&!box.offsetParent){box.replaceWith(a);box=null}},0)})})();</script>
+<script>
+/* Article videos load only while their page is shown. */
+document.querySelectorAll('.art-video iframe').forEach(function(f){var sec=f.closest('section.page');function sync(){if(!sec.hidden&&!f.src)f.src=f.dataset.src;else if(sec.hidden&&f.src)f.removeAttribute('src');}new MutationObserver(sync).observe(sec,{attributes:true,attributeFilter:['hidden']});sync();});
+</script>
+<script>
+/* NRL outcomes: /assets/data/nrl-results.json -> cumulative totals and this quarter's increase. Empty quarters = "coming soon" stays. */
+(function(){var host=document.querySelector('[data-rs]');if(!host)return;var en=document.documentElement.lang==='en';
+var T=en?{jump:'Outcome areas',asof:'As of %s · cumulative since 2026',d:'+%s this quarter',none:'Quarterly figures are being compiled.',more:'View list',list:'%s list',shown:'%s listed',hide:'Not listed at the researchers\' request: %s.'}:{jump:'성과 분야',asof:'%s 기준 · 2026년 사업 시작부터 누적',d:'이번 분기 +%s',none:'분기별 실적을 집계하고 있습니다.',more:'목록 보기',list:'%s 목록',shown:'%s건 공개',hide:'이 밖에 연구자 요청으로 공개하지 않는 %s건이 있습니다.'};
+var pick=function(v){return v&&typeof v==='object'?(v[en?'en':'ko']||v.ko||''):(v||'');};
+var el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+var fmt=function(n){return (Math.round(n*10)/10).toLocaleString(en?'en-US':'ko-KR');};
+fetch('/assets/data/nrl-results.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():Promise.reject(r.status);}).then(function(d){
+var qs=d.quarters||[],last=qs.length?qs[qs.length-1]:null,tot={};
+qs.forEach(function(q){Object.keys(q.values||{}).forEach(function(k){tot[k]=(tot[k]||0)+(+q.values[k]||0);});});
+var f=document.createDocumentFragment(),nav=el('nav','rs-jump');nav.setAttribute('aria-label',T.jump);
+(d.categories||[]).forEach(function(c,i){var a=el('a','',pick(c.name));a.href='#/nrl/results/rs-'+c.id;nav.append(a);});
+f.append(nav,el('p','rs-asof',last?T.asof.replace('%s',pick(last.label)):T.none));
+(d.categories||[]).forEach(function(c){var s=el('section','rs-cat');s.id='rs-'+c.id;s.append(el('h2','h-md',pick(c.name)));var ul=el('ul','rs-grid');
+(c.items||[]).forEach(function(it){var li=el('li','panel'),v=tot[it.id]||0,n=last?+((last.values||{})[it.id])||0:0,st=el('strong','',v?fmt(v):'—');
+var un=it.unit&&typeof it.unit==='object'&&(en?'en':'ko') in it.unit?it.unit[en?'en':'ko']:pick(it.unit);if(v&&un)st.append(el('em','',un));li.append(st);if(v&&n>0&&qs.length>1)li.append(el('span','rs-d',T.d.replace('%s',fmt(n))));
+li.append(el('b','',pick(it.name)));var L=(d.lists||{})[it.id];if(L&&L.length){li.className='panel rs-btn';li.tabIndex=0;li.setAttribute('role','button');li.setAttribute('aria-expanded','false');li.append(el('span','rs-more',T.more+' ▾'));var go=function(){var open=li.getAttribute('aria-expanded')==='true',old=host.querySelector('.rs-list');if(old)old.remove();host.querySelectorAll('.rs-btn').forEach(function(b){b.setAttribute('aria-expanded','false');});if(open)return;li.setAttribute('aria-expanded','true');var box=el('div','panel rs-list'),pub=L.filter(function(x){return x.public;});box.append(el('h3','',T.list.replace('%s',pick(it.name))+' · '+T.shown.replace('%s',pub.length)));var ol=el('ol');pub.forEach(function(x){var r=el('li'),t=x.doi?el('a','',pick(x.title)):el('span','',pick(x.title));if(x.doi){t.href='https://doi.org/'+x.doi;t.target='_blank';t.rel='noopener noreferrer';}r.append(t,el('small','',pick(x.sub)));ol.append(r);});box.append(ol);var h=L.length-pub.length;if(h)box.append(el('p','rs-note',(pick((d.listNotes||{})[it.id])||T.hide).replace('%s',h)));ul.after(box);};li.addEventListener('click',go);li.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});}ul.append(li);});s.append(ul);f.append(s);});
+host.replaceChildren(f);}).catch(function(){});})();
+</script>
+</body>
+</html>
